@@ -1,0 +1,152 @@
+[
+  {
+    "id": "main-scene-001",
+    "name": "申城智慧经济和数据化驾驶舱",
+    "source": "申城智慧经济和数据化驾驶舱/源文件/驾驶舱 (2).psd",
+    "sourceIndex": 1,
+    "width": 3840,
+    "height": 172,
+    "image": "main-scene-001.webp",
+    "artwork": "main-scene-001-art.webp",
+    "textBox": {
+      "x": 1595,
+      "y": 31,
+      "width": 644,
+      "height": 38,
+      "fontSize": 52.0,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "申城智慧经济和数据化驾驶舱",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      0,
+      0,
+      3840,
+      172
+    ],
+    "sourceGroup": "top、top-left、top-right"
+  },
+  {
+    "id": "main-scene-002",
+    "name": "智慧园区可视化大屏",
+    "source": "可视化智慧园区/源文件/1.psd",
+    "sourceIndex": 2,
+    "width": 515,
+    "height": 92,
+    "image": "main-scene-002.webp",
+    "artwork": "main-scene-002-art.webp",
+    "textBox": {
+      "x": 48,
+      "y": 34,
+      "width": 354,
+      "height": 29,
+      "fontSize": 40.0,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "智慧园区可视化大屏",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      0,
+      0,
+      515,
+      92
+    ],
+    "sourceGroup": "top/5快、图层 566、图层 767、图层 1080、智慧园区可视化大屏"
+  },
+  {
+    "id": "main-scene-003",
+    "name": "园区综合管理平台",
+    "source": "园区综合管理平台/源文件/1园区管理平台.psd",
+    "sourceIndex": 3,
+    "width": 2560,
+    "height": 187,
+    "image": "main-scene-003.webp",
+    "artwork": "main-scene-003-art.webp",
+    "textBox": {
+      "x": 964,
+      "y": 39,
+      "width": 636,
+      "height": 79,
+      "fontSize": 80.0,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "园区综合管理平台",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      640,
+      0,
+      3200,
+      187
+    ],
+    "sourceGroup": "标题"
+  },
+  {
+    "id": "main-scene-004",
+    "name": "能源工厂数据大屏",
+    "source": "能源工厂数据/源文件/2-总体态势.psd",
+    "sourceIndex": 4,
+    "width": 899,
+    "height": 183,
+    "image": "main-scene-004.webp",
+    "artwork": "main-scene-004-art.webp",
+    "textBox": {
+      "x": 229,
+      "y": 0,
+      "width": 631,
+      "height": 54,
+      "fontSize": 72.0,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "能源工厂数据大屏",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      126,
+      90,
+      1025,
+      273
+    ],
+    "sourceGroup": "标题/边框/装饰、标题/能源工厂数据大屏"
+  },
+  {
+    "id": "main-scene-005",
+    "name": "B城可视化指挥中心",
+    "source": "可视化指挥中心/源文件/1.psd",
+    "sourceIndex": 5,
+    "width": 875,
+    "height": 100,
+    "image": "main-scene-005.webp",
+    "artwork": "main-scene-005-art.webp",
+    "textBox": {
+      "x": 235,
+      "y": 20,
+      "width": 406,
+      "height": 31,
+      "fontSize": 42.0,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "B城可视化指挥中心",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      520,
+      0,
+      1395,
+      100
+    ],
+    "sourceGroup": "top-center"
+  }
+]

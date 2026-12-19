@@ -1,0 +1,35 @@
+.aether-rp-sweep {
+  transform-origin: 50px 50px;
+  animation: aether-rp-orbit var(--aether-rp-period) linear infinite;
+  animation-play-state: var(--aether-rp-state);
+}
+.aether-rp-flare {
+  transform-origin: 0 0;
+  animation: aether-rp-flare var(--aether-rp-period) ease-in-out infinite;
+  animation-play-state: var(--aether-rp-state);
+}
+@keyframes aether-rp-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes aether-rp-flare {
+  0%,
+  100% {
+    transform: scale(0.9);
+    opacity: 0.84;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aether-rp-sweep,
+  .aether-rp-flare {
+    animation-play-state: paused;
+  }
+}

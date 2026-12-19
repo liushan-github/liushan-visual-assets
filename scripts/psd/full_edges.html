@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>标题全幅核验 · 800%</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#e5f1ff;--soft:#9eb4ca;--line:#2a4157;--aqua:#67e8ed;--base:#080f19}
+body{margin:0;background:#09121f;color:var(--ink);font:14px/1.55 system-ui,-apple-system,"PingFang SC",sans-serif}
+main{max-width:1540px;margin:auto;padding:22px clamp(14px,4vw,56px) 42px}
+h1{font-size:clamp(23px,2vw,31px);line-height:1.25;letter-spacing:.04em;font-weight:600;margin:0}h1 b{font:500 .77em ui-monospace,monospace;color:var(--aqua)}
+header,nav,.row,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,footer{justify-content:space-between}header{margin:5px 0 22px}
+a{color:#82dff6;text-decoration:none}a:hover{text-decoration:underline}
+nav{border-top:1px solid var(--line);padding-top:16px;margin-bottom:16px}
+button,select{font:inherit;cursor:pointer;color:var(--ink);background:#102035;border:1px solid var(--line);padding:7px 13px;min-height:38px;border-radius:6px;max-width:100%}
+button:hover,button.active{border-color:#60c8dd;background:#103146;color:var(--aqua)}
+button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+#design{flex:1;min-width:210px}
+#mapbox{background:#060f1a;border:1px solid var(--line);padding:8px;border-radius:7px}
+canvas{display:block;width:100%;height:clamp(64px,11vh,134px);cursor:crosshair;touch-action:none}
+#bar{margin:13px 0 9px;justify-content:space-between;color:var(--soft)}
+#bar strong{color:var(--ink);font-weight:550}
+#bar select{min-height:30px;padding:3px 6px;font-size:13px}
+#guide{font-size:13px;color:var(--soft)}
+#stage{height:clamp(240px,47vh,720px);position:relative;overflow:hidden;cursor:grab;touch-action:none;user-select:none;border:1px solid var(--line);border-radius:7px;background:var(--base)}
+#stage:active{cursor:grabbing}
+#stage img{position:absolute;max-width:none;pointer-events:none;display:block}
+#ps{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--pct,50%)) 0 0);background:var(--base)}
+#rule{position:absolute;left:var(--pct,50%);height:100%;width:1px;background:#b7fdff;pointer-events:none}
+#rule:after{content:'‹ ›';position:absolute;top:50%;left:-14px;line-height:29px;width:29px;text-align:center;border-radius:50%;font-weight:800;color:#133855;background:#b7fdff}
+#commands{padding:10px 0;gap:14px}
+input[type=range]{flex:1;min-width:100px;cursor:ew-resize;accent-color:var(--aqua)}
+footer{border-top:1px solid var(--line);margin-top:6px;padding-top:13px;color:var(--soft);font-size:13px}
+#metrics{font-variant-numeric:tabular-nums}#error{color:#f3b05f}
+details{margin:12px 0 0;max-width:990px;color:var(--soft)}summary{cursor:pointer}
+@media(max-width:630px){#design{order:4;flex-basis:100%}#guide{display:none}#stage{height:40vh}#commands button{padding:5px 8px}#commands{gap:7px}#commands input{order:4;flex-basis:100%}}
+</style>
+<main>
+<header><h1>标题全幅对照　<b>800%</b></h1><div class="row">
+<a id="detail">局部核验</a><span>·</span><a id="prior">旧版对照</a><span>·</span><a href="./index.html">全部结果</a>
+</div></header>
+<nav aria-label="款式选择">
+<select id="cat" aria-label="分类"><option value="main">大标题</option><option value="section">小标题</option><option value="framed">小标题加框</option></select>
+<select id="design" aria-label="款式"></select>
+<button id="prev">上一款</button><button id="next">下一款</button>
+</nav>
+<div class="row" id="bar"><div class="row"><strong>全图定位</strong><select id="mode" aria-label="差异类型"><option value="0">暗底色差</option><option value="1">透明度差</option><option value="2">边缘跳变</option><option value="3">最大偏差</option><option value="-1">隐藏标记</option></select>
+<span id="guide">点击定位到任意位置，橙色越深表示数值越高</span></div><button id="worst">定位最大差异</button></div>
+<div id="mapbox"><canvas id="map" aria-label="原稿全图与差异分布"></canvas></div>
+<div id="commands" class="row">
+<button id="original">原稿切图</button><input type="range" id="split" aria-label="原稿所占比例" min="0" max="100" value="50"><button id="code">SVG</button>
+<button id="equal">左右对照</button><button id="bg">浅色底</button>
+</div>
+<div id="error" role="alert"></div>
+<div id="stage" tabindex="0" aria-label="左边为 Photoshop 无字切图，右边为导出 SVG。拖动画面或按方向键平移，按空格切换。">
+<img id="vector" alt="导出的 SVG"><div id="ps"><img id="ref" alt="Photoshop 无字切图"></div><div id="rule"></div>
+</div>
+<footer><div id="metrics"></div><span id="pos"></span><span>拖动平移　·　空格切换原稿与 SVG</span></footer>
+<details><summary>如何读这张图</summary>
+<p>左侧显示 Photoshop 导出的无字 PNG，右侧显示当前代码版下载的 SVG。两个画面按原稿尺寸放大 8 倍，使用同一组坐标。点击上方原稿缩略图或拖动画面即可查看边角，白线可以拖动。上下留白用于居中显示较窄的标题。</p>
+<p>每格覆盖原尺寸 40 × 40 像素，最外一格按实际尺寸计算。暗底色差为两图合成到深色背景后的 RGB 平均绝对差，透明度差为 Alpha 平均绝对差，量程均为 0 至 255。最大偏差包含色差和透明度差。边缘跳变记录与原像素网格对齐的短距离亮度突变，图标和刻度也可能产生跳变。橙色标记按当前款式归一化，帮助定位需要检查的区域。</p>
+<p>数值来自 Chrome 对整个画布的分块扫描。PNG 放大后自带插值，清晰的矢量边界与它会有差异。显示底色的切换只影响对照画面。</p></details>
+</main>
+<script>
+const items=/*DATA*/[];
+const $=id=>document.getElementById(id);
+const cat=$('cat'),design=$('design'),stage=$('stage'),canvas=$('map'),ref=$('ref'),svg=$('vector'),split=$('split');
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+let v,cx,cy,drag,serial=0,ready=false;
+function ratio(n){
+  split.value=n;
+  stage.style.setProperty('--pct',split.value+'%');
+  $('rule').hidden=+split.value===100||+split.value===0;
+  for(const [id,pos] of [['original',100],['code',0],['equal',50]]) $(id).classList.toggle('active',+split.value===pos);
+}
+function paint(){
+  if(!ready)return;
+  const W=stage.clientWidth,H=stage.clientHeight;
+  const dx=Math.min(W/16,v.width/2),dy=Math.min(H/16,v.height/2);
+  cx=clamp(cx,dx,v.width-dx);cy=clamp(cy,dy,v.height-dy);
+  const x=Math.round(W/2-cx*8),y=Math.round(H/2-cy*8);
+  for(const img of [ref,svg]){img.style.left=x+'px';img.style.top=y+'px'}
+  const w=canvas.clientWidth,h=canvas.clientHeight,scale=window.devicePixelRatio||1;
+  const sx=w/v.width,sy=h/v.height;
+  canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale);
+  const c=canvas.getContext('2d');
+  c.scale(scale,scale);
+  c.drawImage(ref,0,0,w,h);
+  const mode=+$('mode').value;
+  if(mode>=0){
+    const max=Math.max(0.00001,...v.cells.map(r=>r[mode]));
+    v.cells.forEach((r,i)=>{
+      if(r[mode]<=0)return;
+      c.fillStyle='rgba(255,135,58,'+(.72*Math.pow(r[mode]/max,.72))+')';
+      c.fillRect((i%v.cols)*v.cell*sx,Math.floor(i/v.cols)*v.cell*sy,v.cell*sx,v.cell*sy);
+    });
+  }
+  c.strokeStyle='#88f8ff';c.lineWidth=2;
+  c.strokeRect((cx-dx)*sx+1,(cy-dy)*sy+1,dx*2*sx-2,dy*2*sy-2);
+  $('pos').textContent='中心坐标  '+cx.toFixed(1)+' , '+cy.toFixed(1);
+}
+function worst(){
+  if(!v)return;
+  const m=Math.max(0,+$('mode').value);
+  const i=v.cells.reduce((j,a,k)=>a[m]>v.cells[j][m]?k:j,0);
+  cx=(i%v.cols+.5)*v.cell;cy=(Math.floor(i/v.cols)+.5)*v.cell;paint();
+}
+async function show(target){
+  const token=++serial;ready=false;
+  v=items.find(a=>a.id===design.value);
+  $('error').textContent='';
+  const base='./'+v.id+'/';
+  $('detail').href=base+'index.html';$('prior').href='./compare.html#'+v.id;
+  const useTarget=Array.isArray(target)&&target.length===2&&target.every(Number.isFinite);
+  history.replaceState(null,'','#'+v.id+(useTarget?'/'+target.join('/'):''));
+
+  for(const img of [ref,svg]){img.width=v.width*8;img.height=v.height*8}
+  ref.src='../Photoshop无字切图/'+v.reference.split('/').map(encodeURIComponent).join('/');
+  svg.src=base+v.id+'.svg';
+  $('metrics').textContent=v.width+' × '+v.height+'　·　暗底平均色差 '+v.darkMae.toFixed(3)+'　·　透明度差 '+v.alphaMae.toFixed(3);
+  try{
+    await Promise.all([svg.decode(),ref.decode()]);
+    if(token!==serial)return;
+    ready=true;
+    if(useTarget){ [cx,cy]=target;paint() }
+    else worst();
+  }catch(err){if(token===serial)$('error').textContent='未能加载原稿或 SVG。请核对组件库中的无字切图目录和核验文件。'}
+}
+function list(id,target){
+  const group=items.filter(a=>a.category===cat.value);
+  design.replaceChildren(...group.map(a=>new Option(a.name+'  ·  '+a.id,a.id)));
+  if(id)design.value=id;
+  return show(target);
+}
+function load(){
+  const [id,...point]=location.hash.slice(1).split('/');
+  const a=items.find(t=>t.id===id)||items.find(t=>t.id==='main-material-040')||items[0];
+  cat.value=a.category;list(a.id,a.id===id?point.map(Number):null);
+}
+function move(n){design.selectedIndex=(design.selectedIndex+n+design.length)%design.length;show()}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+cat.onchange=()=>list();design.onchange=show;
+split.oninput=()=>ratio(split.value);$('equal').onclick=()=>ratio(50);
+$('original').onclick=()=>ratio(100);$('code').onclick=()=>ratio(0);
+$('mode').onchange=paint;$('worst').onclick=worst;
+$('bg').onclick=()=>{
+  const light=$('bg').textContent==='浅色底';
+  document.documentElement.style.setProperty('--base',light?'#eff4f9':'#080f19');
+  $('bg').textContent=light?'深色底':'浅色底'
+};
+function locate(e){
+  const r=canvas.getBoundingClientRect();cx=v.width*(e.clientX-r.left)/r.width;cy=v.height*(e.clientY-r.top)/r.height;paint()
+}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);locate(e)};
+canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId))locate(e)};
+stage.onpointerdown=e=>{
+  if(!ready)return;
+  stage.setPointerCapture(e.pointerId);
+  const rule=!$('rule').hidden&&Math.abs(e.clientX-$('rule').getBoundingClientRect().left)<18;
+  drag={x:e.clientX,y:e.clientY,cx,cy,rule};
+};
+stage.onpointermove=e=>{
+  if(!drag||!stage.hasPointerCapture(e.pointerId))return;
+  if(drag.rule)ratio(clamp((e.clientX-stage.getBoundingClientRect().left)*100/stage.clientWidth,0,100));
+  else{cx=drag.cx+(drag.x-e.clientX)/8;cy=drag.cy+(drag.y-e.clientY)/8;paint()}
+};
+stage.onlostpointercapture=()=>drag=null;
+document.addEventListener('keydown',e=>{
+  if(e.target.closest('button,select,input,summary,a'))return;
+  if(e.key===' '){e.preventDefault();ratio(+split.value===100?0:100)}
+  const a={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+  if(a){e.preventDefault();const step=e.shiftKey?40:6;cx+=a[0]*step;cy+=a[1]*step;paint()}
+});
+window.onresize=paint;window.onhashchange=load;load();
+</script>
+</html>

@@ -1,0 +1,212 @@
+.motion-intro {
+  padding: 12px 0 23px;
+}
+.motion-intro h1 {
+  margin: 0 0 6px;
+  color: #eff5f6;
+  font-size: clamp(28px, 2.5vw, 37px);
+  font-weight: 650;
+}
+.motion-intro p {
+  color: #a6b6c5;
+  font-size: 13px;
+  line-height: 1.65;
+}
+.motion-categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 23px;
+}
+.motion-categories button {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px 16px;
+  border: 1px solid #293640;
+  border-radius: 7px;
+  background: var(--ws-panel);
+  color: #bac9d6;
+  text-align: left;
+}
+.motion-categories button strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+.motion-categories small {
+  margin-left: auto;
+  padding: 2px 7px;
+  background: #ffffff0b;
+  border-radius: 4px;
+  font: 11px/1.5 var(--ws-mono, monospace);
+}
+.motion-categories button[aria-current='page'] {
+  border-color: var(--ws-accent-border);
+  background: var(--ws-accent-bg);
+  color: var(--ws-accent-fg);
+}
+.motion-categories button:hover,
+.motion-play:hover {
+  border-color: var(--ws-accent-border);
+}
+.motion-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 12px;
+}
+.motion-play {
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #afbdc9;
+  border: 1px solid #2d3943;
+}
+.motion-search {
+  margin-left: auto;
+}
+.motion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(168px, 100%), 1fr));
+  gap: 12px;
+}
+.motion-grid.is-linear {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.motion-card {
+  position: relative;
+  min-width: 0;
+  border: 1px solid #28353e;
+  border-radius: 7px;
+  background: var(--ws-panel);
+  overflow: hidden;
+}
+.motion-card:hover,
+.motion-card:focus-within {
+  border-color: var(--ws-accent-border);
+}
+.motion-card-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  min-height: 148px;
+  background: var(--ws-motion-stage);
+}
+.motion-grid.is-linear .motion-card-stage {
+  padding: 14px;
+  min-height: 100px;
+}
+.motion-card-foot {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 47px;
+  padding: 10px 37px 10px 12px;
+  border-top: 1px solid #202c34;
+}
+.motion-caption {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.motion-caption i {
+  width: 5px;
+  height: 12px;
+  transform: skewX(-16deg);
+  border-radius: 1px;
+}
+.motion-card-foot h2 button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #e0e8ed;
+  text-align: left;
+}
+.motion-card-foot h2 svg {
+  color: #78938e;
+  flex-shrink: 0;
+}
+.motion-card-foot h2 button::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+}
+.motion-favorite {
+  position: absolute;
+  right: 7px;
+  bottom: 8px;
+  padding: 7px;
+  border-radius: 4px;
+  color: #98a9b5;
+}
+.motion-favorite:hover,
+.motion-favorite[aria-pressed='true'] {
+  color: var(--ws-accent-fg);
+  background: var(--ws-accent-bg);
+}
+.catalog-motion-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ws-accent-fg);
+  font-size: 12px;
+}
+@media (max-width: 650px) {
+  .motion-categories {
+    gap: 5px;
+    margin-bottom: 14px;
+  }
+  .motion-categories button {
+    padding: 9px 7px;
+    gap: 4px;
+  }
+  .motion-categories button > svg {
+    display: none;
+  }
+  .motion-categories button strong {
+    font-size: 12px;
+  }
+  .motion-categories small {
+    font-size: 10px;
+    padding-inline: 3px;
+  }
+  .motion-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .motion-grid.is-linear {
+    grid-template-columns: 1fr;
+  }
+  .motion-card-stage {
+    min-height: 121px;
+  }
+  .motion-search {
+    width: 100%;
+    flex-basis: 100%;
+  }
+  .motion-card-foot {
+    padding: 8px 28px 9px 9px;
+  }
+  .motion-card-foot h2 button {
+    font-size: 12px;
+  }
+  .motion-card-foot h2 svg {
+    display: none;
+  }
+}
+
+.catalog-motion-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0 0 16px;
+}

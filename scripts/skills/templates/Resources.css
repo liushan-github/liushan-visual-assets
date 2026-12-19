@@ -1,0 +1,73 @@
+.aether-resources {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  background: #0b192b;
+  border-bottom: 1px solid #223852;
+  color: #c6ddf4;
+  color-scheme: dark;
+  font:
+    13px system-ui,
+    sans-serif;
+}
+.aether-resources strong {
+  color: #e8f5ff;
+  font-size: 16px;
+  letter-spacing: 0.06em;
+  margin-right: 6px;
+}
+.aether-resources :is(button, select, input:not([type='checkbox'])) {
+  min-width: 0;
+  max-width: 100%;
+  font: inherit;
+  padding: 0 11px;
+  height: 34px;
+  color: inherit;
+  border: 1px solid #2d4765;
+  background: #0e2137;
+  border-radius: 6px;
+}
+.aether-resources label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.aether-resources input[type='checkbox'] {
+  accent-color: #58dbed;
+  margin: 0;
+}
+.aether-resources :is(button, select) {
+  cursor: pointer;
+}
+.aether-resources button {
+  order: 1;
+  margin-left: auto;
+  background: #11314a;
+  color: #75d9ff;
+  border-color: #28567b;
+}
+.aether-resources :is(button, select, input):hover {
+  border-color: #509bc3;
+}
+.aether-resources :focus-visible {
+  outline: 2px solid #58dbed;
+  outline-offset: 2px;
+}
+@media (max-width: 690px) {
+  .aether-resources {
+    gap: 10px;
+    padding: 14px;
+  }
+  .aether-resources strong {
+    flex-basis: 100%;
+  }
+  .aether-resources select {
+    flex: auto;
+  }
+  .aether-resources button {
+    margin: 0;
+  }
+}

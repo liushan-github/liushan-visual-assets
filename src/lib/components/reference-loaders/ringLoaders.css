@@ -1,0 +1,113 @@
+.aether-ring-load-svg {
+  display: block;
+  overflow: visible;
+}
+.aether-ring-load-label,
+.aether-ring-load-value {
+  font-family: Arial, 'Helvetica Neue', sans-serif;
+  text-anchor: middle;
+  dominant-baseline: central;
+  user-select: none;
+}
+.aether-ring-load-label {
+  font-size: 7.3px;
+  font-weight: 600;
+  letter-spacing: 1.15px;
+}
+.aether-ring-load-value {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.45px;
+  font-variant-numeric: tabular-nums;
+}
+.aether-ring-load-spin,
+.aether-ring-load-reverse,
+.aether-ring-load-needle,
+.aether-ring-load-dot,
+.aether-ring-load-breathe,
+.aether-ring-load-active,
+.aether-ring-load-gauge-glint {
+  animation-duration: var(--aether-ring-period);
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-play-state: var(--aether-ring-play);
+  transform-origin: 0 0;
+}
+.aether-ring-load-spin {
+  animation-name: aether-ring-load-orbit;
+}
+.aether-ring-load-reverse {
+  animation-name: aether-ring-load-orbit;
+  animation-direction: reverse;
+}
+.aether-ring-load-needle {
+  animation-name: aether-ring-load-scan;
+  animation-timing-function: ease-in-out;
+}
+.aether-ring-load-dot,
+.aether-ring-load-gauge-glint {
+  animation-delay: calc(var(--aether-ring-delay, 0) * var(--aether-ring-period));
+}
+.aether-ring-load-dot {
+  animation-name: aether-ring-load-dot-pulse;
+}
+.aether-ring-load-breathe,
+.aether-ring-load-active {
+  animation-name: aether-ring-load-breathe;
+}
+.aether-ring-load-gauge-glint {
+  animation-name: aether-ring-load-glint;
+}
+@keyframes aether-ring-load-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes aether-ring-load-scan {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  46% {
+    transform: rotate(190deg);
+  }
+  70% {
+    transform: rotate(86deg);
+  }
+}
+@keyframes aether-ring-load-dot-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.94;
+  }
+}
+@keyframes aether-ring-load-breathe {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.24);
+  }
+}
+@keyframes aether-ring-load-glint {
+  0%,
+  10%,
+  100% {
+    opacity: 0;
+  }
+  3% {
+    opacity: 0.92;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aether-ring-load-svg * {
+    animation-play-state: paused !important;
+  }
+}

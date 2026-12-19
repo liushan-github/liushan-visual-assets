@@ -1,0 +1,200 @@
+@import "tailwindcss" source(none);
+/* Only application code supplies utility classes. Exclude the large SVG
+   catalogues and generated visual comparison reports from class scanning. */
+@source "../index.html";
+@source "./**/*.ts";
+@source "./**/*.tsx";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --font-display: 'Rajdhani', 'PingFang SC', 'Inter', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #04070d;
+    color: #e2e8f0;
+    overflow-x: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Precision architectural dot + hairline grid for preview stage */
+.dv-stage-grid {
+  background-color: #04070d;
+  background-image:
+    radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px),
+    linear-gradient(to right, rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px, 96px 96px, 96px 96px;
+}
+
+.dv-stage-grid-subtle {
+  background-color: #03060c;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(14, 165, 233, 0.09), transparent 58%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+}
+
+/* Subtle scanline overlay */
+.dv-scanlines {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.018) 0px,
+    rgba(255, 255, 255, 0.018) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+/* Custom sleek dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.35);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.45);
+}
+
+/* Range input industrial styling */
+input[type="range"].dv-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.2);
+  outline: none;
+}
+input[type="range"].dv-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--dv-accent, #00f0ff);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  cursor: pointer;
+  box-shadow: 0 0 8px var(--dv-accent, #00f0ff);
+  transition: transform 0.15s ease;
+}
+input[type="range"].dv-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+/* Core Component Keyframe Animations */
+@keyframes dv-spin-cw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes dv-spin-ccw {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes dv-dash-flow {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -1000; }
+}
+
+@keyframes dv-dash-flow-reverse {
+  from { stroke-dashoffset: -1000; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes dv-scan-y {
+  0% { transform: translateY(-100%); opacity: 0; }
+  15% { opacity: 0.75; }
+  85% { opacity: 0.75; }
+  100% { transform: translateY(420%); opacity: 0; }
+}
+
+@keyframes dv-scan-x {
+  0% { transform: translateX(-120%); opacity: 0; }
+  20% { opacity: 0.85; }
+  80% { opacity: 0.85; }
+  100% { transform: translateX(220%); opacity: 0; }
+}
+
+@keyframes dv-pulse-soft {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+@keyframes dv-eq-bar {
+  0%, 100% { transform: scaleY(0.22); opacity: 0.45; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
+@keyframes dv-hex-ripple {
+  0%, 100% { opacity: 0.18; transform: scale(0.84); }
+  50% { opacity: 1; transform: scale(1.03); }
+}
+
+@keyframes dv-wave-node {
+  0%, 100% { transform: translateY(-10px); opacity: 0.45; }
+  50% { transform: translateY(10px); opacity: 1; }
+}
+
+@keyframes dv-blip {
+  0%, 100% { opacity: 0.15; transform: scale(0.7); }
+  30% { opacity: 1; transform: scale(1.25); }
+  65% { opacity: 0.3; transform: scale(0.9); }
+}
+
+@keyframes dv-cube-scan {
+  0%, 100% { transform: translateY(-16px); opacity: 0.35; }
+  50% { transform: translateY(16px); opacity: 1; }
+}
+
+.dv-anim-spin-cw {
+  animation: dv-spin-cw var(--dv-dur, 8s) linear infinite;
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+}
+
+.dv-anim-spin-ccw {
+  animation: dv-spin-ccw var(--dv-dur, 10s) linear infinite;
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+}
+
+.dv-anim-pulse {
+  animation: dv-pulse-soft var(--dv-dur, 2.2s) ease-in-out infinite;
+}
+
+.dv-anim-eq {
+  animation: dv-eq-bar var(--dv-dur, 1.4s) ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+
+.dv-anim-hex {
+  animation: dv-hex-ripple var(--dv-dur, 1.8s) ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.dv-anim-blip {
+  animation: dv-blip var(--dv-dur, 2.4s) ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}

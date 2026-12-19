@@ -1,0 +1,7310 @@
+[
+  {
+    "id": "main-material-019",
+    "focus": [
+      1159.125,
+      45.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1128,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "青色短线左侧的矩形凸起已消失，短线转入斜边后仍可辨细小阶梯，接近原稿。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色短横线左侧与底板的交界自然，转斜处没有凸台、接缝或新的方向偏移。"
+    },
+    "file": "a46728028c9b3146ab5560d1738299f485680cd12402c3ce8cdb6b1c070c401a",
+    "prior": [
+      0.32504,
+      0.18902,
+      5e-05
+    ],
+    "images": {
+      "peer-first.webp": "a7bad86f61b519f2cdc16eead9885bfcc5692c1678426686a9bc3fac2e948f67",
+      "peer-ps.png": "c111107265db3f69b22ceaff944d42f6137f87be15fcc82026702c37bb3622ba",
+      "peer.png": "0ecb2244e32d0ba7c96605da8e2cf3d249b8a815f69c2f7d4b64f3849866e80f",
+      "peer-r1.webp": "73de5ec1b9a7007dd01bbce6e1b09e73b87e84e34ff5de0b5e0ba1f1f9564185"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "下沿青色短线左端平齐，斜向上转折处未见旧版的矩形凸起，蓝色内轨连续。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-001",
+    "focus": [
+      1440.0,
+      196.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1440,
+      188,
+      160,
+      56
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "右端白蓝轨接缝和截光已消失，蓝色光晕与斜标恢复，亮线斜缘仍有与 PS 相近的小台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "白色折角上方斜光延续，蓝色刻纹和折线间距正确，边缘接近原稿。"
+    },
+    "file": "c617d1cf1318bac8926fb2932f11473b36af2b23f821cc47796c8e8a40a7f944",
+    "prior": [
+      0.46007,
+      0.91058,
+      4e-05
+    ],
+    "images": {
+      "peer-first.webp": "9c4377989bc3cfe7526d1f4c5c7ff579b9591d5e676a9bdb9784827999dd6a99",
+      "peer-ps.png": "7810d16890262ed8c120e1fd9c9ee0f8fc3a9ecc4ddfd1b76585d00fbc05ec79",
+      "peer.png": "06f59cdac7b87705dbfd902141e22f1213b52b84e131f01346aa9e88aa20d0b7",
+      "peer-r1.webp": "253fc49f70a3a1c95d9ed40539275ccfc1a5fc18ab8223d77f10738f5849f06a"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "白色折角处的蓝光向上延伸，青蓝斜标对齐，阶梯感与 PS 原稿相近。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-032",
+    "focus": [
+      1092.125,
+      131.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1034,
+      104,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "箭头下的短蓝光和横向反光恢复，深蓝底不再发黑，横光略宽亮。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "复看完整深蓝底板，上轮约（1092，132）处偏蓝的横带已不明显，亮光向下渐暗的位置与原稿对应。"
+    },
+    "file": "fa8fbc64c3c5ae2089e3c47c3bb9abf5cc5dba7c3b20d4b7eb4387fee212e239",
+    "prior": [
+      1.36547,
+      6.5955,
+      0.00656
+    ],
+    "images": {
+      "peer-first.webp": "6350698fc7c26467ae763bca3d88157ca59c283cb715182162862551b1f20794",
+      "peer-ps.png": "39d13375b410a5f9fa9eb35117f53977fc3d31881b05a0d4881da0bf3d41d039",
+      "peer.png": "5f846eaec8c7e3fb8c010ee0d724197e09d96f62f2767d0b3fda2566e35b5fdb",
+      "peer-r1.webp": "a4d656e210885cf958ee3a414637af48ee2c61eb421ba6f8398dd9d9d2cfe776",
+      "peer-r2.webp": "3f1edbf7e7443b74253e79a1327763effc0e2ed1bbd1abb547e962782b24ac5b"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "蓝底上方亮光与深色下缘过渡完整。约（1078，137）的底光略偏亮、偏蓝，仍能看到很浅的横向色阶。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "notice",
+        "note": "上方横光到下方暗底的过渡完整，约（1092，132）处仍有一片偏亮偏蓝的浅色阶，蓝通道平均高约三档。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-039",
+    "focus": [
+      1595.625,
+      231.125,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1551,
+      216,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "蓝灰反光弧带已加宽，视觉厚度接近原稿，弧带与白色斜轨的交点略偏左、边缘偏硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝灰反光与白色斜轨交点自然，原有多边形暗斑未再次出现。"
+    },
+    "file": "26e9177938a4d76456b8c124bd83a609395b6c853abb78368deeff69539fceee",
+    "prior": [
+      0.89804,
+      1.11342,
+      0.01059
+    ],
+    "images": {
+      "peer-first.webp": "e384d9f0a27eeee3321374da76c4fa8d24be6304ca823b7d197f2fe31ada07f9",
+      "peer-ps.png": "e010d8065b1fb215865f99ba901b1bdfbda450999e2dde31a27ccdf6cbfe42d3",
+      "peer.png": "50786668338dbc60a43bb9827a6415ac5658b6bb7c05057b43701a2bb17a93d7",
+      "peer-r1.webp": "1539712854c09182e81597774f00b7a86ef15062e2d02beb5c2e0539c5f0ee54",
+      "peer-r2.webp": "b4f51b4cdeff0c5df891e0ea939ddde63a4885c753b0bc1e677f44cb4a303b15"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "白色斜轨和蓝灰反光宽度恢复，反光带中央约 (1605,239) 多了一小段淡暗的多边形色斑。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "全窗复查白色斜轨上方的蓝灰反光，上一轮中央的多边形暗斑已消失，渐隐连续。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-056",
+    "focus": [
+      754.125,
+      2.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      752,
+      0,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "左右浅蓝横线均已对齐。在 800% 的 0、2 号窗中，亮度中心由约 15.8 修正到 24.0，与原图同高。斜条未越过横轨。浅蓝拐角仍更尖，底部双线间暗隙更清楚。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "完整窗口内上沿斜条与蓝色横轨接合，第二条末端没有黑缝。右侧浅蓝折角与下行斜轨的位置和原稿相符。"
+    },
+    "file": "6ddd77698927b459d88c7fb8fd5f231a64eb3a7536afb2cb278eeedd25c1f083",
+    "prior": [
+      1.31208,
+      3.11331,
+      0.00739
+    ],
+    "images": {
+      "peer-first.webp": "89e38b585b3c4f853ff556c1cf6f1220ce2da6664bbfc5bcb9ba3be8fb958361",
+      "peer-ps.png": "3b4ada74fb9bec00b39cedfa8b72c3e62f19d29dc8073b40179b33682f275857",
+      "peer.png": "7515e98e7257c983c56e328d1b02499ab72e3f1ee636a40911e76bac394c7a4c",
+      "peer-r1.webp": "ef3c84de473e01b7c468d928ed2ae2d6683fe8cc84893d815392ca2e4bc53f16",
+      "peer-r2.webp": "a477634dbed564bb27abd30cfab3e8a595f7ea342f480b65a2ec71582b79440a"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "两根蓝色斜条顶端与横轨之间的暗缝消失。完整窗口中浅蓝斜轨与原稿同位，折角的柔光连贯。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "两根蓝色斜条与上轨交界没有暗缝，左上横线粗细与原稿一致，斜条底端也未越界。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-062",
+    "focus": [
+      1609.5,
+      120.125,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1597,
+      81,
+      105,
+      63
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "三盏蓝灯旁的深蓝玻璃弧带已恢复，两侧亮轨连贯，边缘有近似 PS 原图的细小台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色灯点下方玻璃弧带完整，蓝色亮边的软化宽度与原稿接近。"
+    },
+    "file": "cd74a780c6c96a70c79d8f6882874c5cbb19ee9cb5c591442befbefdcf3c6eb6",
+    "prior": [
+      0.37957,
+      0.48336,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "9996d37cc81d460e02072455d5cba1cc031033e0f9678d8bbab3e20b4d5c84aa",
+      "peer-ps.png": "732ab87dc12c74be9a0a698d2646d93ede5a7f9c7ada70b81578bf744ed02efb",
+      "peer.png": "cb379e002919546b2f426b49bdf5e51397c6fc37108a79dc7bc3c309ee673dcc",
+      "peer-r1.webp": "f72404dc434322fbf990766229b21de872d0d40a03edba4496d77ca73bb4f53c"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝色玻璃弧带与青色灯点完整，光晕顺着双轨渐隐。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "framed-018",
+    "focus": [
+      235.0,
+      69.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      235,
+      36,
+      94,
+      72
+    ],
+    "window": 2,
+    "initial": {
+      "status": "fix",
+      "note": "原稿下方金线有亮黄色光芯，上面一条更暗。SVG 下线变成暗赭色实线，上线反而更亮。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "下道金色横线恢复了亮黄光芯与暖色外晕，上道横线相应变暗，原先上下亮度反转已消除。"
+    },
+    "file": "2d5f5896e331897eb4ef177c3f0a29e2c65d447518d5dc6d6bfdced00aa3ef32",
+    "prior": [
+      0.9284,
+      1.57698,
+      0.00248
+    ],
+    "images": {
+      "peer-first.webp": "9de67b60292fc0c529812788c7aa580096c98b2e4901c83f150a998d77b23435",
+      "peer-ps.webp": "91ebde43ddbf6824770443eed62ce3eeadfed91ffa569e42cc7c3aa3d63bb57e",
+      "peer.webp": "ed66bcfe587c7cea6c336c5c8b45f5c9c69149bb43c521b405bdb53128b5e01a"
+    }
+  },
+  {
+    "id": "main-design-002",
+    "focus": [
+      1259.75,
+      75.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      36,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "fix",
+      "note": "右上方青蓝弧带可见两道直切拼缝，一枚微光点被截去一角。底部平行蓝线的转折也有短色块。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "右侧青蓝弧带原有两处直切拼缝均已消失，小光点与下方平行轨道过渡连续。"
+    },
+    "file": "74873092ff393bffb9a623de77d89237103c7471f0f5433c8b5fc09869cbfe5b",
+    "prior": [
+      1.04031,
+      1.55423,
+      0.00723
+    ],
+    "images": {
+      "peer-first.webp": "d81e3afc63cd403d808404a3283dbd6ec05079acc1d96a3800430676181eb40c",
+      "peer-ps.webp": "20868fbfb144db43d5c4c33c09f30d32329758f05c80de251dee5b9cd5c8e466",
+      "peer.webp": "baae4d52ee392d41ea620ef7c9d70716540cfd5f75c65566761f4cb43fa155c0"
+    }
+  },
+  {
+    "id": "main-material-024",
+    "focus": [
+      933.75,
+      55.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      36,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "fix",
+      "note": "蓝白光芯的上半部出现多段横向亮带，左端有矩形截断痕迹，原图是连续柔光。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "白色亮心上方恢复平滑蓝色渐变，上一轮的水平切缝和矩形截断均未再看到。"
+    },
+    "file": "77ca873898a02692999fcd189fe80d05de7693cb9e15b7c67661dd0d8472e6b0",
+    "prior": [
+      0.4173,
+      0.49459,
+      0.00754
+    ],
+    "images": {
+      "peer-first.webp": "cd50aa388eaa51d522aec583220cc5b1cee6e181731efac27c2284d8672416b3",
+      "peer-ps.webp": "1f66aea5b59bd5bed0e927db13a2f91cc71ccd9d66cf5e091784194cfed59641",
+      "peer.webp": "65c832ae751db15a5a319bf6423ec42983826b5d528eee92d2ca396c9a95e586"
+    }
+  },
+  {
+    "id": "main-material-030",
+    "focus": [
+      941.0,
+      92.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      72,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "fix",
+      "note": "青白亮心的上下两侧有清晰斜向切线，右端光晕呈矩形截停。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色光束上下两侧明暗连续，右上角矩形亮块已消失，附近弱蓝色反光仍保留。"
+    },
+    "file": "7f9234d7b335fbc58063e1301c83a11e419525c032d071b36493b8d06923a7f7",
+    "prior": [
+      0.50392,
+      0.85926,
+      0.00095
+    ],
+    "images": {
+      "peer-first.webp": "8233b8c0720ff9e4968ae333eb7caa41246210dcad36ff83f67d791d89ee67d4",
+      "peer-ps.webp": "2461db45602a8466f19b3d84f0a5300d0765e0f59833ff572d21d71f2daa6ecf",
+      "peer.webp": "31ee76add1ce35d71a25a1a98bb5770332465ed69ad7f80f66bc773da43e986f"
+    }
+  },
+  {
+    "id": "main-material-034",
+    "focus": [
+      942.25,
+      113.125,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      64,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "fix",
+      "note": "白色光芯上方靠右有一道短竖缝，深蓝到青色的光晕被切断。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "白色光芯右上方的竖向亮度切口消失，青色光晕向两侧自然收窄。"
+    },
+    "file": "28ce52a4977210a57c450b309ca68c9eb15e82502f82e72ca8b70664b1653547",
+    "prior": [
+      0.44159,
+      0.67219,
+      0.01522
+    ],
+    "images": {
+      "peer-first.webp": "7576e6b6feac13549fdc093803eab220b13dc2909f9e9dabaa5620856f27ef44",
+      "peer-ps.webp": "2f6154e930d9aa6656317d2c6d67f3827c711ac7b2f9fa9c6c082b1072ecb4a3",
+      "peer.webp": "ca495d91cfd420d60933904b342236acf4abc0a7d8175deceba3c4098d79ee29"
+    }
+  },
+  {
+    "id": "main-material-039",
+    "focus": [
+      944.625,
+      69.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      32,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "fix",
+      "note": "中央白色光带上下可见横向切缝，光斑顶部有平切痕，蓝色下沿有小台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "光芯与蓝色横带在原有切缝处已连续，斜向光束顶端恢复了自然渐隐。"
+    },
+    "file": "b6d73dfdd3831a8bb741d9d63294b1ef69a5362e5f7aefe10669c4ec3d62120b",
+    "prior": [
+      0.60537,
+      1.20156,
+      0.01306
+    ],
+    "images": {
+      "peer-first.webp": "26fff5d8ea085ba967a2d3050b93e3f655ba5a096540fe299b5ed1e82dfc09b3",
+      "peer-ps.webp": "83d55b859f24ca2d67f1354ad2c1600bccc5a6139f21510407b7903da9e172b3",
+      "peer.webp": "85aa3f70aeaa368b0329a01da2aa3e95c3ecb26f104e7117782efa1db7c69dc4"
+    }
+  },
+  {
+    "id": "main-material-043",
+    "focus": [
+      754.75,
+      63.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      731,
+      42,
+      113,
+      43
+    ],
+    "window": 5,
+    "initial": {
+      "status": "fix",
+      "note": "底部蓝色斜条与上层底板交界处出现一条横贯的黑缝，原图此处有连续的蓝色过渡。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色斜条上缘的横贯黑缝已经消失，淡蓝光带从折线处连到第二、第三条上方，和原稿一致。"
+    },
+    "file": "07b9e1282b85247511656c5f0da47c49100d78083eb5b40e19235363c7ced979",
+    "prior": [
+      0.93333,
+      1.52623,
+      0.03525
+    ],
+    "images": {
+      "peer-first.webp": "4c2972ae113b77e5bd4c9637fb01749b18915d7d0636ef4c93f853efe34b6eab",
+      "peer-ps.webp": "9066f0cbc6c507937804149cf9c156cb283c376e9719a31baf24717f82d33693",
+      "peer.webp": "bf899c873746d3e7d5bd677e5f6c1ca3f02eb92e219d10ddca8b0b7e14c23848"
+    }
+  },
+  {
+    "id": "main-set62-034",
+    "focus": [
+      1135.0,
+      41.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1081,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "fix",
+      "note": "第5号窗口 右下的星网细斜线在多个交点被深蓝遮片截断，星点位置正常。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "星网交点处的斜线重新连通，细线进入两侧主线前未见遮断。"
+    },
+    "file": "f621b828ef7753a9d831cb01b61b1099c0073edfc4aa5c0aa1ccc4f007940888",
+    "prior": [
+      1.70883,
+      2.35819,
+      0.03597
+    ],
+    "images": {
+      "peer-first.webp": "8e9cc7bfbf20b426f02c14ecf2e2ba89bc903f515fd8cb694738a74cb05dd916",
+      "peer-ps.webp": "9e3d999204b27a01029b7beedcdf5365214d4fe28d888ac7752d64e62c595d5d",
+      "peer.webp": "d0cbf8f2c4794e6b280e93299ef672200f676e7caacc588369bbd88f85bad2f0"
+    }
+  },
+  {
+    "id": "main-set62-035",
+    "focus": [
+      1141.375,
+      4.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1077,
+      0,
+      152,
+      112
+    ],
+    "window": 5,
+    "initial": {
+      "status": "fix",
+      "note": "第0号窗口 的蓝色横纹到 (1388,5) 附近骤然变软，整列可见纵向拼缝。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "橙色斜条左侧的纵向拼缝消失，细横纹间距和亮度接近原图。"
+    },
+    "file": "db35390ced1e906dc7e8d8902bdb3b9d2fd7ede097e2a17c341eebb7f4e460d2",
+    "prior": [
+      1.38048,
+      2.60107,
+      0.00806
+    ],
+    "images": {
+      "peer-first.webp": "cbcf9da5d6c25097b5d630c660361a32bb9a1b9c3bfe5d5efef2df5e58f82385",
+      "peer-ps.webp": "faf45dc7569d104ee75cbe0bd5c84eae4f409f9896e0f10da67dfd5e3a542d4d",
+      "peer.webp": "e8d724b29531e92737f924641fb994a9b1c84dc006a467906e4f521d10de40c5"
+    }
+  },
+  {
+    "id": "main-set62-060",
+    "focus": [
+      1131.375,
+      119.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1081,
+      72,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "fix",
+      "note": "第5号窗口 光斑上方的斜光在 y129 左右被水平截断，横向光芯边沿另有矩形浅色拼接。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "白蓝亮芯上方斜光已完整渐隐，横向光斑的硬直拼缝消失。"
+    },
+    "file": "2a2f548d612b9ce8694fb32f3bfec271e5ba23bd1fcec38e62da5757e6107bcf",
+    "prior": [
+      0.4798,
+      0.88264,
+      0.0075
+    ],
+    "images": {
+      "peer-first.webp": "20b1c8b5c74742f87c35ecdd6157c18e90cc208b16f4415c9ea6c5c1460398ce",
+      "peer-ps.webp": "52ff79a5da8a4a62a59ebcb8376cb3dcda7efe97cbad479f1aa66d1fbbf96d27",
+      "peer.webp": "b75a08cd4a4e9b1ea29079c165c716973df8b3907e52a472c8419e777798a086"
+    }
+  },
+  {
+    "id": "main-set64-017",
+    "focus": [
+      1186.125,
+      5.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1128,
+      0,
+      94,
+      59
+    ],
+    "window": 5,
+    "initial": {
+      "status": "fix",
+      "note": "蓝色上沿下方出现一块左边与下边清楚可见的深蓝矩形，原稿是平滑过渡。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深蓝矩形补丁不再出现，整段从浅蓝过渡至深蓝，底部窄边未被遮住。"
+    },
+    "file": "c0308cff59a819a001babd1656b90538fd748327159f5af3e83f093cb0f35cca",
+    "prior": [
+      1.29259,
+      1.68142,
+      0.01533
+    ],
+    "images": {
+      "peer-first.webp": "2583f6e4a1a873078a95637d095056b0eac033ff6ea078647da3b9bd15f919ce",
+      "peer-ps.webp": "291b2bb7282786c5fc2319d93eb1819b09e932c945629d12d2363dde09675659",
+      "peer.webp": "cd293f2a63bc111c07bf347d6b551e7d467ce3ec060bf10da6a46e6489332a38"
+    }
+  },
+  {
+    "id": "main-set64-024",
+    "focus": [
+      946.125,
+      51.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      940,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "fix",
+      "note": "白色光芯上方呈现数道近水平分层，青蓝渐变有明显的硬边。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "亮心上面的硬横带已消失，白色高光向右逐步变蓝，过渡连续。"
+    },
+    "file": "95515bbb713d4732ed24fdc98c4a747672dc8534e3cb74043e8d2b5db0b65621",
+    "prior": [
+      0.41283,
+      0.48703,
+      0.00656
+    ],
+    "images": {
+      "peer-first.webp": "0708b7136485f1cd637f42a92dada7aec929547e7a575ebf53df98f2773b8c87",
+      "peer-ps.webp": "dfe0ecb5c6eef629ba569fceaf898771bd188bd65c9fb0f4f8b7a57854c2b5f3",
+      "peer.webp": "37893c1cdea938353247afafc9fc945945cbf6ed6630b404b05d7b47d9b6f703"
+    }
+  },
+  {
+    "id": "main-set64-030",
+    "focus": [
+      941.125,
+      92.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      72,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "fix",
+      "note": "光芯右上方有矩形亮斑边缘，光芯下方也有倾斜切线，原图没有这些分界。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "白色中心上下两道斜切痕和右上矩形边均消失，光晕连续。"
+    },
+    "file": "c3ab23003d22c3ba5ba672e7473656e59727f2005170740fa5a8ffc50b558a6f",
+    "prior": [
+      0.50251,
+      0.85978,
+      0.00092
+    ],
+    "images": {
+      "peer-first.webp": "6ebf74950ea0380b6f3eaafb3a8d2359cf32df81a006598833b5a07023aa0128",
+      "peer-ps.webp": "3b49479732c30373f870c41ed69d92efbbf80d22adcc442d668fa5d49516fc19",
+      "peer.webp": "e8472a3e3c96d80586444be228a035a423a553e7b0ebda5eee4b0ceefd9868dd"
+    }
+  },
+  {
+    "id": "main-set64-034",
+    "focus": [
+      979.25,
+      112.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      940,
+      64,
+      94,
+      72
+    ],
+    "window": 2,
+    "initial": {
+      "status": "fix",
+      "note": "光芯右侧外晕在取样窗左端可见竖向切口，下方光束也有细小斜切痕迹。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "光晕上方竖缝和下方细切线均已消失，尾端蓝色光束逐渐收窄。"
+    },
+    "file": "280a74f01c1ec5ba63e407b75a9929af5a7d0844dbd1ef28b2819dee8cf357f7",
+    "prior": [
+      0.40845,
+      0.6229,
+      0.01518
+    ],
+    "images": {
+      "peer-first.webp": "d813d3f2e5609b770dc5970fbef2e88068d59fa8ace6d7067e8272d7d441396c",
+      "peer-ps.webp": "20418fc649cbc484e1f8ab05c0e5fc7605b5eaabb7a580dd15d4217a645e5dd0",
+      "peer.webp": "7ed5fd584b804b5f7cdeb30adeed5f52ac85c161ee91121ab847a68358d1553c"
+    }
+  },
+  {
+    "id": "main-set64-039",
+    "focus": [
+      945.5,
+      68.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      32,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "fix",
+      "note": "白色光芯上方出现分层的横向直切边，穿过蓝色发光带的光束顶部被削平。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "白色光芯上方的横向切缝与硬边已消失，斜光上下两端的亮度变化自然。"
+    },
+    "file": "8feed796d9a5c796207fbc32dfab02919ac33b88112dae3bcef34ec6b5392db9",
+    "prior": [
+      0.5625,
+      1.09864,
+      0.01295
+    ],
+    "images": {
+      "peer-first.webp": "28247cd5cf9d697354e4f1a38734b694f1521f454a9f12909445f66e69293185",
+      "peer-ps.webp": "640749705281450f6827184df57fd02087bb7139633d7d47cd467d03b364e020",
+      "peer.webp": "3753034a664f75a143bb5eadc613100fabd25400467506117ee676b9915ec788"
+    }
+  },
+  {
+    "id": "main-set64-043",
+    "focus": [
+      754.75,
+      63.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      731,
+      42,
+      113,
+      43
+    ],
+    "window": 5,
+    "initial": {
+      "status": "fix",
+      "note": "斜切蓝色短条上方出现连续的黑色横缝，原图为蓝色柔光衔接。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "底板上沿与斜条之间恢复了连续的蓝色过渡，放大复查未见原先的横向黑缝。"
+    },
+    "file": "e8f39cdf28b20cf7834b1605aad07d061886842d6f8456ef8032935382973777",
+    "prior": [
+      0.93333,
+      1.52623,
+      0.03525
+    ],
+    "images": {
+      "peer-first.webp": "4c2972ae113b77e5bd4c9637fb01749b18915d7d0636ef4c93f853efe34b6eab",
+      "peer-ps.webp": "9066f0cbc6c507937804149cf9c156cb283c376e9719a31baf24717f82d33693",
+      "peer.webp": "bf899c873746d3e7d5bd677e5f6c1ca3f02eb92e219d10ddca8b0b7e14c23848"
+    }
+  },
+  {
+    "id": "framed-009",
+    "focus": [
+      706.625,
+      0.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      705,
+      0,
+      94,
+      72
+    ],
+    "window": 1,
+    "initial": {
+      "status": "notice",
+      "note": "青色上边线通直，但亮边仍比原稿锐，光晕向蓝底延伸的范围较小。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "顶边青色光芯的上下渐隐与原图接近，最顶行未再见整条压暗。整行各像素的最大通道差不超过 2 级。"
+    },
+    "file": "985b6ab6a95cf93afbe51350781e8027c6c61114d9c2302bc60ae96a9261fb55",
+    "prior": [
+      0.69002,
+      1.08751,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "25babf6b0f985e9b32695d5a100370f61867f6f980b1993bcd196081c5b4ffb0",
+      "peer-ps.png": "ee7b076f03bfe14b224fddb634a4425a093871afe41b38719bcb05faa9300c77",
+      "peer.png": "e17734e82d1729573e826bf39018c409fa4a05572ec8a62901ed3b20967f3700",
+      "peer-r1.webp": "dec501aeba5af62e2efec179f2edd5ab147c680aca87e3006dc352a684ba3d88",
+      "peer-r2.webp": "3a5616023b3f8e868395fa5f5c99e48ccb1cdd110b7d97218f588817d8881062"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "顶部青色细线重现了亮芯与上下两侧晕光，下面的蓝底没有新亮边。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "notice",
+        "note": "青色上沿的亮心与柔光宽度接近原稿，完整窗口最顶行略暗，未出现断口。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "framed-017",
+    "focus": [
+      82.125,
+      93.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      54,
+      62,
+      89,
+      82
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "白色与金色箭头尖端位置准确，背景调整后两条斜边仍比原稿锐，金色向左侧蓝底的过渡略偏冷。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "内白外黄的两个箭头斜率和尖端相符，蓝色底面透出的渐变层次保留。"
+    },
+    "file": "dd2cc6d10977235b8b3b785bc94c34436594fe6a8ac32d00b52816d534eccbb8",
+    "prior": [
+      0.41045,
+      0.46866,
+      0.00032
+    ],
+    "images": {
+      "peer-first.webp": "f67ac4d3e708b44b4ab4ce378d64cbca22c34e828ff6ef247bc6c0a5f203f59f",
+      "peer-ps.png": "c9e345ceafea64506d0162471096b7ff28086558373432c60309647427f0a18b",
+      "peer.png": "612cbc25f96072a5e6265cc4f2897ae2336af5b8e675cc49faa8a501e0650432",
+      "peer-r1.webp": "4ec7364f4e846f5ef9de0d416dbc281acdb3d62b79265b35038a6e3e2c83d829"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "白色和金色双箭头的尖端、相对大小与透明渐变均贴近原稿，未见锐化色边。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "framed-022",
+    "focus": [
+      575.125,
+      57.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      517,
+      36,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "浅蓝底边转斜线处不再有像素阶梯，但横线仍略高，线芯亮且缺少向两侧的扩散光。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "底部横线转向斜段时光芯连续。另查左边缘补拍窗，两段浅蓝竖线与斜线平顺连接，白色切角与蓝线之间的暗隙和原稿同宽，未见截光。"
+    },
+    "file": "3fceb255d2129e435149cc97b6a5b21773c79d7ec1edf93a98b9536042572c7c",
+    "prior": [
+      0.96434,
+      0.18656,
+      0.00257
+    ],
+    "images": {
+      "peer-first.webp": "b76888a54765fcfd3f57db2b2d5a81efaf485311b4ea511f8d07e643e6219403",
+      "peer-ps.png": "259516b44028ad6187f41dc46516ba8ca5d8ab25b3d7143bcc10156c27a0c21f",
+      "peer.png": "61a3e3003aefb63905cbf95737d28fdaf116d8b2727488d54060bfc57032a115",
+      "peer-r1.webp": "0d33f7636863047c0732d9e58b7245d5e29e488a53fd94d0e57e122a3401605e",
+      "peer-r2.webp": "c3a475eaed963e95c7875178667c38205019f921453ac12097e726345e357ea2"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "浅蓝底线在转向右上斜线前已对齐原稿，线芯外光恢复，斜段的微小明暗起伏两侧一致。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "右下边角横线与斜线交接位置吻合，蓝色线芯逐渐变细，斜段的点状起伏与原稿对应。"
+      }
+    ],
+    "extra": [
+      [
+        "左侧竖线",
+        4,
+        484
+      ]
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "framed-024",
+    "focus": [
+      968.0,
+      159.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      940,
+      144,
+      94,
+      72
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "蓝白纵向亮带宽度接近，左侧细青线仍偏亮且缺少侧光。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "对照整条青色竖线和宽白蓝反光，线宽和渐变方向吻合，未见多余亮边。"
+    },
+    "file": "dc1b5fbfd90b8c3bb1549d8fc8928fb3775113cd74e229b77dadd226d14d6591",
+    "prior": [
+      1.35152,
+      2.4488,
+      0.00291
+    ],
+    "images": {
+      "peer-first.webp": "38851bc176ea56c9a3795ac71ee2785fe473dfb8ffae0adaa840540ea02a2797",
+      "peer-ps.png": "be4d61de4cd2cb493aff1c04b56eaae9caaf1a7c8ef844a9e9b69a5bdcf4f664",
+      "peer.png": "946508ca8a9057cba5ffdbbf2d1a77361b82345a39496d603d20899a3aaa1d7f",
+      "peer-r1.webp": "fff078b20568befc97936998a45cb7e404782680b4ca920ecb598f7f4e1a084e",
+      "peer-r2.webp": "d169f6358e9a5a75d7058d5981ce7182359ef6205549c5dddc9fd19a82bbace2"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "细青竖线与宽白蓝渐变条的软边、间距恢复，右侧没有多余硬边。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "青色细线及白蓝宽竖条高光与 PS 软边相近，间隙均匀，右侧未见硬白边。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "framed-032",
+    "focus": [
+      810.625,
+      0.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      769,
+      0,
+      94,
+      72
+    ],
+    "window": 1,
+    "initial": {
+      "status": "notice",
+      "note": "三条斜切蓝条的间隔一致，底部止点与黑色空隙的交界仍比原稿硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "顶栏上沿原有的窄暗边消失，首行的最大通道差不超过 2 级。四段斜条与右侧蓝色竖线连续。"
+    },
+    "file": "ddd1c7e3928d9a8bffe119f6bb43531544ac8ddb01e9a32b5890caf2139d07fe",
+    "prior": [
+      0.60813,
+      0.89768,
+      0.00177
+    ],
+    "images": {
+      "peer-first.webp": "80399b573d6b0ab77d4d1a86d21f90c69c2e857ed414f08e12273e7aee21ffb6",
+      "peer-ps.png": "c25caae2b354d85c47166c21bc4b65366ea945853808b5c350eee5ba96e56dc7",
+      "peer.png": "c3d631c4d31f16b411d28e4bb273eabefdfaa120871c66695da22222f3028355",
+      "peer-r1.webp": "d0044ba282866952d61889218066b3887948bd384853287ee69c6a951a715f56",
+      "peer-r2.webp": "400ecacac41dea6c70ce2cf899b1d2908966cea10990131e410326156f1d6466"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青色顶栏与深浅递变的斜块均对齐，斜边有原稿同样的柔化，未见额外缺角。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "notice",
+        "note": "四段青色斜纹及右竖线衔接完整，但顶栏最上方多一行很窄的暗色边，800% 下横跨约 650 个显示像素。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "framed-033",
+    "focus": [
+      0.0,
+      36.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "双箭头均对齐，中间小箭头尾端渐隐变化接近，尖端依然较锐。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "双箭头尖端与渐隐起点对齐，外箭头下斜边没有此前的两处凸点，深色过渡自然。"
+    },
+    "file": "d68aff5686ce299ffad5a24ab7e937d22fd1f06c8aa90d03f97a4ef284a17908",
+    "prior": [
+      0.10937,
+      0.23868,
+      0.00014
+    ],
+    "images": {
+      "peer-first.webp": "2c00ec46009fbee01f279d3f504f04424a9f5266c94575b39ed4b0cc72ad9366",
+      "peer-ps.png": "e4ea5f14942b7950118da38f9e717b0ca99823a01f0d68cfc9874d6dd509c08e",
+      "peer.png": "235347c149561dab2d7c12e326bc5a991f1e73fd1bb0d6ae7f969de9c6075e07",
+      "peer-r1.webp": "fcc6f170895832f7e1c59dc35f95439f4945742f8df6fee4a09222ecf2bd7af8",
+      "peer-r2.webp": "92d1a4137463d384a404409ad1182309f980ba06c07b44976529bd32e0fbe0cf"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "双箭头的亮蓝尖端及渐隐位置接近。完整窗口中，外箭头下侧约（19.2，59.1）有两处额外的蓝色小凸起。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "完整窗口内的蓝色外箭头下沿已顺直，原有两处额外凸点消失。内箭头和上沿蓝色横线的明暗接近原稿。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "framed-035",
+    "focus": [
+      291.25,
+      32.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      282,
+      0,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "斜向阶梯方块位置正确，单格比原稿稍大，两层水平蓝条的分界偏硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "上部蓝色阶梯小方块与下方双横带位置正确。另查左右两个底角，青色直角均与竖边、底边连通，未见切口。"
+    },
+    "file": "e29c5ae3264443b0ec1193fc38ffe85add0f8f970eda404b736630a3d476db78",
+    "prior": [
+      0.63964,
+      1.8072,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "c0fa12a48939a5fc51e9dd944951234d42ebf555b66bfc5b791dda7d9fac9ab6",
+      "peer-ps.png": "f9ca041d305a3b59bd6cf77572e5fa2138ed30ad89d09172dcd01a86f5d1f8ed",
+      "peer.png": "6ff23a456d6bef3c6abf1a3eb66d7786860971bf26f8160a68bd4fdf3b98b3d2",
+      "peer-r1.webp": "71574d8243dbb6b6758d0a6dfdb51aa0b12e819dc0d388841cece24901be9d64",
+      "peer-r2.webp": "71574d8243dbb6b6758d0a6dfdb51aa0b12e819dc0d388841cece24901be9d64"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝色方块的阶梯排列和底部双横带对齐，光晕宽度接近原稿。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "三组蓝色阶梯小方块和青蓝底线位置稳定，方块之间的暗部未粘连。"
+      }
+    ],
+    "extra": [
+      [
+        "左下收口",
+        12,
+        527
+      ],
+      [
+        "右下收口",
+        786,
+        527
+      ]
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-design-003",
+    "focus": [
+      1678.375,
+      47.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1669,
+      28,
+      60,
+      52
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "橙黄圆盘的颜色方向接近，左侧雾气团和前景云朵仍较平整，边缘细小亮斑少于原稿。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "左侧云层延伸到日轮前的细碎亮部可见，低处橙色外晕与云层没有硬分界。"
+    },
+    "file": "813ce71930982548e171f9cc89c015c7026d70427098c4a9549309e0b501ef28",
+    "prior": [
+      0.9192,
+      1.4026,
+      0.00266
+    ],
+    "images": {
+      "peer-first.webp": "82bcffa7bb6a97f75b1869980ed39e83ebb5404ae009bc5b995ac801e6fa5505",
+      "peer-ps.png": "b584a081e2c9ac4df8b2a4d6e67c2f93e095840fa4afe18eb003361e076cfb8d",
+      "peer.png": "250b1f95300ddd226570afae54377918d1c444543bc94ea0ef7137b721a1c895",
+      "peer-r1.webp": "f70d4676f867acfceae73dba94c1a892fc21ec5a0b4bd03cacd02e5f48a9b9e8",
+      "peer-r2.webp": "e3b35ba08b29e4bdf562230b7b3e3756f8a8fc8dbc6161c22c52a764a506c236"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "左侧云团与日轮前方的小亮斑重新可见，圆盘下沿的暖光与原稿接近。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "左侧小云团与圆盘前景云雾有层次，圆盘底部橙色外晕和云层交接自然。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-design-004",
+    "focus": [
+      1820.625,
+      16.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1819,
+      6,
+      45,
+      40
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "圆盘和重叠云层的位置正确。圆周外侧光晕保留，内侧边缘较锐，左下云团细节偏少。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "橙色日轮和左下碎云均在，日轮左侧的深青色底面未见斜向接缝。"
+    },
+    "file": "d1315ca0fd45eb6cb9b6279d49a98e7bbd7c3f4e0ef6ea23ebae09237b1aade8",
+    "prior": [
+      2.12442,
+      2.72105,
+      0.00849
+    ],
+    "images": {
+      "peer-first.webp": "31e314b31f66b39ed569fde2468007af02c9d2552e2c35d14f8de995f1387ed7",
+      "peer-ps.png": "209ae72b9a3f9ad892d1aebcbba8f2ebbef6dae57c0d25c25c1d18cde75bb0f0",
+      "peer.png": "5279e0147a2796d3e779c09bafbb0fafde4b9751040572b829040c2d6a655958",
+      "peer-r1.webp": "ffd68b132e265cce68f7be275098859003ef64c0eab9de8c39f1e3d5bc9202c1",
+      "peer-r2.webp": "a6376b83745ac18b233ff934f7f03fc137abd2ba84f6241f05fe1a030cfe9b14"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "橙色日轮和云气恢复原有柔边，左侧深青底面有极轻的斜向色块边界。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "日轮左侧的深青底面不再显出斜向色块，云团轮廓与太阳亮边保留了原稿的柔光。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-design-005",
+    "focus": [
+      1781.75,
+      24.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1776,
+      14,
+      49,
+      43
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "左黄右橙的色序和云层遮挡方向保持一致，左下方的浅色小云团细节仍较少。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "橙色球面上方淡红光晕和左下白雾纹理保留，下侧光雾散开处没有多余硬边。"
+    },
+    "file": "76296ee3ddd2f18398b281d2e9728307461f2e8e5313237a236300dff5fe763f",
+    "prior": [
+      1.22452,
+      1.94986,
+      0.00171
+    ],
+    "images": {
+      "peer-first.webp": "7b908d16245eb113e544be5a341d6bd20ef095e83d28a9db782d166437ad0830",
+      "peer-ps.png": "f55825e126ab9ef0b657d9016c0a099171373be520c748d4e74d16252dfb237e",
+      "peer.png": "3de61fa237d1f6751bbb2f807801549501a8af5946bc530927dac7c0b02f813f",
+      "peer-r1.webp": "f0ea92b34d72374ef8395cd438a67d2324e3417841ca167424c2acaaedbeeda0",
+      "peer-r2.webp": "133236c9471ca8f3aa009fd28f57f7f4ca83a28ee35eb1188bd52fdb8e115f66"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "橙色球体边沿恢复红色光晕，左下白雾向外扩散的方向与浓度接近原图。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "光球从黄色高光过渡到右侧橙色阴影，白雾跨越左下圆周的位置与原稿接近。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-design-008",
+    "focus": [
+      1655.0,
+      42.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1630,
+      26,
+      83,
+      73
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "日轮顶部圆弧光滑，但黄色高光较原稿亮，圆弧顶点略偏高。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "日轮上沿的黄橙变化与原稿一致，弧顶明暗连续，边缘的少量起伏两侧都有。"
+    },
+    "file": "54856c36138e0e9c7fc0c2cc8a4d4cdf4c870c0c921dd194960695545823c0c3",
+    "prior": [
+      0.75128,
+      0.88756,
+      0.00118
+    ],
+    "images": {
+      "peer-first.webp": "767ae1d80cca4d93b7844e8335f57de5ba28366c7f5d7c1a747717973efa8437",
+      "peer-ps.png": "5e73353a18fe9ca6d3cd85680cffd69352e5f70bdeae551995acb09f090e2e27",
+      "peer.png": "e119bd59bca0a2d07b4b9c7c659e592c5149cd3351497e10d81891c4f4e0003a",
+      "peer-r1.webp": "30e1ba440b9e123b908312d09935f6f7a167a02de130e95a8c693ad40ed0cf6a"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "橙黄圆盘上缘的位置和亮度恢复，左侧黄色过渡至右侧橙色，未见额外的硬边。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-design-010",
+    "focus": [
+      39.875,
+      124.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      32,
+      98,
+      69,
+      61
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "白云遮住圆盘的范围接近，左侧云团颗粒和橙色盘面下沿的起伏仍较少。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "太阳橙色下沿与碎云之间的白橙渐变完整，左侧深底未见切口。"
+    },
+    "file": "ab7f51c03d8012fe792706177d07eee194854b187377d7ac8ee297207c6dd6ff",
+    "prior": [
+      1.23499,
+      1.56027,
+      0.00535
+    ],
+    "images": {
+      "peer-first.webp": "a4c53508aff2a6582caa2ab20bab0f6f1611317d2cc4ecaadb056521a4283f88",
+      "peer-ps.png": "10411ea9784637af5902d05c241afdbf705364ba22deff12c8c76804f86c23eb",
+      "peer.png": "60afdbc7e0bffdb9dd315bdb176969a377df1eaf183ee6828b00f9facb3fdfc7",
+      "peer-r1.webp": "4b472826256d7d14aaf94346a5932a7d78bee0207db4211ceceec210ba92111b"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "太阳下沿及左下碎云均已恢复，日轮上缘光晕连贯。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-003",
+    "focus": [
+      598.625,
+      102.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      511,
+      90,
+      159,
+      51
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "青绿色斜块的方向和色序一致，边沿依旧比原稿硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "绿色斜条的平顶与倾角正确，斜槽两侧未见额外深色边或新亮色线。"
+    },
+    "file": "3819373269434b5834c26d1548b3247ec417659785d0136aada1f5f13b4aabd9",
+    "prior": [
+      0.44057,
+      0.71488,
+      0.00211
+    ],
+    "images": {
+      "peer-first.webp": "81255acb0c1d620c401a361aa5b50dc5a98089cc3887f36a3c1c939c254c95bd",
+      "peer-ps.png": "00aa4d2fe350014361a27ebfb94241369fe2d01537ff658b145ecb7d7e4b20b1",
+      "peer.png": "f8d7beaa1a12ee136b3419d103c16d6e0652d23dce6acdd1e2880a812439db80",
+      "peer-r1.webp": "fb327bc1a2fe82b24f3667485d0be7d5ed6699deb39853d1325f83c506b26d8c"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "绿色斜块内从暗到亮的变化保留，块间暗色斜槽没有被压窄。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-007",
+    "focus": [
+      466.125,
+      57.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      402,
+      4,
+      100,
+      78
+    ],
+    "window": 7,
+    "initial": {
+      "status": "notice",
+      "note": "紫色折角的内外光晕恢复，原稿上可见的斜线柔边和细小阶梯仍可辨。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "紫色外线由斜入平时亮度连续，内圈短折线与浅紫色端点位置一致。"
+    },
+    "file": "255440e12b341df5d79d9a24141b4a30ca30cf0a39e87edea571b6b86b530da5",
+    "prior": [
+      0.41235,
+      0.49608,
+      6e-05
+    ],
+    "images": {
+      "peer-first.webp": "f3e90dfa394a8712e28fa29b13f580d3c1d89cfeb0533ff1fb12084a91e6f8c1",
+      "peer-ps.png": "07933d713dc4e8724f965b05281df23f04b1dfc0dce6a604a938e50ca5ec21cf",
+      "peer.png": "13002d430dfa2944ff3800ff5e23fc296c7b668fe4fd39c7b1b547296986b9cf",
+      "peer-r1.webp": "20b0cc79ce3887dcffdcdf0d9b508ba7c4feab94a4c34bd8b13c96c71f03355c"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "紫色斜线在进入水平段时亮度连续，内侧细折线和末端浅紫色光点保持完整。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-008",
+    "focus": [
+      180.5,
+      26.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      143,
+      8,
+      149,
+      62
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "四处青色光点与水平亮边均保留，右侧光点下方有一段较平的淡亮边。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "完整窗口内约（256，55）的光点下方不再有额外拖尾，横向亮带和两侧小光点位置一致。"
+    },
+    "file": "aeb6174c2d7f2ebe319684b54abebb92d7f4a4b7e9319a843aeec6bd161bb99b",
+    "prior": [
+      0.26901,
+      0.47051,
+      3e-05
+    ],
+    "images": {
+      "peer-first.webp": "80e2a48aa6e52c0423e17d0165e7442c49884cd060dd498f228070f5bce566ab",
+      "peer-ps.png": "cb6f4a2b5fae85a6faf8c29044bf591d605205a7702ad81af5b4e3a413c9b931",
+      "peer.png": "a39b8e7a5dfff165babba0daa29616990b8ab1fa5f7e66f8056787b7047ac62b",
+      "peer-r1.webp": "b9d542d53804998888c24c71cac60b33df88b521837dfd47bb26d7d46114f9b0"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "青色光点的中心位置与水平亮带相符。完整窗口约（256.4，55.2）的一颗光点下方多出短而淡的蓝色拖尾。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-009",
+    "focus": [
+      54.5,
+      39.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      38,
+      17,
+      82,
+      58
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "红色圆点和气泡三个圆点均清楚，圆角与下沿截口仍比原图锐利。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "红色提示点、三枚青色圆点及气泡尾部的缺口均与原稿对齐。"
+    },
+    "file": "6562bc71e84513730fe2e048f88f05354fa37d0d6759219ef9949b871bd4e763",
+    "prior": [
+      0.41551,
+      0.32806,
+      0.00042
+    ],
+    "images": {
+      "peer-first.webp": "cd29c238c8b0009d3cc6fbb0485fb16a26bb28b0717bcc99f87e8b0717bef7e8",
+      "peer-ps.png": "18ef45c59fd844cfeeb11352dd073863f2acb036852e1b43732face22c46c942",
+      "peer.png": "a3ee1b97d59617a98a117a25b3c599806a93ded1eca4b100dbcf1fc06f952838",
+      "peer-r1.webp": "a26ae905427c283b75ed23c33aa7a37f3fe81095cc0170d3b5c24d06c75a5209"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "消息气泡缺口、红点和内部三枚蓝点均与 PS 对齐，未新增描边。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-013",
+    "focus": [
+      1293.0,
+      9.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1190,
+      0,
+      155,
+      52
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "双层绿线已回到原稿位置，右侧转角间距恢复，斜纹与原稿同样偏柔。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "亮绿横线与上斜线连接完整，底部三条暗斜纹依次淡出。"
+    },
+    "file": "06dae41abc1d70e072dac06646644f26f79c6a0737802a15fdf3271c5cb883c4",
+    "prior": [
+      0.26969,
+      0.42356,
+      0.00126
+    ],
+    "images": {
+      "peer-first.webp": "259a08a717522b490c41524d53e6eda036edb769e05d92c820df823644b4a6ea",
+      "peer-ps.png": "b8465e622fc626fa3f4fe663eebbef1dc55f58cf3492bbda62368a980d4e92cb",
+      "peer.png": "e9ecc03e0fe3e48097dea2d36c2abcaddd87ceb8248480d4b67e46c123aad3b3",
+      "peer-r1.webp": "3e8e3542b5cfd3f10240161f536f9764d60a05bb4c2f4b752222f904f213c6b7"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "绿色折角内外两条细线连续，下方斜杆从亮到暗的过渡吻合。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-014",
+    "focus": [
+      1256.625,
+      88.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      36,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "紫色与白色弧线紧邻处无断开，白线外侧仍较硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝紫色圆面内未见多边形接缝，右侧弧光及外层紫色细边的间隔和亮度接近原图。"
+    },
+    "file": "dcf842d9b8e3e0af86f85680ec2d5d8eb1ae9934886461a2a14201b507720f6d",
+    "prior": [
+      1.42479,
+      2.75851,
+      0.02332
+    ],
+    "images": {
+      "peer-first.webp": "4ea01c0dde770d46f66b556132bc739cf8770026a32ce93687e187ffe851db56",
+      "peer-ps.png": "c6a4f5bd15ce090c4fa885e3b6375120c1a047a5a2f65b23dbbd1697b84bebe4",
+      "peer.png": "1e53ea3c3d4da6cf0723fd75c5d9c4ab215164fcdbe0dfc25621bcb74d0713e3",
+      "peer-r1.webp": "2ad0ce3d7620dd05d78740207ee7a7bc55957e6b30e87311f4ffa801689ddae7",
+      "peer-r2.webp": "2113d3ff74c4a9ff83cf9bb76f57f5ab7b867df6449c97c521a80b8701826dd9"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "fix",
+        "note": "蓝紫色圆面内新增一圈浅色多边形细缝，左上和右下段最明显，原图圆面为连续渐变。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "复看整个蓝紫圆面，上一轮多边形拼缝已消失，内圈渐变连续，右侧弧光未损失。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-material-015",
+    "focus": [
+      788.625,
+      71.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      693,
+      35,
+      138,
+      81
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "白色圆盘及左指紫色三角均完整，三角尖端比原稿分明。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "左指三角的尖点与竖边清楚，外围白色圆环保持原稿的柔边宽度。"
+    },
+    "file": "35dcd6c7979519775b90c0d3eefaf298f69bd3960e2ccf1a3097fbc14259f533",
+    "prior": [
+      0.61579,
+      0.78144,
+      0.0073
+    ],
+    "images": {
+      "peer-first.webp": "f54238fd9b9f86726bbb20abca55adeaff99522702a01bf361a2247950f64eb6",
+      "peer-ps.png": "42d23c2939c5649491ec0a4ae56a1263dd097e75eb22adac797dfd4624738825",
+      "peer.png": "d42e0addc531aca8e2df940dc5e9e93d68c65beaa8e819b320c102bcd02f2340",
+      "peer-r1.webp": "08efd1de6ab2f0a476c806874e4d6c385e0a74cd4a1869913d7a0b2d647d423e"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "白圆内部左指三角和两道紫白弧线与原图一致，未见新增多边形边界。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-016",
+    "focus": [
+      1371.125,
+      14.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1363,
+      0,
+      94,
+      64
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "两道蓝线相交处的深色硬边消失，青线边缘仍可看到与原图接近的细阶梯。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "两根蓝色斜线由左向右逐渐分离，明暗顺序和中间深蓝空隙正确。"
+    },
+    "file": "5a1dd01f2d86633bdaac1c908161bdd17f4fddf93b53f975b76bf7e13bdafd89",
+    "prior": [
+      0.58847,
+      0.03674,
+      1e-05
+    ],
+    "images": {
+      "peer-first.webp": "80e9799fa91be7af36dece29882256e4fd4f08c4d8c0787492731dd71ce74e11",
+      "peer-ps.png": "a7a1c7223130232ff9e6f5a4774adbffa4632f3182bf78958298d64b4694b820",
+      "peer.png": "290d7250ad2d878951e23a328a7a6b9351a6f246378d16917a947382e8288412",
+      "peer-r1.webp": "eeb5634bf2019260b7708bdd04956826c1ddd1ccaf4a8e2fed4b340a191f1408"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "上暗下亮两条青蓝斜线的夹角未变，边缘柔化程度接近原稿，没有新增接缝。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-020",
+    "focus": [
+      1088.25,
+      144.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1081,
+      106,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "银色斜线的明暗和厚度接近原图，斜边仍保留原稿中的轻微波纹。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "灰蓝斜线从左到右平稳渐暗，斜边没有超出原稿的额外台阶。"
+    },
+    "file": "69a767dee742a3ceac6ebf06a41a88819e22e896636f501de50f4f150a68de20",
+    "prior": [
+      0.27911,
+      0.33452,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "3b8b0274ce419d07538fa67c458fbf8d4fb0fe812c6f23b1d4fedac6f1aedb5d",
+      "peer-ps.png": "ca326e2697cc666cb20a895b3fd7a04a6735547ac8130a95f748e864266e075d",
+      "peer.png": "963f3a668ff4e9cab25bf4faa279bde076ba9c4e533281c9a1791912a9c5c5e0",
+      "peer-r1.webp": "c3e7147e7f9cd467dff25276f92063fae302340ea8aba86ea2b7154fc22a8abe"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "灰蓝斜线和蓝色折线均连贯，灰线边缘的起伏也存在于原图。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-023",
+    "focus": [
+      1185.25,
+      89.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1148,
+      71,
+      123,
+      55
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "青蓝斜纹组的横向偏移已纠正，斜边仍有与原稿相近的柔化纹理。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青蓝斜纹的底端及下方蓝色细边与原稿相符，间隔无新增偏移。"
+    },
+    "file": "f9bc8020ce78a811cc84a10b142c072f5758367a08009039d901cc2fd735056f",
+    "prior": [
+      0.29743,
+      0.40746,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "0c4e08be9ce26fd6242615875c2af1c42d19d5ce09ec491adca43da03f3394c9",
+      "peer-ps.png": "c786c74e3efc756e2f1b7dc3189ddcbef57aba9bfb948b0f21b59dd40f87e887",
+      "peer.png": "f625f41eaa50f188b8d7eef45f6bb3dbec61cff090fc1aee959b66846e3e329e",
+      "peer-r1.webp": "5cc50b769176892757d6abd888f21521f1090b2a6ff98f75685cf7d8fb476d64"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青蓝斜条下端平齐，各条色序和间隔正确，底部窄亮边未丢失。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-031",
+    "focus": [
+      1336.25,
+      76.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1292,
+      48,
+      109,
+      61
+    ],
+    "window": 8,
+    "initial": {
+      "status": "notice",
+      "note": "棕金斜块间隔保持一致，底部平边较原稿利落。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色斜轨外侧原先突出的深色小颗粒已收敛，内侧金色细线与下方三块金色斜标保持连续。"
+    },
+    "file": "f4c2882b48f0f1a3545d5393f5b24927b79d3a449a58b88278db2b9a00831ffb",
+    "prior": [
+      0.41908,
+      0.54356,
+      0.0036
+    ],
+    "images": {
+      "peer-first.webp": "ec78a5e9956c6a39759973698ec56079c13aa5e1615182589efd40e8464134eb",
+      "peer-ps.png": "cfb2be895a21f8659b172f876d211cc6a3580d9f65a1d90098b4e7a2573066b8",
+      "peer.png": "91bea599615742cb229b73c7b013d168aa6a60594e8ccab5474e851b99393599",
+      "peer-r1.webp": "798c77eea009d65d7c1b821467e4701bfacfff7fea9f8885246c221a7eb7dde4"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "三块橙色斜条的色调和宽度接近。左侧约（1304.5，67.5）的青色折线上方，深色斜边有几处颗粒比原稿明显。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-032",
+    "focus": [
+      1202.125,
+      95.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1154,
+      79,
+      140,
+      57
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "首根斜条与外框间距已校正，蓝色条纹底部柔化接近原图。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青蓝色斜杠保持均匀间隔，顶边和末端齐平，蓝色渐变未出现色块。"
+    },
+    "file": "9dfe9f1a8e67d2b2a42062a7c6258ef716fdbf5c6b5eb894a9f59330e0c4e1cd",
+    "prior": [
+      0.32944,
+      0.44556,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "4eee253e629cb22623324e64290a94428161aade20bda7616e6950dd4731fefe",
+      "peer-ps.png": "d0a58a973694ae6894414b2f1600a789a886fe217156cb5b6b2de094cf63ba30",
+      "peer.png": "b110bd76e595a56ca3433d25184b57e307f0141a3d9022ae397c29f37474f14a",
+      "peer-r1.webp": "90cae99564bad0d0abe9d0bf87515bc0214a76b0b279d8f1a91632492a963020"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青蓝斜条保留原来的明暗过渡，末端圆弧连接完整，未见新增暗缝或毛刺。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-037",
+    "focus": [
+      1181.625,
+      30.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1151,
+      15,
+      83,
+      55
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "内外箭头的朝向与间隔正确，外侧箭尖和边缘更锐利。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "双箭头的尖端和半透明拖尾均完整，蓝色底面没有拼接痕迹。"
+    },
+    "file": "c3d0b125b6b1462139320b64b0da6cd400720d5944e746ec9b2611a9c4146557",
+    "prior": [
+      0.61253,
+      0.76171,
+      0.00074
+    ],
+    "images": {
+      "peer-first.webp": "1e9c0d61be19298a714ccc14c194a7adf34c167f51d9d11039e94e5e4895c168",
+      "peer-ps.png": "71a9fe731f0b163962c17c30359c6311dbd43dea57821478a835b8c879a4e26c",
+      "peer.png": "360d90a992c93cb3202e6141295aef34b2a7abe4247b5ae6bf3485c91545d644",
+      "peer-r1.webp": "60e1d96f6b860f2f1b20156f43670f80ee0c32cce33c7b64becff29f5a3f9caa"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝色底面两枚箭头恢复渐隐，大小、方向和锐度接近原图。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-material-042",
+    "focus": [
+      1516.0,
+      35.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1495,
+      19,
+      62,
+      57
+    ],
+    "window": 7,
+    "initial": {
+      "status": "notice",
+      "note": "右向蓝色箭头与黄色三角尖端清楚，箭头上、下边沿仍比原稿稍长。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝箭头上下两端逐渐变暗，黄色三角和箭头内角之间的间隙完整。"
+    },
+    "file": "03f8e7a689adff7926f0d8cd93ce2143c9f5de36c210a04cefcf5021b1e4ee1f",
+    "prior": [
+      0.42663,
+      0.80979,
+      0.00256
+    ],
+    "images": {
+      "peer-first.webp": "068a3d0f1b21fc7d2334c460104080a4c9625ca8a74b564261ab0f5371d02ba0",
+      "peer-ps.png": "8e0028eef2e8be484013088da46269a28d46b3fa04e55f8304c81492e35ea682",
+      "peer.png": "b6e5fb5db67f3e6c9cde22727e6579374fb4d48e47d0ef7853da510e4926e548",
+      "peer-r1.webp": "09aa6484bcface5c0e9cc5c853aebbff195334f19e8bbf3da29ed14b5e41af59"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "黄色三角与外侧蓝箭头之间的深色间距正确，蓝色箭尾渐隐恢复。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-scene-001",
+    "focus": [
+      1786.0,
+      140.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1786,
+      100,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "深色背景的明暗渐变方向保持一致，但原稿偏暗处的细微颗粒在两轮导出中都较少。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "浅蓝斜带下方约 x1790～1873、y126～150 的暗蓝细颗粒已恢复，向下渐暗的范围与原稿一致，白蓝光带边缘未见新增拼缝或色块。",
+      "crossCheck": {
+        "status": "pass",
+        "note": "深蓝底面仍可见细密的交错暗纹，向底边渐隐时未出现明显断层或成片抹平。上方白蓝斜光的边缘起伏与 PS 相近，未见额外锯齿。"
+      }
+    },
+    "file": "5b89b78c9910512e813ed6f0b8763354b2fd30bdb2d98abd14d9a6a6a09f7b09",
+    "prior": [
+      0.62634,
+      0.95135,
+      1e-05
+    ],
+    "images": {
+      "peer-first.webp": "fa1ef6d61a0637183b84249b8e14acf4b40350142ed622d6ef6fce8c1d30ecbc",
+      "peer-ps.png": "b58c34fc58cec0445e3cdba93fbc665b155afcc257da50eb153ffbd951815a91",
+      "peer.png": "0baaec31fb8fbdd821dac4443a6fdf8b3fb27ff83b1cc1ada1413b43d1e95090",
+      "peer-r1.webp": "d3e8176a6055aa57f8e022cae167390d0516384665de0e5ac3fad204148df037",
+      "peer-r2.webp": "1c4ea38aed968eb4e21b2144822a0994bfe33ae7ca575636b1f89a9adfc057eb"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝底的白色斜光与下方深色渐隐都在原位置，未见方形切口。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "暗蓝底面渐隐平缓，未见条状断层或白色硬边。",
+        "crossCheck": {
+          "status": "notice",
+          "note": "浅蓝斜带下的深蓝区域，原坐标 x 1790 至 1873、y 126 至 150 的暗纹比无字切图稀疏。"
+        }
+      }
+    ],
+    "extra": [
+      [
+        "斜带下方暗纹",
+        1831,
+        137
+      ]
+    ],
+    "round": 5,
+    "lossless": true
+  },
+  {
+    "id": "main-scene-003",
+    "focus": [
+      2336.125,
+      119.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      2303,
+      72,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "青绿底板从左向右渐亮，过渡平顺，靠近右侧的青色仍略暗。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "取样区由左向右略微变亮，青色底面平顺，未见明显色带。"
+    },
+    "file": "8d480481f5db582ecec2f25784dcc376c30c867a96afa6445c02e2c0e40fe774",
+    "prior": [
+      0.47011,
+      0.52915,
+      0.00015
+    ],
+    "images": {
+      "peer-first.webp": "286870d18053d6f9bfc8ae538e7b7dc8f0cfd97534e7df2424d9923c51786f64",
+      "peer-ps.png": "d54e2e903cae048ac216114b110a426e368738eee4e303cf6c8164c36fddf355",
+      "peer.png": "ffb7e9e09ca7df69cc57feb24424289dfa5a9d0a9713814ba1fa15cbbb73f662",
+      "peer-r1.webp": "33f2b41f517da7f0c6ecb945c1f26625473d4a0aaa0dc95ae488c9141324b7f8"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青色底面向右缓慢变亮，没有明显的色块断层或拼缝。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-scene-005",
+    "focus": [
+      399.625,
+      48.125,
+      35.875,
+      19.125
+    ],
+    "box": [
+      376,
+      28,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "深蓝到浅蓝的变化平滑，左上斜向右下的细光纹仍比原稿淡。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "完整窗口中白色光芯下方朝左下延伸的微弱斜光已恢复，越过蓝色细带后仍可辨认，长度和渐隐位置接近原稿。"
+    },
+    "file": "d21b8ba9facdb500bd2873e6a80bd718abc3c44b814153e5aa050d0e88c28a35",
+    "prior": [
+      0.83836,
+      0.91825,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "6d46249d35e8c080c30271d2220abefb760408d2ea8da886abc23469aca39c7c",
+      "peer-ps.png": "a8355b4f768b5bf3c96f9ed652f3008899e32e1abb29045b99a1c29d9016110b",
+      "peer.png": "47b20c8f77c81b006fddc9a211316115533425e57d5f7c79cc357eddc88bb065",
+      "peer-r1.webp": "425f10cb1b3b34aaa66c5f1f2814a63567900af7b48a02799ae661ff6a9c0e09",
+      "peer-r2.webp": "48be1c6d8e1671f1e2ca1e8b196a060a6e5f08e64afd52dd88ebf2a9a8a29774"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "白色横向光芯及下方窄蓝带保持完整，亮点下方向左下延伸的浅色光纹仍比原稿淡。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "notice",
+        "note": "白色横向光芯和下方蓝线均完整，完整窗口中光芯向左下方散开的极浅光纹仍偏淡，延伸距离稍短。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-002",
+    "focus": [
+      902.625,
+      129.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      846,
+      98,
+      94,
+      72
+    ],
+    "window": 1,
+    "initial": {
+      "status": "notice",
+      "note": "双弧的柔光宽度回到接近原稿，白色细弧在放大后仍带细小亮点。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "双弧方向及中间暗槽宽度正确，亮弧上的点状细纹与原稿一致。"
+    },
+    "file": "a710ac33c8f69459da9fc71e340f7c5ec0c46fe5da55f30907150529b4c4acc3",
+    "prior": [
+      0.38982,
+      0.75716,
+      0.00016
+    ],
+    "images": {
+      "peer-first.webp": "b1289e0478d3f33166ac5b9178be2daa2559f77391e6ea747790e57505374962",
+      "peer-ps.png": "dfd3a1ce313024f930e6de856e37e098cbc5dc4d6525552013874d68c5532ba2",
+      "peer.png": "a8df1ab72de52a29534bd552e6fcfcd2d555e9ec8b7b18726450caa1c181184c",
+      "peer-r1.webp": "2d03a9965709ebe67eaf6d29d7f19e823b7aed4ee330b5241678d4977aff609e"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "深色槽两侧宽窄不同的蓝白弧线均连续，亮弧上原图已有的点状纹理仍在。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-004",
+    "focus": [
+      762.125,
+      79.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      705,
+      71,
+      111,
+      48
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "两枚青蓝斜标与白色折角恢复柔边，斜向边缘保留近似原图的颗粒感。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝白细线由水平转为斜向时连续，下面两条亮蓝色斜标的轮廓和软边与原稿接近。"
+    },
+    "file": "596de96a7ddaad91ab73ff85477cfaa4f92db9c634fb1a9e12854007c2bb913c",
+    "prior": [
+      0.37548,
+      0.62721,
+      1e-05
+    ],
+    "images": {
+      "peer-first.webp": "24e3f9e4b18e33425e703c5e363e9718455ed9b3460dc386b0a84fd8399dc0f9",
+      "peer-ps.png": "675798086480fd576ccb535251de77500b3cdafeaf286a5edfb0c327d193efd7",
+      "peer.png": "83f19dcfc319b6b607f2bec4e10fee048edb84144e795d194aab3b3c2e3cc4b4",
+      "peer-r1.webp": "02ffc1c1ce6d06896f490374781d79080829eff15ac2b50831b5e602b8831ea0"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝白折角的转折位置与原图一致，两条斜标的柔光完整，斜线上的细小亮点也见于原稿。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-007",
+    "focus": [
+      1579.625,
+      86.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1552,
+      77,
+      152,
+      44
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "青蓝刻度间隔和渐变方向一致，斜边比原稿清晰、色彩略亮。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "同一排青蓝刻度的间隔与渐变方向一致，左侧亮青斜边的过渡宽度已接近原稿。"
+    },
+    "file": "cd90f814539097e1e013dd923f1fee87b282bbde057513620b9e20299b1e09d6",
+    "prior": [
+      0.63668,
+      0.72171,
+      0.0084
+    ],
+    "images": {
+      "peer-first.webp": "e7025141a0ea4571a90f7fa2adab57133d229a8af103c7552bbc9aea33242929",
+      "peer-ps.png": "6f5c7072a8f39b5fe42a78551c017bdc91870c2ceb9aa58ec6b976fa94b5c339",
+      "peer.png": "0a6db119aade846ad4e4bb3f607b1ebd189d329c23cc180b951177776ca3e803",
+      "peer-r1.webp": "2eeeeac5f6b6db1e06d1cd4fbcaca33ff9dba72594ad6db5a901060d92ba3182"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青蓝斜杠恢复边缘的微光，青到蓝的过渡顺序、倾角和各条间隔均与原稿对应。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-009",
+    "focus": [
+      590.625,
+      160.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      564,
+      108,
+      94,
+      72
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "青色斜光与切图宽度相近，边缘可见与原图一致的轻微台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色亮带外侧的光晕自然过渡，细小阶梯与 PS 原图相仿。"
+    },
+    "file": "fdf3e0f69259aebb0f373ebcd769641a8b56be1571c959c69b9494901d2cd7da",
+    "prior": [
+      0.60485,
+      0.46804,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "ce5427607b1717f35149dd230f7f9c174f5f5ddbdb6550423d22e613600540e6",
+      "peer-ps.png": "f9904ee3c4a23369a52ecc0d65bd3fc83aef740806dc5173bd9dc8c7eabcfaf1",
+      "peer.png": "97c84e8d001b8da97c58d2da65ba982cf58fa14531090ded1518be3f1111ac34",
+      "peer-r1.webp": "7dde13676a7b9097cf382a34f3000ccb48247c45667845c0ae2b88935c377236"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青色斜光两侧柔化宽度与原图接近，未新增锯齿点。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-012",
+    "focus": [
+      1432.0,
+      104.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1410,
+      52,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "蓝色斜线入底处的矩形暗边消失，窄斜线恢复轻微柔边。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色面板底部横向光条与左侧淡斜线衔接平滑，亮条下缘未出现重影。"
+    },
+    "file": "de1ca498f102416cfed8c68e101d3af23dcb9cd64d0c73e5ffd58808e2ec141d",
+    "prior": [
+      0.31289,
+      0.01378,
+      0.0011
+    ],
+    "images": {
+      "peer-first.webp": "15a2bc2a15f7a450c9cc16071f651c38943cb1aa8184edde3f1038cc268fd0f9",
+      "peer-ps.png": "7d484670134914a95f0fcc97efac96ce7b5e1d63c5c115f98c8c2a5dc1eef3ba",
+      "peer.png": "ff0b94a08a6cd23b7be34054bf7eb5c5dbfd0d01abb456a36dfa3af100266fd9",
+      "peer-r1.webp": "542a0c719aa7899fadb801e214a1e3c8a9a17b6a9cdec63b5b178c7f78b3142b"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "淡蓝斜线接近底部光条处逐渐变弱，主光条上下边没有多余重影。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-015",
+    "focus": [
+      1137.5,
+      17.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1081,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "深色区域仍能看到很弱的水平色阶，未见锐化白边。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "完整窗口内顶端暗蓝细光带平直，下半部此前可辨的多道横向色阶已减弱，未见明显断层。"
+    },
+    "file": "e8ce96a395ca4964f8ed71477e18e598d987698b64de885f9c81718113cc09b6",
+    "prior": [
+      0.41676,
+      0.09158,
+      5e-05
+    ],
+    "images": {
+      "peer-first.webp": "130d01301b01cdc076c056c56572ff70040ed293737a6f693ede00c1f31bc783",
+      "peer-ps.png": "ed430a2fc1cfdd3275c6f15ab3cabd01fce4fc7725369f81c48fc566a53b580a",
+      "peer.png": "dc9b27fc902e298a0029cf8151014f40e4486272a38325b502effeca5b145d43",
+      "peer-r1.webp": "371e1445331c2238bf05aefdebf0487a4a1fa2d5ad71f8e8165ae945dba24e37"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "上方暗蓝细线连续，原有深色横向色带减弱。完整窗口的下半部仍可辨几道较浅的水平色阶。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-016",
+    "focus": [
+      1511.0,
+      88.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1504,
+      36,
+      94,
+      72
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "蓝色弧线接续连贯，斜段保留原稿中轻微周期性明暗起伏。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色弧线上下两侧的亮芯完整，亮度渐变未出现分段接头。"
+    },
+    "file": "3b5aa845f31f7e51ed42e5140aa98356082f04631eebfc4c43bc60ddfb05fd3d",
+    "prior": [
+      0.48398,
+      0.32666,
+      4e-05
+    ],
+    "images": {
+      "peer-first.webp": "2017766ec81c4bbb2fe26bf7e7e62a5873c87cc6ae2ec463b621120d1013e2ff",
+      "peer-ps.png": "aba623a9d532d32221d4f1e7354224332d205023e589556b1135902e5ee4ed37",
+      "peer.png": "4ae7aac80602f0420477cab9742012d1fe053ec8450d86510e9806463d891f37",
+      "peer-r1.webp": "4754233c8e73cffd340ff63e21a8c2205d191285fe7f9475d9d6fb8767288cf5"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝色内弧亮芯与外侧宽弧均连贯，外沿保留原稿轻微起伏。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-021",
+    "focus": [
+      1605.5,
+      120.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1598,
+      72,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "细蓝线横斜交接处的方形接头消失，斜段仍有细小亮度起伏。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "淡蓝斜线从下方抬升，右上方细暗线保留，蓝紫背景透亮程度接近原稿。"
+    },
+    "file": "2f5c988e9b900e48e5b4df2616e5176ce73324df99d0af2699837f195a8bd7bc",
+    "prior": [
+      0.33557,
+      0.19854,
+      2e-05
+    ],
+    "images": {
+      "peer-first.webp": "31cf67ed7a5e23b465e3dd4d253f4babf9a6b93fa46f687e3e97f7173dfed99a",
+      "peer-ps.png": "eb8e7a7104fef275cc286507ab2ef146d3d9752740267878c53a8dd2d0a19107",
+      "peer.png": "95e7bbed753834ae7be4fddafe9ac9c64595c21042d6dc7a5ba38d5316390462",
+      "peer-r1.webp": "d72bf1e848ccf4936d07fd2e89bc1861770ede2197ed098abdc017d9d34a70bd"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "紫蓝底面的淡线向右上倾斜，弯折处和右上暗线的位置均与原稿相符。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-022",
+    "focus": [
+      714.125,
+      15.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      658,
+      0,
+      94,
+      72
+    ],
+    "window": 2,
+    "initial": {
+      "status": "notice",
+      "note": "青色弧线两处折角已消除，外缘有与原稿相近的微小阶梯。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色弧光由左至右渐宽并向下弯，弧形轮廓完整，外侧细小起伏与原稿相似。"
+    },
+    "file": "df1f936a2fc9cc37182d315f0ce6c741a0fccdad620bf5a3a69e41c68226033b",
+    "prior": [
+      0.47562,
+      0.26121,
+      0.00042
+    ],
+    "images": {
+      "peer-first.webp": "d8c541d8bbb020ad8fab934bc001228c589f575cf920817cdad2ca932d7cbc1a",
+      "peer-ps.png": "f5510f2e7716c5c57133ef57edbe459c5e3f57357f45bc8f363d0144e56aa05c",
+      "peer.png": "9208258e2a8c8996a103b8ee41be709ccc9616f8d5b48414a652771479298d3a",
+      "peer-r1.webp": "39b5973553f8c856596721637bcc28365e8e5c919c4f755bce9ff2972fac7e05"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青色弧线弯曲方向和线宽接近，斜段轻微起伏与原稿同步，没有新的方向突变。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-023",
+    "focus": [
+      374.625,
+      154.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      318,
+      121,
+      152,
+      106
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "白色细边下方的青色渐变连续，中部亮度较原稿更均匀。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "复看完整窗口与 x398～438、y221～227 的下缘，上轮偏亮偏蓝的底色已收敛，深色渐变与原稿接近。白色横光、左上方斜向细线和亮带下方浅竖纹均保留，未见新增色块或拼缝。",
+      "crossCheck": {
+        "status": "pass",
+        "note": "白色横光下方的浅竖纹和深浅相间的矩形纹理仍可辨，向深蓝底面逐渐淡出，未见额外横向色带。上方星点和折线位置吻合，白色光芯两侧没有明显拼缝或锐化色边。"
+      }
+    },
+    "file": "c1a15069ffd1840aa8d07d9c3f211247f07640d330a75f985482d0792072b312",
+    "prior": [
+      0.37921,
+      0.18792,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "e33c5d875f0a0c3080d84d86863e0146ab28296bc69141daf58940e566691ec9",
+      "peer-ps.png": "945982ad3d2cee25fb55783a5f3249b184048ba2007babcacd6014cbd62ad56b",
+      "peer.png": "78f4eb8b69e821e230ccbc3c9b93e9debf46c4f55450edac2941fef49200ee4f",
+      "peer-r1.webp": "342d5e92d970a8fa8cc07a97cfe714ffeb6cbefb094c1911b1381631239f01a6",
+      "peer-r2.webp": "fc3bd132f78502f7a38f233f924a25c5dd048e000c4cbbfba5eb22e860b4fbdc",
+      "peer-r5.webp": "82bd5b797e4574eaea0847a942f49054def816b2040aca47f8207b4562b827ac"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "白色亮线和下方青色反射均在，未见渐变错位。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "青白反光由上向下渐暗，中心高光位置与原稿吻合。",
+        "crossCheck": {
+          "status": "notice",
+          "note": "白色横光下方有浅竖纹，原坐标 x 348 至 441、y 160 至 173 的几片纹理偏淡。"
+        }
+      },
+      {
+        "label": "第 5 轮",
+        "image": "peer-r5.webp",
+        "status": "notice",
+        "note": "白色横光下方的浅竖纹已恢复，亮带和斜向细线连续。完整窗口最下方约 x398～438、y221～227 的深色区域略偏亮偏蓝，并排比较仍可辨。",
+        "crossCheck": {
+          "status": "pass",
+          "note": "白色横光下方的浅青竖纹、矩形暗纹和渐隐范围与 PS 接近。上方折线与星点位置一致，光芯连续，未见明显拼缝或锐化色边。"
+        }
+      }
+    ],
+    "extra": [
+      [
+        "白光下的竖纹",
+        393,
+        164
+      ],
+      [
+        "深蓝底面",
+        418,
+        223
+      ]
+    ],
+    "round": 6,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-024",
+    "focus": [
+      335.125,
+      72.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      329,
+      36,
+      94,
+      72
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "深灰斜纹完整，内角与左上亮部略软。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "灰蓝色暗斜纹起点、收口及周围明暗对比接近原稿。"
+    },
+    "file": "3c8b2616031935b31889231e8f3d8ab9c84fe78dbf3c889392c4112114ed743f",
+    "prior": [
+      0.49287,
+      0.03902,
+      0.00048
+    ],
+    "images": {
+      "peer-first.webp": "75eb9d1b8779c0b22ad19b92ae7383da9d578eab0e35d68803f9052078867e08",
+      "peer-ps.png": "ab31d032e7d3967a2787cc0d3c4bef230e4f5422f6a77ffa10f6a378dbd34119",
+      "peer.png": "24d2b2cbe3b3d341e602b21956eda76e0a8e5872248a06d00da5b660f9a5cb7f",
+      "peer-r1.webp": "d79a5ff383fe50389806aa88e5ffeb46db9d5108d6bc362a5a9887c54df724c2"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "灰蓝暗斜纹和银色下沿完整，暗纹右端未见拼缝。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-025",
+    "focus": [
+      660.75,
+      93.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      642,
+      83,
+      152,
+      53
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "青白折角渐变和斜标柔光已恢复，白色斜缘仍有接近原稿的小台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "上方青白折角与下方青色斜条保持间距，转角周围亮度自然。"
+    },
+    "file": "797644ffabbbca9e36f45ddbdb597d6356a9600c8e04448d68789edd0216e83b",
+    "prior": [
+      0.49515,
+      0.70967,
+      0.00013
+    ],
+    "images": {
+      "peer-first.webp": "5fbc43efc2021da2b1d82ef7ac7cd1b343530e924770525d829fe0d0e0ae9c7c",
+      "peer-ps.png": "d6d30350f603eb9557306f85c81db65421f7715428df75bf97e42caeb12f509a",
+      "peer.png": "df9de161b0b43da20b0666f55db138a99c2758b9bf98468cfc951ba3415adb9d",
+      "peer-r1.webp": "e13d357b3aeb5f106f17e7a15a949b54b1121e8b81138040afed04725af15ffa"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青白斜边转水平线处的发光宽度及下方青色斜条方向正确，暗色空隙完整。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-029",
+    "focus": [
+      905.5,
+      140.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      108,
+      94,
+      72
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "紫色双轨不再有深色拼接斑，细线在放大下仍有轻微明暗变化。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "两条浅紫光带彼此平行，间距、斜率及深色底板的过渡与原稿相符。"
+    },
+    "file": "8c37d7f8f9d1581f763a10dd1fb658a4eb9bee9886a251cb07108802d7896afc",
+    "prior": [
+      0.65733,
+      0.35135,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "7fbed4a193e80bb719b02d4e9dc561fda1e21c405c5723df4c9de13e1ecb4323",
+      "peer-ps.png": "ada9ac8c21803d86bccb532b34c553a3e8cb7c4070ccfba8755bad49a1f4c38b",
+      "peer.png": "3c44adfd6e17880c83e24bc8ada177affdc9ca2e0448988d44c0e69c90dc69b7",
+      "peer-r1.webp": "8061ceff1656da5759e1ecfc6059615debe8007b8dc76095b3b424e32ec9951d"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "紫色双细线的亮度和间隔稳定，下方紫白色亮带有连续外光，不见断点。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-030",
+    "focus": [
+      1222.0,
+      69.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "棕金底色接近，中央有微弱的横向色阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "无损全窗中棕金底色连贯，原有水平带纹不再明显，中心暗星网的细线和节点完整。"
+    },
+    "file": "16a71f91509f144653cbc84f8079fc5525710649248c7efcb84372f98f3a3603",
+    "prior": [
+      1.0478,
+      0.47739,
+      1e-05
+    ],
+    "images": {
+      "peer-first.webp": "e4493e796ce86ac2be1a62080e81a049a9bb22ab1b9ec5400efc14ede81209db",
+      "peer-ps.png": "ce8c903f34b6db42d1d58bc73b2e89fbbd38f59b7d78a798b981620ce31ae7bf",
+      "peer.png": "2dbc7a32701c7a9111f082321298aa5653761dc56b07120ed0ca661533e25709",
+      "peer-r1.webp": "dc0de27954329306cfa7752f5d0b630d96b15733dd819ca0a53644e6f644cda3",
+      "peer-r2.webp": "a967034bb03805b5b358e95425efade0454f23dcfcc764f0c5c3a3e096f5a825"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "棕金色星网中间的浅线和节点仍在，背景亮部可辨极弱的横向色带。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "notice",
+        "note": "棕金色星网线段和节点位置正确，上一轮横向色阶已减弱，亮部仍可辨极轻的水平带纹。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-031",
+    "focus": [
+      1435.75,
+      150.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1410,
+      108,
+      94,
+      72
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "青色平行刻度已对齐，右侧多余暗边消失，轮廓放大后略有台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "两块绿色斜纹中间的深色带宽度稳定，右侧青色边线无额外缺口。"
+    },
+    "file": "64f11e79eec15bc082c30e3f4de9c61659a034410e6195ce03294e8adabb1ffc",
+    "prior": [
+      0.24287,
+      0.24477,
+      0.00015
+    ],
+    "images": {
+      "peer-first.webp": "5983e2304486232b6b4e0c9f0039b761646b0618588d94c185abb7f4aa803b5a",
+      "peer-ps.png": "1707614e2eb5489eecfd9651cbf38273ce05f6bfe91f4a91f12b60315ed5be8c",
+      "peer.png": "4cdcbf9c6079c396d8ea26ababd0c84760545457cae8cc9e4dd72b4a60713cae",
+      "peer-r1.webp": "fad076fee27aa3c842fd2d1df00e6a063aef5fa8bd1a32f82de3729303747236"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "绿色两块斜纹之间的暗带连续，右侧亮青斜线的宽度和间隔与原稿接近。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-041",
+    "focus": [
+      1136.5,
+      95.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1128,
+      54,
+      94,
+      72
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "青蓝双层线条完整，锐利边缘外侧的柔光仍比原稿窄。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝白光芯上方的底色平滑，没有新折线。下方青色细线转斜段的位置和收尾与原稿相符。"
+    },
+    "file": "6ffe630863f375ca400accf3dcdc461c2664c99bc692492ee88079b3d1193bfa",
+    "prior": [
+      1.2576,
+      2.34886,
+      0.00612
+    ],
+    "images": {
+      "peer-first.webp": "f280cebe0c5da7184ad4cf61f61789122f81016dbf62b69144d4f73a6b58be69",
+      "peer-ps.png": "915c62e1360ecff063d08edec7e0687d5793474efebab3bfb9e87cd2b8750b66",
+      "peer.png": "16ac79c3814f8a2ccdd21a8f9de3930280f9cfada785e550201d02053af37940",
+      "peer-r1.webp": "2a7d92d6ee0cc3bf16eafa40521e2bcb1239bc81c3879b53c2ed6d8d8649955e",
+      "peer-r2.webp": "4b051256fc4dfca96715dae049c0639e527c63ebf91a718478d88fea70e77ea7"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "fix",
+        "note": "蓝白光芯和下方双线已对齐，但完整窗口中高光上方的蓝面新增极淡的折形细线，横跨约三分之二以上宽度。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "完整窗口中蓝色底板的浅折线已消失，白蓝光束、下方细线和斜接处均保持连续。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-044",
+    "focus": [
+      1679.625,
+      63.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1572,
+      18,
+      160,
+      96
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "青色箭头恢复柔光和细线过渡，折角两翼保留原图中的微小阶梯。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色折角尖端和内拐角的位置对应，转折处厚度连续，没有新增尖刺。"
+    },
+    "file": "b6d7c5ebbe8fec2a51103963f2a8d738e711c23160c0579542b162b40783aacb",
+    "prior": [
+      0.24087,
+      0.42876,
+      0.00017
+    ],
+    "images": {
+      "peer-first.webp": "c56f3af9d1cb1683a5d76460aec7b79b7dfdf365de816f042d19b9b5a772b5c9",
+      "peer-ps.png": "abebbaaedd60c64f6c4b8637ce480dcda141a8941eab4d63aed1fabfeaa9b8fa",
+      "peer.png": "e09737810e62ffc3c6f8763ba2bd490f524beca654c511306a5add40d64ca6c9",
+      "peer-r1.webp": "52710b539831459ba172fe0719bb09b45e3ec58908f4151902bffa143cec16b3"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青色向右折角两侧的线宽及光点形状与原稿相符，斜向连线没有缺口。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-046",
+    "focus": [
+      1327.125,
+      63.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1269,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "蜂窝形暗纹轮廓连续，暗部对比略低于切图。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蜂窝纹的两处交点连续，暗蓝线宽和底面明暗与切图相近。"
+    },
+    "file": "b2535f7ea44a151c529cddfbda75f99c57d43efcc83ea739d795b23d002cac36",
+    "prior": [
+      0.53236,
+      0.34935,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "125bde689d6736694acd460fb84b271cb2e7c8ba0a0a20fdebaa6078efe6f0f4",
+      "peer-ps.png": "5217e16ffffd5c7a611797b49f04535a5446621d35eb0f7e4ecd7ada245c4e9c",
+      "peer.png": "3b2a08bc60bda1d9324f5a4bcfc5e2dffc080aea5ec0233c1ab827aa4525a4ba",
+      "peer-r1.webp": "856835be9898c07b3d4c512a6685e2deba5dea68eccb9798a7d4c648ae068b7f"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蜂窝底纹接点清楚，三条暗线粗细和对比度接近切图。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-047",
+    "focus": [
+      1363.0,
+      10.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1363,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "蓝色背景星点位置正确，点状光斑内层纹理略柔。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "浅蓝光点和中心暗部在蓝色背景中仍可辨，未见明显矩形接缝。"
+    },
+    "file": "76074fae62e5011081cd7fe09010c953715851aa3d82e7bddbb41e3796e6a1db",
+    "prior": [
+      0.36262,
+      0.24151,
+      2e-05
+    ],
+    "images": {
+      "peer-first.webp": "3a93469c436f588210cf7443f796946b34fd4c37ccc76efb1d089f63c7486c6f",
+      "peer-ps.png": "f786efb15c76496554f360173f24433cad5f469b2562aa920dcd294a29496bf2",
+      "peer.png": "1baf7bc9ae76289d69582afb64ab7843f828567329e8bb18ec28bcbc8cd5f545",
+      "peer-r1.webp": "fceec2832412d13c880921c174b2eb4908068c4b53b2403e3b4bcd4ddfd2839c"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "右上小蓝光点及完整窗中的半透明圆形轮廓保留，背景蓝色未见明显跳变。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-048",
+    "focus": [
+      329.0,
+      75.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      329,
+      72,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "深蓝斜线的柔光范围与原图相近，外沿仍有轻微起伏。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深色底板上的蓝灰细弧线从左下逐渐抬升，靠近边缘时仍连续，没有额外亮斑。"
+    },
+    "file": "6aabbc33eaaee7f86709854f82e533fe3b1e459a6544358da0e29277f92e9209",
+    "prior": [
+      0.35662,
+      0.34782,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "c130c8f50f3440167b400bf5a5e98aed45444da09d444a743bae3699fd35bcf6",
+      "peer-ps.png": "50c5bedc6e197c786b0a7873d4844ff4fc5307afbf374c6fb3fa91ef3fa9680a",
+      "peer.png": "505d192398f7535af8c01e9e280041bee3b59c7063a39739acf207cfa0d4ee9f",
+      "peer-r1.webp": "a122e688fb50b62d0a5f7fddbd0a9a9c95eaaf30cae7d4062c3b575c1bc6a241"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "深蓝底上偏灰的斜向光带从左下至右上连续，亮度较低处仍保留柔边。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-049",
+    "focus": [
+      236.625,
+      123.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      235,
+      72,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "棕金底面暗斜带仍可见，下方渐变比原稿平缓。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "棕金暗带沿斜向自然渐隐，未见锐化亮边或直角色块。"
+    },
+    "file": "ae7457fa71486a4de2feba34812ca882f4cb57b2c40df6f6e736b017e95b15e6",
+    "prior": [
+      0.3835,
+      0.17917,
+      2e-05
+    ],
+    "images": {
+      "peer-first.webp": "d13ea6e31c957fc285fdae59fc5ef4d42b6336ce1e16df1e38e71c958d4884c3",
+      "peer-ps.png": "021a624e971e268e53c30245049f8921257ec4f2572ff9876e2715b13ea585ff",
+      "peer.png": "ab80082c65a4fc2c8aa81aa9980e3038bb9940d20b58a7755b3fcce98001f310",
+      "peer-r1.webp": "42e2d44d026dce8cfbc89e9f2a07b7aae1bf16a97b43620d13e7c3535f5ccb7c"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "棕色斜向暗纹恢复，右上金色光点自然过渡，未见单独硬边。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-053",
+    "focus": [
+      1510.0,
+      117.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1457,
+      72,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "蓝色斜边与两条横线之间的深色窄缝已消除，斜边像素起伏与原稿接近。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色斜线和上下两条细横线的两个接点均连续，底部深色区域无额外亮斑。"
+    },
+    "file": "ba015b78cd9c8c3d3bda02d35630ebf0870a2ddb038ec30b18409ad89792f816",
+    "prior": [
+      0.2983,
+      0.48988,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "0941374ffa247f291002035d52ca17649b893f0b57e2b7d32a723b3c7392b328",
+      "peer-ps.png": "c9765ba7ed0d8d0adcd4fd31c75e1f4611867f0d8e78ca674075700a8ca591d9",
+      "peer.png": "7fdfbbd5370abdcababe0acbd6175abceb0cc58dbc7e83e52a532cd24f60f0d0",
+      "peer-r1.webp": "4a0e71d4360920661fbaabf475c3ccbe4473b6e94f75d1be7b4a884597a04cbc"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "斜框与上下两根浅蓝水平线的连接位置准确，交点未出现额外色块。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-055",
+    "focus": [
+      907.375,
+      15.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      0,
+      94,
+      61
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "金色斜线下缘柔光已恢复，两侧仍有接近原稿的微小台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "金色斜光与下面暗色反射带的宽度及方向一致，右端逐渐变亮，边缘起伏也见于原稿。"
+    },
+    "file": "eede40383f748c200d1c81852dde32148d1e84c62d2ac7f6c6a0e1a5f0efeda7",
+    "prior": [
+      0.2997,
+      0.43808,
+      0.00021
+    ],
+    "images": {
+      "peer-first.webp": "e8010d0ffb6873cc36bbe917c2ed16dfe0371915d50eced25cac699303ae2be4",
+      "peer-ps.png": "5998a28f6acad14d874c3e554a0bc70f0bef0ef969da9c395be25f35482fe9d2",
+      "peer.png": "5db9d8ba8ae321eea46062a32064438484f1b361be62ab23a626fdf4067b3dab",
+      "peer-r1.webp": "54c93835ec07d3a51c5014723d20e29d1f7e37abdaf2f633b82c1e2c7d5a98a5"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "金色斜光下方的细反光和横向双线均有保留，渐亮方向正确，原稿中也有浅阶梯纹。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-057",
+    "focus": [
+      2066.0,
+      14.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      2048,
+      0,
+      58,
+      51
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "长方形窄孔的蓝色外光与内侧暗线完整，端部略柔。金色云月轮廓和左侧竖线均保留，弧线仍有原图可见的轻微阶梯。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "三排蓝色矩形槽的边光与中心暗线连续，内孔没有粘连。"
+    },
+    "file": "8ccd9f937a89db5df63308c82a46dce74c7cbc21a9d91833c3bbf061722f2955",
+    "prior": [
+      0.17435,
+      0.15929,
+      4e-05
+    ],
+    "images": {
+      "peer-first.webp": "f49e34a498a3e06bc4d8364801530f16fd0e9f3eb4735f938541da85001c59c6",
+      "peer-ps.png": "b9ca78c19b7fdeb451247be4ea09af7f4be1d1e26613d04a298f8d802c268814",
+      "peer.png": "87673d0a75ecb51d44f1b849e81109e6d56d989217bd9fe78993a375cf16dc7c",
+      "peer-r1.webp": "ddc1b4972e212a38a4c6f73b5486311a2400da83b1eae609526fc670bee898b2"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "三排细矩形槽边缘柔和，内部暗线没有粘连。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-058",
+    "focus": [
+      1343.5,
+      33.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1326,
+      0,
+      152,
+      55
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "绿色玻璃面右缘渐变及下方折角已恢复，亮青斜边与切图一样可见微小阶梯。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色底部短线转向右上方的角度准确，左上暗色箭形底纹没有丢失。"
+    },
+    "file": "17ba55cb29ad6e511883c61bfd4520ec57945782a183dd8c7872181bfb404c63",
+    "prior": [
+      0.25971,
+      0.17783,
+      0.00077
+    ],
+    "images": {
+      "peer-first.webp": "2861cb70ce9484ff944698ca92202cc48e9c74ac495223c4295eb37c69de634f",
+      "peer-ps.png": "561a356560b51adf544f1c9d5b57b75e311ae40dc97fd50b28b2a67225093044",
+      "peer.png": "f5a1ec73984b054e2698a62a150d75df80e3de71bcc8916da8feb0c9435a9f86",
+      "peer-r1.webp": "7054f818ce897ed1decc15c70cb9dfd9ec5180a3ebca961d47d89d28ab98c743"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青色亮条从水平段转向右上方，端点及上方暗色三角与原图对齐。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-059",
+    "focus": [
+      1335.875,
+      33.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1316,
+      0,
+      94,
+      72
+    ],
+    "window": 2,
+    "initial": {
+      "status": "notice",
+      "note": "蓝色斜光亮芯重新可见，斜边与横线交接不再有暗色斜缝，亮端微有颗粒感。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色斜向光芯从暗处连续过渡到亮端，斜线抵达横向细轨处未见断口。"
+    },
+    "file": "7ac7d5767aff441f92044dee2040dee2a38f685f9a98db16299db879ec657738",
+    "prior": [
+      0.24127,
+      0.36599,
+      8e-05
+    ],
+    "images": {
+      "peer-first.webp": "5a7cf1c41ce26efeb5a86a48e38bd35fb8a8961031a571de111d5f754be71164",
+      "peer-ps.png": "9b3156e4b6e1f1ebbb51b4c9785dbfcc2939b6aeeb08eaaa9ef9f64b49c2be3a",
+      "peer.png": "eab9896d019c1f648b62c2a7a1bc5993493e7a057bd80c7d9dbea6f646d15a5b",
+      "peer-r1.webp": "fba89f8573bc4d76916be90786906a629c0ffac1b9f625ce767aa366a23cfc3f"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "斜向蓝光的白色亮芯清晰，转入水平暗蓝线时未见接缝，细光点位置与原稿相符。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set62-061",
+    "focus": [
+      1119.125,
+      140.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1047,
+      95,
+      155,
+      80
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "中央白色亮带与光柱连续，斜向散光比原稿稍直。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "光芯下方斜射光末端的明暗变化恢复，亮心两侧的横线及右端下移处与原稿相符。"
+    },
+    "file": "7a84ba82ed08a9cc53f2f0daccaab0ae23afead1ddf8b6bc0925712a6c7b3b34",
+    "prior": [
+      0.23781,
+      0.35284,
+      4e-05
+    ],
+    "images": {
+      "peer-first.webp": "06e83a11bfa82d4aa3de614112424ff76f97b85b426c4c6fe63e4f0bb8160da6",
+      "peer-ps.png": "5f6c3840901eedb1eb3059216646201d40d165eebdd746bf80498b9a876c4df4",
+      "peer.png": "b0a40c29122431b48be8554359ca47162a79a6bfc44bb432ad249dd1759c23c1",
+      "peer-r1.webp": "d304bf2142caf5443df34944c0e34a216febddd05a7865a710a8458bc5412411"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "亮心和右侧横线下移一级的转折位置与原稿一致，白芯下方斜射光的末端略柔。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-003",
+    "focus": [
+      1256.0,
+      102.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1243,
+      89,
+      158,
+      58
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "青色斜块由左向右逐级变暗，轮廓仍比原稿锐利。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "两条绿色宽斜带及右侧较暗的末条位置对应，明暗渐变与原稿接近，没有新增缺口。"
+    },
+    "file": "a7f370a7bbef26b91ab1cfc9be8707b81c788f57fdf33790b8c997e7ea7f94aa",
+    "prior": [
+      0.40628,
+      0.68608,
+      0.00199
+    ],
+    "images": {
+      "peer-first.webp": "bd4299d1086656ccf843d2ca4b2b282f6a82877456ab78610bf729e1df2d8731",
+      "peer-ps.png": "c6379ccf91308620db2b28873f3ba9bf1ed2070e29f930862aa7072803bddc28",
+      "peer.png": "feb7153d68e4f747561193bd84b5a8e5c1eaed914693ae5e5330bdeb61ea7169",
+      "peer-r1.webp": "1bc4f6ea78804089bc0b238135f350155d9812db3169d937c4d893bffa28b572"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "绿色宽斜条的头尾亮度和倾角接近原稿，右侧末条与上方浅绿色细线均完整。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-007",
+    "focus": [
+      501.125,
+      57.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      456,
+      8,
+      143,
+      74
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "紫色内外折线的光晕重新接近原稿，斜边仍能看出原图的细小台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "紫色横线与斜线的折角过渡连贯，右内侧镂空斜条的暗槽保留。"
+    },
+    "file": "ba3dc6ba8381eb509615f62cc5aa796eebca4dd2f810c093c3ee7d1b88ff973a",
+    "prior": [
+      0.36938,
+      0.44305,
+      4e-05
+    ],
+    "images": {
+      "peer-first.webp": "bdbf2216718221b39f94ac930d87775d82c86079b950bdc397218cb61e50d4e2",
+      "peer-ps.png": "52b161d1050bc49b0fcb1ce1a7df4053030cda22001ed0b86231491f959e42c3",
+      "peer.png": "3cf348b5020c8d69994766de8016183cee5bdf58d57ecbcb96332977958ef7fd",
+      "peer-r1.webp": "db13b8f4a4d138afd0ca8e2ea5735c8b46542e15fb7c132f38020484baf02c2f"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "紫色外角与镂空细斜纹均完整，重复的弱光纹理接近原图，没有新增锯齿。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-008",
+    "focus": [
+      239.5,
+      26.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      191,
+      8,
+      149,
+      62
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "四颗散光点位置相符，靠右光点较暗，底部亮带边沿较硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "四个蓝色光点的相对亮度和下方水平光带连续，未见突兀的方块边。"
+    },
+    "file": "7c042abea7d4cc5a9f563f3ad056b50a7ec0a2f36db9a5055fa328ce3ed00f73",
+    "prior": [
+      0.26487,
+      0.46742,
+      3e-05
+    ],
+    "images": {
+      "peer-first.webp": "bb316be8ec9d3a888bc4ed0eff4aed9a828a38a036d167ea3cfb07cc6b851942",
+      "peer-ps.png": "57543d11438eae6e5a304cf501d3045958f3cb04bbabe87e739bcff263cb42c1",
+      "peer.png": "7a4bdccf427b318f06b641778c83eac8ac932a45bf6bbd87f1e6f5fe620b0be0",
+      "peer-r1.webp": "0ab0a232cdaa4c14ba1a8d33f8d802199d41f85d640f76cc40fc3b4a760251b2"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "四颗星点和下方青色光带的位置与点光范围接近原稿。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-009",
+    "focus": [
+      124.625,
+      39.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      111,
+      17,
+      82,
+      58
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "三颗青点、红色角标和气泡开口位置保持，线边比原稿更硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "红色角标搭在气泡框右上方，三个蓝点仍分离清楚，底部开口形状无明显偏差。"
+    },
+    "file": "ef37dbbae67267e4262f4f095ad70313561983a14d52ae36361d72e8d787903c",
+    "prior": [
+      0.38481,
+      0.28639,
+      0.00057
+    ],
+    "images": {
+      "peer-first.webp": "cf5fd390d8742c58f5ca580bb8da73ed855d917aa5894d6eb6c42369f54c223b",
+      "peer-ps.png": "af6550186046eab065722c3c2fea837b441af1e665ace94738a0da62a82496d4",
+      "peer.png": "f9d60e1910283f6a252f7fb29f35f1bce1c5e76d5caeb3b7331c20be94e3bb50",
+      "peer-r1.webp": "f2cf36e1d6ca5bfbde2b260366ef94275814b926ffb7bdd5041980c42e9974f0"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "气泡框、三颗青点与红色角标叠放正确，圆角和下沿的开口无断裂扩大。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-013",
+    "focus": [
+      1246.75,
+      9.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1190,
+      0,
+      155,
+      52
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "双层绿色折线间距恢复，亮色斜接段仍能看到和原图类似的细小阶梯。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "绿色外框的右侧折角、内侧细暗线及下方三枚绿色刻度均保持明暗次序，未见切缝。"
+    },
+    "file": "67cb12ab4419bac2bdcc3643773ebf92b52777db7b65f44443220c5f833fd0be",
+    "prior": [
+      0.25797,
+      0.3971,
+      0.00079
+    ],
+    "images": {
+      "peer-first.webp": "9a5cdbf324dac9e4a6dade7203465c359f9df836ccbc510a09c62c284222c4d3",
+      "peer-ps.png": "e858589ad69600f388960ea05bd05bd09d6ffbd2fe76b340d796338d55ee8a77",
+      "peer.png": "37ae3634a527b83a5e4f8befee9797af0f75387f6b2f64ccae2923ad293d756c",
+      "peer-r1.webp": "fae7554c9e455cbdbfb2437b0f3e13c40ae2f60d70f86681a1bd707a3face5ae"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "绿色亮线从水平段转为斜线时内外边缘连续，后方三条暗绿刻度仍依次减弱。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-014",
+    "focus": [
+      1238.5,
+      88.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      36,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "右侧弯曲白线和紫色内边均保留，白色边缘亮度更集中。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝紫圆盘内渐变完整，右下和左上均未见细白缝，外侧细弧保留原稿亮暗起伏。"
+    },
+    "file": "df32af46f5f691552e99438686e16c9debe377a54a34e2d7caf2c2bae99523fd",
+    "prior": [
+      1.36162,
+      2.67706,
+      0.02308
+    ],
+    "images": {
+      "peer-first.webp": "4d7416a79a43b16ed05e6d7af44bff9ffa0820a207e342545a420e4dcb79f4e4",
+      "peer-ps.png": "35d03eeff5414b8f85bf4c2e754b39afdf312a9ce4b381ed1e9a2565be668a9c",
+      "peer.png": "771f3c2a31bfe81972d29109cefbe77b9523ef8844d7542b164d0503e958174c",
+      "peer-r1.webp": "1cbcf5df25cacce34ebca4f5a1a16354829f769c87e828fd97b6432902d4554c",
+      "peer-r2.webp": "9f9ea35cf58c3ee7bbc914239d7e7a7c6e87fe280cbb3b08ea4c96bde4c490b7"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "fix",
+        "note": "蓝紫圆盘内沿出现 PS 没有的断续多边形细白缝，右下 (1241.25,93) 和左上均可见。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "蓝紫盘面左上和右下的多边形白缝均已消除，内侧渐变和外层白色细弧连贯。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-015",
+    "focus": [
+      788.625,
+      71.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      693,
+      35,
+      138,
+      81
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "白圆没有变形，内部左指三角形较原稿边缘锐利。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "白色圆盘与中心紫色左向三角保留柔边，三角尖端方向和开口大小一致。"
+    },
+    "file": "1bda5ccbf646fa06934477942fad737d40edb713f5960326171e0b66a8d0c46f",
+    "prior": [
+      0.6151,
+      0.79622,
+      0.00731
+    ],
+    "images": {
+      "peer-first.webp": "a6aa6721ed552491f1f541765c091dca869694d464aa494343aa17b04c3c2d71",
+      "peer-ps.png": "7675960e6675c06dffe7d6b704a0a9598d1ac013cf872fd3544c1851a155367c",
+      "peer.png": "6481f4268645effea8931116e7902aad239d15937819cacba5b9c68e610606a7",
+      "peer-r1.webp": "67c7d395ccaae1917fa5c9933161fd3f96c9bb6a28fa90a62d7ad0328a9600ff"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "白色圆形按钮外缘和内部三角均恢复了柔边，左向三角的尖端与圆心同高。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-016",
+    "focus": [
+      1111.375,
+      27.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1081,
+      0,
+      94,
+      60
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "斜线与横线衔接处的额外暗边消失，交接处保留了原稿的柔化。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色斜带与横段的交点完整，下层蓝色斜纹没有新增断口。"
+    },
+    "file": "7e172f309fda5e1f8f4b38434d8173cc23fa779b3f5deb2d22d50014b53573bb",
+    "prior": [
+      0.60032,
+      0.04678,
+      1e-05
+    ],
+    "images": {
+      "peer-first.webp": "74b7969e1fe99b51b5aeaaf8f44cc9b63e121cb7abb1433c032a12a6800f0423",
+      "peer-ps.png": "d0dbc95e039af9931942861b870e1d32a551bbfa4b3af7e9f57362486f34e754",
+      "peer.png": "5b49849d22f7f802126c6a29b7f6fdf458b2214d32aef67e10399ef5c9be07c7",
+      "peer-r1.webp": "4eb800c0a81b4ae4795e9eacd61cfe16d607fae56283ed7cf62ac372b40b51aa"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青色斜带和短横段交点清楚，下方蓝色斜纹与原图接近。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-020",
+    "focus": [
+      521.0,
+      0.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      470,
+      0,
+      94,
+      72
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "三段蓝框方向一致，斜角比原图更尖，未发现断线。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "紫蓝面板的斜切边和右侧双重蓝框保持相同转角，暗槽未变窄，未见额外锐化色边。"
+    },
+    "file": "d26483b6525988fb55a2097c90f0f02149912675b8a8897511e1f9ba7643eafd",
+    "prior": [
+      2.11989,
+      3.94358,
+      0.01091
+    ],
+    "images": {
+      "peer-first.webp": "813fb8ab949842b36d2103f3365cb6428d2a3284178e05d5cae61bcc8e1e1463",
+      "peer-ps.png": "b7da72d65398cf634666e76657d2ae39b7d6931e3c1a96fe4b82f3cf3c59f771",
+      "peer.png": "06542b6f218de3d76f12426423203f739638c1c1702246b6fd392c729ad4e198",
+      "peer-r1.webp": "bdda524c68f0f1b94246a8c61963a3b1b5811898ef4277fe2cf2efe411bc89b9",
+      "peer-r2.webp": "0d7e45b81d679751013206abba4a8c4fa9b0a349fca52437714cd7ed1a617a9f"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "紫蓝面板与三道折线间的暗槽完整，转角由硬边回到原稿的柔和过渡，未见错位。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "三层折角之间的暗槽宽度与原图相符，蓝线转角光晕连续，未见新增色边。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-023",
+    "focus": [
+      1185.25,
+      89.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1148,
+      71,
+      123,
+      55
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "斜条间距和底端位置已与原稿对齐，斜纹仍保留轻微的柔边。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "斜纹组的色调由青转蓝，下端收口和背景下沿浅蓝光边未见明显错位。"
+    },
+    "file": "c21c3e3105da4000ab8acc6e7aec513ce9240dc404a07a0148b010b4e0dec833",
+    "prior": [
+      0.29838,
+      0.4098,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "ee8b5c684bd8ac6e14ff9007d3acefba2aa2a42086c57ef2b16db57434f69f75",
+      "peer-ps.png": "1e8094684681989033ec1e2444dc9b25100c3ca4dfbfbe82223886cb95829970",
+      "peer.png": "e8e5a9d20c2b287a55a611c1f403975a4d540b2d8e1a95cac1aa04a13fa0af4f",
+      "peer-r1.webp": "781f4dd4b4dca57189c481204fa138ab01b23758a00a2b73f311833bd5f9a18f"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝绿色斜纹的底端高度与暗色间距一致，最下方细亮边过渡平滑。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-028",
+    "focus": [
+      1757.125,
+      25.125,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1739,
+      0,
+      94,
+      72
+    ],
+    "window": 1,
+    "initial": {
+      "status": "notice",
+      "note": "深蓝底斜纹方向一致，暗色间隔轮廓较原图清楚。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深色斜纹明暗次序一致，每根斜条边缘的柔化范围接近原图，间隔内无额外细线。"
+    },
+    "file": "143a551baba30d9f168240e336badcdec36d26cd005d458ff24dc830c736740c",
+    "prior": [
+      2.28119,
+      9.04751,
+      0.02898
+    ],
+    "images": {
+      "peer-first.webp": "9a32ff3bd3464cee33982cc4b58599b0ad5d2b5394a4d662df23bdfeb1832c77",
+      "peer-ps.png": "fecd30b25d20d5309df237fea6d01b8dbca65c2a9b91dbd00a26e788174ef153",
+      "peer.png": "812b821a2eb63c928f3c03e80700ceafca2ce81199cd80b7b1a7b5134a1fd66d",
+      "peer-r1.webp": "97b8bb5738f1275b9d2f738583e845379b58acd2f296d5c60e0eb783b173756a",
+      "peer-r2.webp": "800fc17b76ebee2cdf07e99aea53e34c822dfa2dfcc47ae52fe21480b2db4c70"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "深色斜纹恢复了边缘过渡，蓝黑相间的条纹间距和明暗次序稳定，未见断条。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "深蓝底纹的斜条粗细均匀，顶端与暗色背景渐变相接，未见新增的硬边。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-031",
+    "focus": [
+      1336.25,
+      76.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1292,
+      48,
+      109,
+      61
+    ],
+    "window": 8,
+    "initial": {
+      "status": "notice",
+      "note": "三道铜色斜条间隔均匀，端部柔光仍弱于原图。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "左侧青色斜角外的新增黑齿已消除，余下细小起伏与 PS 相近，三条金色饰纹位置正确。"
+    },
+    "file": "055d98943b8187c6a255d9a48f71fb88acf407dfc4479919eff7be5993bc4d1e",
+    "prior": [
+      0.41916,
+      0.54357,
+      0.0036
+    ],
+    "images": {
+      "peer-first.webp": "7147c118372f36ec1a358b26f8b0909a02c258783cfb5f2c967bfd1fa3573ec2",
+      "peer-ps.png": "9b557309000d96f85d77db18195e9fe8decbe22650db81ccaf9cf6ec3bfcb05d",
+      "peer.png": "1d861ec71881226661ef8c30c92f9063dad759a7b7dfccee6f3d22293bf8eea5",
+      "peer-r1.webp": "4151d29075a6e2a8f61ee2534cb309e869b0853d73fd81ecf36cfef0ae8d836b"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "fix",
+        "note": "金色斜纹位置正确，但左侧青色折角的蓝黑外缘在 (1303.5,67.375) 附近新增连续深色锯齿点。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-032",
+    "focus": [
+      1202.125,
+      95.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1154,
+      79,
+      140,
+      57
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "青蓝条纹整体右偏已修正，原稿上略软的底边也重新可见。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色斜条由青变蓝的先后顺序正确，倾角、间隔和端点的淡光均与原稿接近。"
+    },
+    "file": "8a3aa1ad68febd1c4d5b72a0a4198b655d52430d8e178c3998d2417ae39c149f",
+    "prior": [
+      0.32559,
+      0.43725,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "07ff18d8b028e30937f45ec64238cda691cabe60acd69028ebc96e474e492e0f",
+      "peer-ps.png": "2d279bab594644149e3d101f01acc1f738bb2a1fe8be382365cd336bb95a7cc0",
+      "peer.png": "7a1572f79c975f84c731498cf9ed4b96ccc4afb569dc9b1332d6ea3f8f61821c",
+      "peer-r1.webp": "403c7bf4ed93647f3e4515ccebe9025508a912aa722492b9e2d35ca35f317ac7"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "斜条从左侧青色依次转成右侧蓝色，斜边间距均匀，右下蓝色细弧没有额外折角。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-037",
+    "focus": [
+      1152.625,
+      30.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1151,
+      15,
+      83,
+      55
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "两个箭头角度和朝向正确，外侧箭头的亮尖比原稿锐利。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "右向双箭头的尖端、渐亮范围及右下方弧框与横线的交点均对齐，未见新断口。"
+    },
+    "file": "093abe78840baa2ae01afe4275d97ec0aa384f70bcb8f7bc673914a12b1dfb63",
+    "prior": [
+      0.57872,
+      0.79833,
+      0.00071
+    ],
+    "images": {
+      "peer-first.webp": "22b8bcdb2b261e932314e460d56cb05633b716709221f7e59d8947c4fe66ac23",
+      "peer-ps.png": "0241923466bbed7a66acb8b4d3a2fc4fd0a627ee731713ea811cbc32b55db102",
+      "peer.png": "8cd416a66325c3f380ebd5f2c2807ff48576cd0eea3ecad18c599b722c694ece",
+      "peer-r1.webp": "ca224421105f458d4a540f49dac89dcd5bc1ff931b16914dc7b032f49b95de2a",
+      "peer-r2.webp": "fd86ce39a2f2913950d9cd71f9ff0d11ff63d7d1a05b096df7f2189779bbd3bd"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "内外白色箭头的淡入区与原图接近，外箭头尖端处没有多余深色描边。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "小箭头由暗渐亮，外箭头最亮处位于尖端，朝向和间隔与原稿相符。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-042",
+    "focus": [
+      1516.0,
+      35.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1495,
+      19,
+      62,
+      57
+    ],
+    "window": 7,
+    "initial": {
+      "status": "notice",
+      "note": "向右蓝色箭头和内侧三角位置相符，箭头尾端略长，原稿的蓝色柔边较弱。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色右箭头与黄色三角的上下边沿和亮度位置相符，尾部微光保留，未见新增硬边。"
+    },
+    "file": "0e9b1d6471a324a0bf7656485fe20976920a25bb4891a178eeee28d9013d9f15",
+    "prior": [
+      0.42663,
+      0.80979,
+      0.00256
+    ],
+    "images": {
+      "peer-first.webp": "068a3d0f1b21fc7d2334c460104080a4c9625ca8a74b564261ab0f5371d02ba0",
+      "peer-ps.png": "8e0028eef2e8be484013088da46269a28d46b3fa04e55f8304c81492e35ea682",
+      "peer.png": "b6e5fb5db67f3e6c9cde22727e6579374fb4d48e47d0ef7853da510e4926e548",
+      "peer-r1.webp": "09aa6484bcface5c0e9cc5c853aebbff195334f19e8bbf3da29ed14b5e41af59"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "右向蓝色箭头上下边沿已对齐，内部黄色三角轮廓完整，原稿的蓝色外光可见。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-045",
+    "focus": [
+      1287.25,
+      47.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1256,
+      23,
+      119,
+      57
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "青蓝斜条渐变次序不变，最左一条较原稿稍亮。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青蓝斜杆的颜色递进、间隙与柔边接近原稿，没有新增深色轮廓。"
+    },
+    "file": "8779fb3ce682690f03f41ee4307fbba301a9f310bf63bff173d6e07b574367c9",
+    "prior": [
+      0.6897,
+      0.96926,
+      6e-05
+    ],
+    "images": {
+      "peer-first.webp": "5de8cd0361506a9b9c7b5cfdd18f6cb9994f975a241a6f76e38468493e0ca3f4",
+      "peer-ps.png": "961f146135deb9b909f73a76be25dbc3846a38470ff735df74e2be9d852b0868",
+      "peer.png": "cb00aec1a31912983b9d5eefb6624a2c33d8c9cfc80b082a39099dace50451f4",
+      "peer-r1.webp": "6bf62b471cc06246dbac4d97ebe3aa652ffc0f94ef0ae946eddd42f3de79b395"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝色渐变斜杆间隔正确，边缘阶梯与原稿相仿，没有多余锐化线。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-048",
+    "focus": [
+      1291.0,
+      44.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1272,
+      29,
+      127,
+      55
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "浅蓝梯形边沿清楚，左斜边与下沿交点比原图更尖。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色梯形左斜边及上下横线都保留了原稿边缘柔光，没有多余描边。"
+    },
+    "file": "aa44f4fcbf12db19852d692fbd7214a38f6bdad42de62c9192c6181c82c7dae0",
+    "prior": [
+      0.38866,
+      0.56607,
+      0.00077
+    ],
+    "images": {
+      "peer-first.webp": "b1c8c330368e9ca4b74f472e0f2d410197bd2a4b8c8c24f7a6c15c38e6f5380d",
+      "peer-ps.png": "410c614560710add27c63103984d1f69075bd3078f7bd916cebbc6e0fe51037e",
+      "peer.png": "7b54a9e84c72902206cb22f055e6399ed6fa6f4eee8032eb69cb5c8f52b0b4eb",
+      "peer-r1.webp": "6817478ccc229d818a9f931742b7ed8688e6e5915c34803713803f67132df738"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "亮青色梯形的水平边和斜边恢复与原稿相近的柔光，底部没有新增暗边。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-051",
+    "focus": [
+      1279.125,
+      37.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1269,
+      7,
+      94,
+      72
+    ],
+    "window": 2,
+    "initial": {
+      "status": "notice",
+      "note": "一排方形光点数量相符，但点的光晕偏弱，底部横线更实。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "首颗方灯左下、靠左边缘的暗色斜分界已消失，底面亮度与原稿平顺衔接。上方双斜线、方灯阵列和下方青色转角均完整，未见新增接缝或锐化边。",
+      "crossCheck": {
+        "status": "pass",
+        "note": "800% 完整窗口里，左侧第一颗方灯前的深色背景未见额外亮块或接缝，整排方灯的亮芯、光晕和间隔与原稿相符。下方青色折线过渡连续，左下暗蓝区域与原稿位置一致。"
+      }
+    },
+    "file": "8a08be25d51d8e6a62a37c9b0ee0b08455db91580ef533feb35a996c39caa4ef",
+    "prior": [
+      1.17102,
+      2.22808,
+      0.00591
+    ],
+    "images": {
+      "peer-first.webp": "8c2767627d4f5c8325342d87291ca9fd482fd0bca86cbdd3ead6792e8634843c",
+      "peer-ps.png": "ec65c0f16f76145b35565d164d8cf98ec7e019c5afce3cc7f59741b3df81b74b",
+      "peer.png": "e8f959f8f021bf939983f5fc85d0eb055e3a9727ee231732adb54c7e8b7bf29b",
+      "peer-r1.webp": "fb4344e63c540ef4b204b0944b61df1f2203296e40067bff75d80016c7c9b202",
+      "peer-r2.webp": "c59a44f213c5169bc31a9944b0be2f69c854d4661e3f470c655abefbbb799182",
+      "peer-r3.webp": "c59a44f213c5169bc31a9944b0be2f69c854d4661e3f470c655abefbbb799182"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝白方点及下方青色横带的柔光恢复，左上双斜线的亮暗起伏接近原稿。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "蓝白小灯排列平齐，发光范围与原稿接近，下方蓝色横带未见断口。"
+      },
+      {
+        "label": "第 3 轮",
+        "image": "peer-r3.webp",
+        "status": "notice",
+        "note": "方灯间距、青色双斜线和横带吻合。首颗方灯左下方靠窗口左缘约 (1270,43.5) 的极暗底面，有一小段很淡的斜向色阶。"
+      }
+    ],
+    "round": 4,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-052",
+    "focus": [
+      575.25,
+      27.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      564,
+      25,
+      94,
+      72
+    ],
+    "window": 7,
+    "initial": {
+      "status": "notice",
+      "note": "三道箭头均朝左，墨蓝至亮蓝的次序一致，折角更锐利。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "左向箭头的尖端同高，亮蓝到深蓝的三个层次清楚，上下两侧均无多余接缝。"
+    },
+    "file": "ad15a60c6596ed1f4d3327f0113c779a264979338036eb644b38c4aef3ed3880",
+    "prior": [
+      0.47683,
+      0.69267,
+      0.0023
+    ],
+    "images": {
+      "peer-first.webp": "d7f1459afaa99a365b41733f4735a2c01f4041a80eff21ae197a1350ff50466a",
+      "peer-ps.png": "b7416b8314d290d44e3440f96a5f33349af65bd688051cbf94a5c8248a2ffa1d",
+      "peer.png": "ee38266f303303340622074bc2e0e5ecfc13779949b69f7261e1634dd50efd48",
+      "peer-r1.webp": "533d310c99ad509fadf5802eaceb7250dbc8fdbf766a9d261602c42494929b82",
+      "peer-r2.webp": "6cd16e3f99d212cbb8cee46c329f0f2af6898a4c7873ee0ddc15f353018530c3"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "三枚左向箭头由暗到亮依次排列，下方蓝色斜线转入横线时没有额外的拼接。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "向左三重箭头的中线与原稿一致，最亮和最暗箭头仍能分清，上下斜边没有错位。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-053",
+    "focus": [
+      1618.625,
+      33.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1600,
+      4,
+      84,
+      64
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "橙色光球外轮廓比原稿清楚，左下方烟雾的颗粒纹理有所减弱。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "橙色光球外缘和左下方白雾仍有层次，完整窗右端暗青细条恢复上下边沿的柔化过渡。"
+    },
+    "file": "2c2f7bd58736ed200b9100352d0ff05a035ba387635c4da7a6d44f5a8cfc4b97",
+    "prior": [
+      1.9105,
+      2.99055,
+      0.01237
+    ],
+    "images": {
+      "peer-first.webp": "97aad8d59c08b26472be2dd90cd5287db548433e1e29bdeac328d904b2adc5fb",
+      "peer-ps.png": "05de7fc92bfb2fe364ae45f3a6d0ce9a76b66b3897da54448a5060331ba3c2ac",
+      "peer.png": "46ba4ffd6a35eebcc4067edbe74bccd5a5cf7e152db46f57318e7f697253f745",
+      "peer-r1.webp": "a44e3c8ec04b7d258affdacb9bf1cc614bc23a49471afe7bb0393ba2df19a0c0"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "橙色光球和白雾细节接近原图，完整窗口最右端的暗青横条上下边略硬。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-054",
+    "focus": [
+      660.125,
+      63.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      658,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "青色亮弧和外圈细线的柔边恢复，曲线外缘仍带与原图相仿的阶梯感。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "双层青色弧边由斜向平缓转弯，光晕连续，没有额外暗缝。"
+    },
+    "file": "0442746f132a1efa738ea4515e12fb979244294deeebb675a6b4674b31690d4d",
+    "prior": [
+      0.49314,
+      0.61152,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "d1893b0a677ac56bdef1757b2df64791803cd1fb0ec405cc5a3894b398172ddb",
+      "peer-ps.png": "c50ec2d33d29db53d691ab711c884baae877dc99b13d645a5b3f4ca49bc30a8b",
+      "peer.png": "b509b06151587f0b5142414a29d26ac0c3098b20bb57946c6b069e00a65ad7e0",
+      "peer-r1.webp": "43af27d0c4ff67f657440f7b28dd6895ad4a07ef5a8425e2eb11a6291cb8e370"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "暗蓝底的双层青色弧边和星点均完整，弧线亮度、边缘与原图接近。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-055",
+    "focus": [
+      699.75,
+      73.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      658,
+      36,
+      94,
+      72
+    ],
+    "window": 8,
+    "initial": {
+      "status": "notice",
+      "note": "绿色双斜杆和底边轮廓完整，线条更实，折角比原稿硬朗。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "绿色双斜线和底部折角柔光正常，右侧短横条收口与原图一致。"
+    },
+    "file": "51894acee4537625bde1a54e1655f420d012d03f82dd8a3bd8e2b05219961a82",
+    "prior": [
+      0.79546,
+      1.05313,
+      0.00225
+    ],
+    "images": {
+      "peer-first.webp": "3420a1c1135b80ec513f9af3a75cd52989dc8584ad36ee81e7d60b4bf5a5f99b",
+      "peer-ps.png": "29d17416e0471de1fef878ce3e35f4dcf9df78fdf5ea9a773e1899005c1837f6",
+      "peer.png": "8493e0ed4e73077be5847256b6ea32cff2e822e370cc284bc762314380615c7e",
+      "peer-r1.webp": "b48d0c02d6f175576b98730fbff048cb796917b796c2ac3f3e9a17f2e739553c"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "绿色双斜杠、下方折角与左侧亮带的柔边已恢复，未见接缝。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-056",
+    "focus": [
+      902.625,
+      53.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      36,
+      94,
+      72
+    ],
+    "window": 3,
+    "initial": {
+      "status": "notice",
+      "note": "青色背景中的斜纹和网格清楚，白色弧线更平滑，光晕略窄。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "六边形网格、斜向亮纹及白色星芒均保留，白线爬升处的细小阶梯也见于原图，未发现新增锯齿。"
+    },
+    "file": "1e26a7ebee0a00b5df1d432f1c0ac3b91176709bf41a6cda4d29a141de5cff48",
+    "prior": [
+      1.96552,
+      2.74383,
+      0.00842
+    ],
+    "images": {
+      "peer-first.webp": "93a0040d1625a3f018afaeb31547eb0cdee94fa11ea4e1b857b7186c0ef248a3",
+      "peer-ps.png": "8bee72ca1b19f2cb89f9bc63749cfe021e9abca13897b682a7663019a01d0bef",
+      "peer.png": "6554505aac91db35e7b971e798b1f7e0a7eda017dfe4b085a4fc0f7e192d2444",
+      "peer-r1.webp": "239c15c5f9432ff02d089891ae02ec1aca7ef2cd6b39f44f7c7999c260235251",
+      "peer-r2.webp": "12e3baabcad3c10b4056e8fb669a4ca51aba749ad1bb80f5b8e015d8ef753714"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "六边形网格与白色亮线、右侧星芒均保留，白线爬升处的浅阶梯与原稿相同。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "斜向网格与青色底层可辨，白色折线抬升后转平的位置和原稿相符。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-057",
+    "focus": [
+      1700.0,
+      69.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1696,
+      59,
+      44,
+      39
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "金色日轮外沿平滑，云层细碎纹理由较均匀的柔光代替。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "日轮上方的黄色亮边与右侧橙光接续自然，左下小云团的形状、亮度及遮挡范围和原稿接近。"
+    },
+    "file": "6e518c57e7101adba6ff717b20355b2f27aa47dd768772689a62cdcf8fe2c217",
+    "prior": [
+      0.65455,
+      0.86109,
+      0.00161
+    ],
+    "images": {
+      "peer-first.webp": "4b6f9ac9f5948f029ef5d1752dcce76532641a6c636f3b9545ba4f06f51aa974",
+      "peer-ps.png": "86314601d212719b4a15ce520f2cd4784a7f53762a2b8a8393910c80a9f3cf41",
+      "peer.png": "4e225f86cd8f3cbabb906ad5891b9a68716c429d06d2b882fc1952b68b3cfd03",
+      "peer-r1.webp": "acfdaeab99aa683ab4cee4655b8d4b62f181fac5e08387c20ca6ec5fa9f4f2ac",
+      "peer-r2.webp": "55129117bfeef7f4a72ee91776ba1412e31353f98defab487435e96f58de626d"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "云层的亮暗颗粒与左侧浅色小云团重新可见，橙色日轮的下弧与外光接近原稿。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "白色云团对日轮的遮挡范围相符，橙黄色圆盘及左下细碎雾气未被削平。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-060",
+    "focus": [
+      1582.625,
+      55.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1571,
+      24,
+      75,
+      65
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "橙色下沿清晰连续，下侧蓝白云雾比原稿柔和，细节较少。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "无损全窗中左下蓝白碎云的层次和日轮边缘与原稿吻合，未再看到前一轮细节变软。"
+    },
+    "file": "3c8211e3e6495b533fbaed72edd5067576cd210ecb94f0a20ebb127e06e8331b",
+    "prior": [
+      0.64391,
+      0.76244,
+      0.00109
+    ],
+    "images": {
+      "peer-first.webp": "735c88fdf72a43390c791d0a57444473ea8b2dad5dc1109f5c337ef488147f5d",
+      "peer-ps.png": "9c73b0d57bc061eb536644e45560e9de18e086e94f5a10293fed18209f7960ca",
+      "peer.png": "4b7f27a7e2ccf0dc8f2da2dd01bbf547fdac682fce7d29e9cce24dde5962c3da",
+      "peer-r1.webp": "c78a36551ff59fc07bb3a279a224883b2067a233f1a96f1b74b4bf9820323fa9",
+      "peer-r2.webp": "7d7e65e3d20837494a6a0105164ffaeb9ecf63442471ce8770f21caf912ab3c1"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "蓝底上的橙色日轮和云层层次恢复，左下角云气比原切图稍平滑。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "notice",
+        "note": "太阳橙色亮边与云团位置都吻合，左下蓝白碎云的最细纹理比 PS 略平滑。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "main-set64-062",
+    "focus": [
+      1663.125,
+      85.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1660,
+      75,
+      135,
+      39
+    ],
+    "window": 4,
+    "initial": {
+      "status": "notice",
+      "note": "齿轮缺口与圆孔均完整，圆角比原图更硬，左侧分隔线更清晰。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "齿轮的中心孔、齿间暗槽与左侧银色竖线均保留，未见新缺口。"
+    },
+    "file": "0798d5eb783ce93f22cf0d3a55d58bbad7d7eca8ef05a6d779284ed75733aac2",
+    "prior": [
+      1.39323,
+      1.67497,
+      0.00654
+    ],
+    "images": {
+      "peer-first.webp": "e868146f04168b6ac2fd41fe781a0b4e34594686d07984f1f1778301dcf0ca9d",
+      "peer-ps.png": "69e06e4b8f23fa1c46021f6a4277bf3468b7900c007fb7b375ce5f09a29de23f",
+      "peer.png": "a5027256c3a63f5acf6e3bd102cee56610c3dfa75c300638d8eb5cc94a963ec5",
+      "peer-r1.webp": "4aa933afcc146f058f1fc08da3467391e0963ad93da6cf83282a3096b932de14"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "齿轮中心圆孔、外齿与左侧细竖线完整，外轮廓的亮度和晕光接近原图。"
+      }
+    ],
+    "round": 2,
+    "lossless": true
+  },
+  {
+    "id": "section-010",
+    "focus": [
+      120.5,
+      32.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      94,
+      0,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "黄色方块外侧亮晕仍保留，四周向内发白的窄亮边比原稿弱，中心颜色接近。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "黄色方块保留了浅黄内边和外部暖光，完整窗口右上方的暗蓝底色均匀，未见多余轮廓。"
+    },
+    "file": "e1a5fb4b743445807b33963c44f9fa496804f7494100f6ada1959eefbcaf17c8",
+    "prior": [
+      0.74196,
+      2.37637,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "2788e4ecd2aed8e5467a41af3002e140d958adfbb8e318e6b0f20c25a795a3e2",
+      "peer-ps.png": "118bae80059671a7d93adac602ec1e36fb0b4073353296978c5c1cc349950244",
+      "peer.png": "119beeae96e2b993550dd72fc17250f54a0dc670ff2a401c47d2d3f1f4957fd8",
+      "peer-r1.webp": "31cd430254e44f3c763c2a2123825ea4757fdf014d11966c013f0b456b9caad1",
+      "peer-r2.webp": "c7545fe177045bb9c93638ef573e33b15fec6e678fb0129fc38afab463ba0878"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "黄色方块的浅黄内亮边与外光已恢复。完整窗口中，方块右上方的深蓝底色仍有一小片不规则的明暗分界。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "黄方块右上方原来不规则的底色分界已消失，完整窗口内内圈亮黄和外侧淡黄光晕均匀。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "section-012",
+    "focus": [
+      5.375,
+      6.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "左上蓝色方块周围和引线下方的扩散光较第三轮明显，横、竖线接点完整。方块四角与线芯仍比原稿锐。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色发光角点与横竖边衔接自然，亮芯和向内侧的渐隐接近 PS。"
+    },
+    "file": "112dcf0a5757590e42146b0053622fd862d624daa3c546abb038de1961d42e2b",
+    "prior": [
+      1.52886,
+      2.18748,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "3962f1a70f5825a28af40ddb09117af301374e4f4544193b02902f69f0076b00",
+      "peer-ps.png": "72ecb20b615edd2925ee5925d19182b2152e3658db9290bb607917470010cb0f",
+      "peer.png": "2f032e1a89f792985af2135c1115cea74aeb863e6a16f84426c617a98369e763",
+      "peer-r1.webp": "d201be7255c4f96fe1d040d3ba73911ae1e4a23b0a829cb074e302dd89a8ef80",
+      "peer-r2.webp": "8e54836f38a856f1ae244870a86fd73fcf7066f4a57d9cf4fe32e33c962a94c9"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝色发光方块与横竖线连接自然，光晕向两侧渐隐，未增亮边。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "蓝色角点的光晕自然接入右侧横线和下方竖线，无多余描边。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "section-022",
+    "focus": [
+      2.5,
+      2.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      67
+    ],
+    "window": 2,
+    "initial": {
+      "status": "notice",
+      "note": "青色折角两端与内框左侧补回蓝色微光，细线连续。折角端部的柔光范围仍较窄。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "左上、左下青色角标与深蓝细线接续完整，内框三颗方点的亮暗层次自然，上方无拖影。"
+    },
+    "file": "7a1321ad1eb0c5ddc4f3f8165435efd16c00ff45535c7f1a83fce710449c9f6f",
+    "prior": [
+      1.55143,
+      4.45414,
+      0.00447
+    ],
+    "images": {
+      "peer-first.webp": "70ed6a4d21b1759f04cd0f19c442e3a28ab688a8fe7451370676f14a8f3ae8ac",
+      "peer-ps.png": "16b0cc18dad769ad2406eea9c6a9d0a1f1ade02571ca20ae7893fde04751830c",
+      "peer.png": "61f225b2d6ebb3669bad943e112f925e7f467bed1ac154d391bce58c2e83256c",
+      "peer-r1.webp": "c227be761f672358e0530d61b5ebcaee31038c44b32c951314ebdbe392f10c53",
+      "peer-r2.webp": "b90549712a87d81b31576017475e754cb14242e5c5a1055acaf086328a0cf819"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "青色角标与内框光晕更接近原图，内框左侧三个方点中最上方的淡光向上略有扩散。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "上方淡蓝方点未再向上拖出光斑，三点间距与中心亮度、左右框线转角均接近原稿。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "section-037",
+    "focus": [
+      17.0,
+      21.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      66
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "电池外框和右侧菱形周围恢复了青色光晕，轮廓连续。电池内芯边缘偏硬，菱形后方仍隐约可见深蓝色折线。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "电池上、下横框和内芯亮度相符，右侧菱形阵列的亮点与蓝色光晕保持分离。"
+    },
+    "file": "648c5505e95c930e2c068d4e6b6da34393f4ba8adaf4ed9e31989ccb0b05572d",
+    "prior": [
+      1.504,
+      2.42933,
+      0.00884
+    ],
+    "images": {
+      "peer-first.webp": "f8c769ccaab6aa61a6a11998e691dfffddd59e9763d3e2b2eb7c9a7ff5e27006",
+      "peer-ps.png": "f82d134085cbb45b08a98563c7359325b6f9baf612c0a4494ca5c35963d5666f",
+      "peer.png": "ba04a1af0cec0d764e229f44c0dea048c39a0759fc6a0961a5479818fec63e99",
+      "peer-r1.webp": "b8e381569c8b0228749bc37f8f5619167d57ee58b1e541bd5e91b0911c4028e8",
+      "peer-r2.webp": "4d7d7b815f3e072422ab8d76157a31ecce64c5b4c1ac4d55ddf85f0dcda7472c"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "电池内芯、蓝色外框与右侧六颗菱形光点均清楚，原先围绕菱形的硬边减弱，亮度层次接近原稿。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "电池内芯与外框的蓝光过渡接近原稿，右侧菱形光点的大小、间距和软边均保留。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "section-040",
+    "focus": [
+      58.125,
+      44.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      66
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "底部青色横线较原图更亮，线芯位置略向下，深蓝底板与其相接处的扩散光变淡。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "底边青色横线已上移至原稿位置，恢复了向上扩散的蓝色光晕，线芯不再过亮。"
+    },
+    "file": "f5bdb04e1e27f341f9f956eca828e62e277c7c72878e54c0ae06689f59e7708f",
+    "prior": [
+      1.34234,
+      1.969,
+      0.00506
+    ],
+    "images": {
+      "peer-first.webp": "34099c71cfab325cf843e4c9baa5a6151bc337ff9e3f19cb311a941ec2e4a336",
+      "peer-ps.webp": "c9f24ca9d7b752cfbd0a851e5af8034172fc4ce852418fd5b9f11cdc719b66dd",
+      "peer.webp": "aa1c9912676845c6bf0ae012ea00cb6c0b6e08292cd47818ccdf0998904620d9"
+    },
+    "second": {
+      "status": "notice",
+      "note": "底部亮青色横线略低于原稿，亮度偏高，向上方蓝底扩散的光晕较少。"
+    }
+  },
+  {
+    "id": "section-043",
+    "focus": [
+      709.125,
+      110.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      705,
+      60,
+      94,
+      72
+    ],
+    "window": 2,
+    "initial": {
+      "status": "notice",
+      "note": "蓝底横线连续，底部亮青色相对饱和，线芯两侧的过渡仍偏窄。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色底面和下方青色亮线平直，上下光晕连续，未见拼接。"
+    },
+    "file": "a19b2c73778b7aeae8831805143199b693252a806866b8a0e9dd2c679d4d9b76",
+    "prior": [
+      0.65222,
+      1.02706,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "f2d99c340cd55e7fc8c37c577900fbbbac862d341eb0369773d9602af51b9d20",
+      "peer-ps.png": "9aa7f7f6f1dcb78f5bfa0c029bd74b262e004ae361d0f2aabe32ebdd5097a0c4",
+      "peer.png": "096715b7dc425164a02af94cff3b60b8f369269554e3422b73d76bfcea0573a8",
+      "peer-r1.webp": "1bf127c944bb8256e700dac4a3d73ec83d5a1600f397a04a9a22fbb729f23f64",
+      "peer-r2.webp": "69acc783661a555b9f369ab4a0845e4c32f29bf2c7fbf6a9977ca828ae4009fa"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "青色底线恢复上下柔光，蓝色面板亮度均匀。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "青色下沿亮芯没有断线，两侧向深蓝底的光晕宽度接近 PS。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "section-scene-002",
+    "focus": [
+      2.75,
+      14.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      41
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "黄白斜条保持原来的方向，点阵下沿比原稿明显，底部横条的两档亮度分界较硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "黄色斜条穿过底部细线后逐渐隐去，白色斜块右边的三排点阵和原稿同样清楚。"
+    },
+    "file": "5bd8bfcfdcb2586740196e9ba2250e80e871c21472bad1c69a7904ff62a01d32",
+    "prior": [
+      2.14244,
+      2.89879,
+      0.00869
+    ],
+    "images": {
+      "peer-first.webp": "99fa2a8a7dce51f91035577866fc2b35eff88c38ab4091e1e1e412ae5ebfc319",
+      "peer-ps.png": "b9182e05b87491062d04ff3120b5661dd291ef186060febd78897bf3edce11b2",
+      "peer.png": "6cebf932da41a4af7ebdc9235ba6dec18dd4fc78e9f39f835ad97c66a5f5e8c9",
+      "peer-r1.webp": "4e0c79cc0e2f7ffdf420ab75af9b791c806a8e52438a3256c6ee9c8a7fae3be1",
+      "peer-r2.webp": "e811f3adf84492caee0ea10f39650754555c11acf47b9dcd5b9c811ff531625b"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "notice",
+        "note": "黄色斜条下端叠到横线上方的灰黄色比原图稍深，灰白短条和点阵位置相符。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "黄斜条底端叠到细线处不再明显发暗，白色短条及后方灰蓝点阵没有被盖住。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "section-scene-005",
+    "focus": [
+      22.0,
+      19.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "notice",
+      "note": "上方三排白色短条与横线的亮度及柔边接近原稿。完整窗口确认上下白色横线右端均完整，右支脚也在。下方白色底线与外圈边缘仍较锐。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "完整窗口最左侧约（0，40）处青色外光恢复，弧形内外侧过渡与原稿相近。三排白条、下横线右端和两只支脚均完整。"
+    },
+    "file": "61078acc6794e034388b0e616404bef29e4d615410687e7e959374f905b4acc2",
+    "prior": [
+      3.02828,
+      2.94397,
+      0.03909
+    ],
+    "images": {
+      "peer-first.webp": "c66804a09d482b776a1e910791b9919a98417ca6b08d9ad9d02792e6a9d694e7",
+      "peer-ps.png": "1865d7446e07aacc71558d376a05af0c39bb0a760360b32ee08abe7d682720b4",
+      "peer.png": "1c95e232f6c13a6bd557bc3cfb66e637a77d4c31e4a85aadb32bff91c456671b",
+      "peer-r1.webp": "09532ca6b097f181fb50220040185152ae71bc22e7b0ea8041dfe4c626e56caa",
+      "peer-r2.webp": "261bab6b7f201964386e87b2defb85576b00934b51fa7db7ffa185befc7e0172"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "完整窗口中白色横条两端、左右支脚及三排短条均完整。中央闪电和青色圆弧恢复了原稿边缘过渡。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "notice",
+        "note": "三排白色小条、上下横杠末端、支脚和闪电均完整。青色外圈最左侧约（0，40）处的外光比原稿及第一轮窄且暗。"
+      }
+    ],
+    "round": 3,
+    "lossless": true
+  },
+  {
+    "id": "section-scene-006",
+    "focus": [
+      105.0,
+      23.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      47,
+      0,
+      94,
+      43
+    ],
+    "window": 1,
+    "initial": {
+      "status": "notice",
+      "note": "浅蓝分界线恢复上下两侧柔光，亮度和位置接近原稿。下方蓝色过渡带仍比原稿稍暗。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "上轮左下最末几行的暗色边已消除，底部渐变与原稿一致。白蓝光芯横向连续，左侧青色斜角及上方阴影未见新增偏色或断线。",
+      "crossCheck": {
+        "status": "pass",
+        "note": "800% 完整窗口里，底部细线从左向右逐渐变亮，亮芯、两侧柔光及下方暗蓝过渡均连续。左上青色斜块与背景交接处未见新增锯齿或拼缝。"
+      }
+    },
+    "file": "1900ab730ff8b5fa29a633123f8e9f61eaac5aa51ec4c490bccc6c735cb2b0f9",
+    "prior": [
+      1.44924,
+      2.14531,
+      0.00833
+    ],
+    "images": {
+      "peer-first.webp": "97e2863023d08d17d3d1b0ae76f751e74b544fb19ef51441adfc0aa8bd7650ed",
+      "peer-ps.png": "88878df9bb79a3569f1bb3fa4aae448d8edf1c31c102c3e9c152aa82a6486004",
+      "peer.png": "6a597f41276fcb6ae2501be3d8f9f7a22342e6664db7fc907be384da0552b9c3",
+      "peer-r1.webp": "f6a9d72360089cf94924ec5850aad26b239add33283b24e820ee8c79d2a51162",
+      "peer-r2.webp": "127ca94f72eca0516179c5b32785d98775a8c9f5cd0915b9e4b4f26aebf4bca9",
+      "peer-r3.webp": "0559591d0a8793590a32fc0b22d60e3335bd5297846cb9b7343e851c5509f6c9"
+    },
+    "trials": [
+      {
+        "label": "第 1 轮",
+        "image": "peer-r1.webp",
+        "status": "pass",
+        "note": "蓝白横向光芯、上方亮青斜角与底面过渡均与原稿接近。"
+      },
+      {
+        "label": "第 2 轮",
+        "image": "peer-r2.webp",
+        "status": "pass",
+        "note": "白蓝横带上下亮度过渡连贯，深色下缘没有新增硬接缝。"
+      },
+      {
+        "label": "第 3 轮",
+        "image": "peer-r3.webp",
+        "status": "notice",
+        "note": "白蓝光带和左侧青色斜角完整，窗口最下方左段约 (67.4,42.875) 的两三行放大像素比原稿稍暗。"
+      }
+    ],
+    "round": 4,
+    "lossless": true
+  },
+  {
+    "id": "framed-012",
+    "focus": [
+      886.125,
+      0.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      839,
+      0,
+      83,
+      75
+    ],
+    "window": 5,
+    "second": {
+      "status": "pass",
+      "note": "右上灯条的亮度和扩散范围已经接近原稿，横向蓝线与灯条自然相接，原来的粗细突变消失。"
+    },
+    "initial": {
+      "status": "notice",
+      "note": "右上直角灯条位置吻合。接到蓝色横线时粗细略变，转角外晕比切图宽。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "右上青色折角与横向蓝线衔接连续，暗蓝底色和灯条外侧的扩散光与原稿接近。"
+    },
+    "file": "a0cb7f9c5649a8f3db958e28ab47d789270168663d60d699a1d49b44d2f16990",
+    "prior": [
+      0.23651,
+      0.45225,
+      0.00054
+    ],
+    "images": {
+      "peer-first.webp": "3f50f4cd04f743a7c3269102b42efc4888fc285aa0a80f8a0ec6f1c36c93d5cc",
+      "peer-ps.webp": "5079ce53710cf8299141e1145d4e62cd4749137e5638850e3116532e22e51259",
+      "peer.webp": "548364e05f6c8ce30b0f6434d5a6ee34798ef9bf329a4dd23695e3a8ebee943a"
+    }
+  },
+  {
+    "id": "framed-013",
+    "focus": [
+      387.125,
+      520.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      329,
+      520,
+      94,
+      72
+    ],
+    "window": 4,
+    "second": {
+      "status": "pass",
+      "note": "深蓝底板下方浅浅的渐亮区域保持连贯，未见边缘跳色。"
+    },
+    "initial": {
+      "status": "pass",
+      "note": "底部深蓝面板的缓变方向与明暗衔接一致，未见明显色块或拼缝。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深蓝面板上部至下部的缓慢提亮与原稿一致，底色略有调整，未见突兀分界。"
+    },
+    "file": "3235901681a044f565087aff4a53440c80bd2682b966291498e36add49ac7f27",
+    "prior": [
+      0.20855,
+      0.08588,
+      0.00022
+    ],
+    "images": {
+      "peer-first.webp": "a04d35f1dd4deea64a15f271c0de946216f391045ac5b2a9926bad1fac8d4d36",
+      "peer-ps.webp": "69f591922c3bed4b767ba7cce92df77bcbcd46349f8008648925ed89e8ab3e09",
+      "peer.webp": "a8a8e3c2c62003a544b6f72e9ea12aefe6169dd94c618e35e9c8c1c91da8a8ac"
+    }
+  },
+  {
+    "id": "framed-016",
+    "focus": [
+      150.125,
+      35.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      94,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "second": {
+      "status": "pass",
+      "note": "顶部蓝色发光渐变与上轮一致，带状亮区和下方暗部过渡平顺。"
+    },
+    "initial": {
+      "status": "pass",
+      "note": "上部蓝色光带的峰值位置、两侧渐隐和底板明暗接近，未见断线。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色横向亮带下方的暗部比上一版更接近原稿，亮带中心无断层。"
+    },
+    "file": "f35beba0fa2113bcf5cd86a1d996d234386c51b17018332e6f4fee5602b4d371",
+    "prior": [
+      0.19834,
+      0.12523,
+      0.00059
+    ],
+    "images": {
+      "peer-first.webp": "cd1fdb42e50743bef29bab5103482ddc9aa93a1b05b369b1e2bf64448f625d5f",
+      "peer-ps.webp": "34046f266d772b8bfa9566161b64c5d4c8a8bcba6f147f9746243a42b67be687",
+      "peer.webp": "78c25a57be2146f27ecc2e43acb58ebaca89866a753ab6a732a5f5fc0f4a5f6f"
+    }
+  },
+  {
+    "id": "framed-019",
+    "focus": [
+      851.0,
+      160.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      815,
+      139,
+      76,
+      119
+    ],
+    "window": 6,
+    "second": {
+      "status": "pass",
+      "note": "白色斜切竖条与旁边的暗蓝折线均恢复了边缘过渡，左侧原先的硬分界已消失。"
+    },
+    "initial": {
+      "status": "notice",
+      "note": "白色斜切条朝向与原图相同，旁边蓝色内框分成深浅两条，边缘更硬。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "斜切白条旁的蓝色反光与深底衔接平滑，内外边缘均未出现额外色带。"
+    },
+    "file": "279399e9ca7e7faa6375e410011ce63a248359c5d164a094eb5b40498933df5c",
+    "prior": [
+      0.62355,
+      0.74453,
+      0.00077
+    ],
+    "images": {
+      "peer-first.webp": "89a861ee2fb75a2ce85b7b2ebf6c96b1341c06b14dd2bead263c3b220a86a88d",
+      "peer-ps.webp": "c1d04abf937b844088fc16d1a9c6e13b89e1ef3e1a3113a9d7ad9fca097c1c9e",
+      "peer.webp": "f2ca11fc48e6c03564ee4f223c67ce8721b27cbbc12eecb2a2e93fd6c33fc0e5"
+    }
+  },
+  {
+    "id": "framed-028",
+    "focus": [
+      6.75,
+      615.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      561,
+      114,
+      78
+    ],
+    "window": 5,
+    "second": {
+      "status": "pass",
+      "note": "左下转角恢复了柔光，竖线与横线交接时不再额外出现深蓝细边。"
+    },
+    "initial": {
+      "status": "notice",
+      "note": "左下角蓝色外框的两处斜切口方向正确，拐角内缘有暗蓝细边，外晕较弱。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "左下方蓝色转角的内侧底色接近原稿，光晕和折角宽度稳定，未见切缝。"
+    },
+    "file": "9545425af0a52b3743aa386f04af590b05172074eacaea2cdc5802d2ed3cd046",
+    "prior": [
+      0.36635,
+      0.34511,
+      0.00237
+    ],
+    "images": {
+      "peer-first.webp": "1e271ce91311b2b16334b46cae252ae961df1a3345ff4cfa1b2831d2c2bb5bb7",
+      "peer-ps.webp": "302550902920e29755f3719a8435c8c227fc9582a6a20faeb7f9023609672ea4",
+      "peer.webp": "776646b778c65dca0846f913f2895f5e6fb48ac95ac44f4258cdc28b2cd30c34"
+    }
+  },
+  {
+    "id": "framed-031",
+    "focus": [
+      374.0,
+      36.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      329,
+      0,
+      94,
+      72
+    ],
+    "window": 8,
+    "second": {
+      "status": "pass",
+      "note": "改用同一窗口复核，蓝色横向亮带与青白光芯衔接完整，暗部的蓝色分层与原图一致。"
+    },
+    "initial": {
+      "status": "pass",
+      "note": "底边双层蓝色横向渐变的深浅次序一致，光带平直且没有断点。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深浅蓝色条带层次及亮蓝底边均保留，横向亮度连续，未见额外的色阶。"
+    },
+    "file": "6bb7f95af7fc80ee430f8ffa908821f409901e715a1616430f30d4f2f6125c07",
+    "prior": [
+      0.1839,
+      0.39517,
+      0.00032
+    ],
+    "images": {
+      "peer-first.webp": "4acc7a418884919aa577c22be926ce517ef1470d6bfb21f6dadb434dbca77d37",
+      "peer-ps.webp": "80e4f90f0ffe99e6d16ebfb8c642f36babd4a7da2562544ad03434e26b1b3412",
+      "peer.webp": "690e0c6a26c49314a3fd52bc311aac1871458cd41986c5fe77a963521f332296"
+    }
+  },
+  {
+    "id": "framed-scene-002",
+    "focus": [
+      41.75,
+      27.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      100,
+      76
+    ],
+    "window": 5,
+    "second": {
+      "status": "pass",
+      "note": "方形灯阵恢复了青色外晕与内部的明暗细节，右侧亮度逐列递减，无缺格。"
+    },
+    "initial": {
+      "status": "notice",
+      "note": "左侧青色方阵的排列与明暗递减正确，明暗分界比原图清楚，每格外晕较弱。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "两排青色方形灯点与暗底衔接自然，向右依次变暗，亮点内部与周围的微光均有保留。"
+    },
+    "file": "0bfb68048654c7a5b8e76e5f7acb6c9df8079dc287281d82972e1b94d094f6da",
+    "prior": [
+      0.2361,
+      0.54087,
+      0.00054
+    ],
+    "images": {
+      "peer-first.webp": "9a4d9d8ceef9dddb5fcf67f4a9ab56b55fd6097c67daf58274273046c809076e",
+      "peer-ps.webp": "bcf8ebc52d3515308b1fa5744c606d61f261c4c7f92bc1868480e22c588f5cb8",
+      "peer.webp": "efa2e0b854b4837f00dce93aec2c178258ffc9d6fd6a8fc0075614233e034e44"
+    }
+  },
+  {
+    "id": "main-material-001",
+    "focus": [
+      900.625,
+      1.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      0,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "顶部蓝紫横向光带的亮心和上下渐变衔接自然，未见色阶断层。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "紫蓝顶边暗线和亮带的宽度相符，渐变连续。"
+    },
+    "file": "7460d66383d1906ec24654a6f0b03263a89a12f4588ab848428d1c783592878f",
+    "prior": [
+      0.71846,
+      0.80821,
+      0.01276
+    ],
+    "images": {
+      "peer-first.webp": "1a9aaa339b6c8d5d632628c5a0ca858af2e0a00cca6c8f3bc22404a5ac9b0c9c",
+      "peer-ps.webp": "d32886b4ca99b14ca89394bc6461bd407615307c3916642d05ad3b0cd13448cd",
+      "peer.webp": "1a9aaa339b6c8d5d632628c5a0ca858af2e0a00cca6c8f3bc22404a5ac9b0c9c"
+    }
+  },
+  {
+    "id": "main-material-005",
+    "focus": [
+      1340.0,
+      39.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1316,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "右部深蓝底上的浅蓝斜线和上方暗线连续，边缘比原图平顺。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "两层微倾蓝线均向右上延伸，亮度沿线持续，未见断口。"
+    },
+    "file": "27182cb1a69e436b8feb512ccd830ba83454c598faad240e9197758ce10ff36e",
+    "prior": [
+      0.90771,
+      1.47216,
+      0.00746
+    ],
+    "images": {
+      "peer-first.webp": "3e8a03741a739f4e9c6f6f6eccc9b478ddf8bf3938e3792b9b7d066e7f29168d",
+      "peer-ps.webp": "ca8f9f81965b2851fd77ba02764d9c7b0f398fdc5895f91c7a2072614cc2d15d",
+      "peer.webp": "bf0f7305dfc54064d6c6130808ffb77157916999276dc59f47d63c2fceffacb6"
+    }
+  },
+  {
+    "id": "main-material-017",
+    "focus": [
+      833.0,
+      40.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      799,
+      0,
+      94,
+      62
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "下方双层蓝色水平光带与左侧反光汇合处对齐，没看到额外断口。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "横线左侧的淡色转折和下方窄亮边保持，深色间隔无突变。"
+    },
+    "file": "ad00e286cf50495226b57c0fc6ccf39afd2b5897bcdcf885c9623bfae59fdb22",
+    "prior": [
+      1.33348,
+      2.09528,
+      0.01766
+    ],
+    "images": {
+      "peer-first.webp": "e6af196e2f7514876eb7181db614c1c298f77c18ee7488e985bceaaff445bf0a",
+      "peer-ps.webp": "6cfb8f92fa4511d817ff2ecd9a6aa541a141b481e9d655876b22988abbca406a",
+      "peer.webp": "91f3527f3d791f773089bd45b9926d36d6e7f60f78fc9eda01d88e482c280cd3"
+    }
+  },
+  {
+    "id": "main-material-018",
+    "focus": [
+      1212.875,
+      52.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1175,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "右侧青、紫、蓝三色叠线倾角一致，渐变连续，原图上的微小颗粒减弱。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色下缘和紫蓝上缘之间的层次恢复，左端浅蓝反光的位置相符。"
+    },
+    "file": "a708ccf109a533c05fdc0614b8e446b6179869f64dbccf243b94846a858c6b65",
+    "prior": [
+      0.95649,
+      1.52196,
+      0.00723
+    ],
+    "images": {
+      "peer-first.webp": "ad5b97481378eeec7d2cbc0f92136468d5fe3507db1cd008819b8da6ec68b940",
+      "peer-ps.webp": "5d7e5959245f609e492caa087f508bfd56104d6bb0c685d5192f8a5f33404683",
+      "peer.webp": "9040ab4fa862042d0f2d3753eb274df5c3a2e8ce4657695ff97334014fc92051"
+    }
+  },
+  {
+    "id": "main-material-027",
+    "focus": [
+      1262.0,
+      28.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "深蓝斜切面和浅色窄边的宽度接近原图，过渡连贯。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色面板的斜切边从亮到暗均匀渐隐，无新增亮边。"
+    },
+    "file": "45c6b40675a784504d5eb924fef20b16fc936ee357f4f527b467bfca326933b4",
+    "prior": [
+      0.42199,
+      0.82993,
+      0.0105
+    ],
+    "images": {
+      "peer-first.webp": "7b562d90d0ec8812b980b1c895657ca27a6b26c9df0a0536b320f2bbc3a47dda",
+      "peer-ps.webp": "5138a8c9aa21667e8a38da1d7296974cc40971e5b0603f48769404a3adae38e4",
+      "peer.webp": "5a3d673629a10338fca09011ba17c86007b7f4dfb6f2f05737dcfb53b4634529"
+    }
+  },
+  {
+    "id": "main-material-029",
+    "focus": [
+      965.125,
+      83.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      940,
+      66,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "蓝色横光带中心偏亮、向下渐暗的层次保留，没有额外色边。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色横光的中间亮线和淡纹理保留，低亮区没有出现新接缝。"
+    },
+    "file": "48f01374cd71c52858cab4c78ecee2a2055fcc42f1e1d391caffbdf71e0218a4",
+    "prior": [
+      0.45275,
+      0.68904,
+      0.00906
+    ],
+    "images": {
+      "peer-first.webp": "e2e6616582fb4827aa36b12eaa46fed840d107371eace183827ef421a18d1d3c",
+      "peer-ps.webp": "f962c8a032c736ba408ffec5d22e01dae5b3e03ec72d5b027baccb8c00272e74",
+      "peer.webp": "15aa4fa180893616d8bdc4995cec5bca032b1719c81a6af8b12927eb9fe0ff3f"
+    }
+  },
+  {
+    "id": "main-material-035",
+    "focus": [
+      282.0,
+      42.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      282,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "暗蓝面板中的明暗分界位置接近原图，分界两侧未见亮色毛边。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "暗蓝底与右侧竖向亮边过渡连贯，无明显额外亮线。"
+    },
+    "file": "cbb3ad98027f76dc0f0bd7fd2cf822d60a2bf81134495561bf653037c9540113",
+    "prior": [
+      0.54885,
+      0.98281,
+      0.00473
+    ],
+    "images": {
+      "peer-first.webp": "5be00e066f897c7cbd7c14ba6193022718329e7d129776edaa5354cbd85a030b",
+      "peer-ps.webp": "63901c03666b9d749734f5691dbca462918eae660a5f8f6fc549209f938f91b6",
+      "peer.webp": "5be00e066f897c7cbd7c14ba6193022718329e7d129776edaa5354cbd85a030b"
+    }
+  },
+  {
+    "id": "main-material-036",
+    "focus": [
+      1128.0,
+      58.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1128,
+      31,
+      94,
+      72
+    ],
+    "window": 6,
+    "initial": {
+      "status": "pass",
+      "note": "蓝色底板自上而下逐渐变亮，未见额外条带或偏紫。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "上方深蓝逐渐过渡至亮蓝，未见新色带。"
+    },
+    "file": "d027f31a13f8f9721567f4395ffd7db81b82b41c2f03071dbeffa4970e6c435c",
+    "prior": [
+      0.49031,
+      1.27566,
+      0.00983
+    ],
+    "images": {
+      "peer-first.webp": "c36b28a89c9e693ae44c0ad7393bfb3f13874d4b368e7244c141ebc1300b01fc",
+      "peer-ps.webp": "cd9c0b91e46003b175f9e543ba830eb9b85e335a923d26f423cb44ba7604b8f8",
+      "peer.webp": "c36b28a89c9e693ae44c0ad7393bfb3f13874d4b368e7244c141ebc1300b01fc"
+    }
+  },
+  {
+    "id": "main-material-041",
+    "focus": [
+      1242.375,
+      43.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1225,
+      27,
+      137,
+      57
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "青色斜条的深浅排序接近，第一条左侧多出一小段偏亮的深蓝色折线。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色斜条与原稿保留相同的边缘过渡。第一条左上方原有不规则蓝色遮罩痕迹已消失。"
+    },
+    "file": "5b5b6803fe99121501cf56e4b4bdb65a16bfec824884f45aba6ba83370df1aca",
+    "prior": [
+      1.11251,
+      1.78451,
+      0.01439
+    ],
+    "images": {
+      "peer-first.webp": "2e0c4dd97e01f16a954289144432060b296a1d28e2a87643c8c3423cc71648c0",
+      "peer-ps.webp": "e799276b7093619d01d6a87d3db22e608ffdb381a0c2bdcd7f1cb40720c632b8",
+      "peer.webp": "43ad4b7db8a9a8cf0bf1ac835643aeb395b9de5e69155baf80ca03ed72dd6386"
+    }
+  },
+  {
+    "id": "main-material-045",
+    "focus": [
+      1287.25,
+      47.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1256,
+      23,
+      119,
+      57
+    ],
+    "window": 6,
+    "initial": {
+      "status": "pass",
+      "note": "三条蓝色斜杠的间距和青到蓝的色序一致，斜边平滑且未见断点。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "三条斜杠保留由青向蓝的颜色变化，间隔、切角与上轮一致，边缘连续。"
+    },
+    "file": "c47c657ff75d7aaaa5b98c1911e98419e083fc616e102e89562a9e139a594208",
+    "prior": [
+      0.90879,
+      1.63389,
+      0.02776
+    ],
+    "images": {
+      "peer-first.webp": "88343431a808074dabde183eb71a14513ee7f496d1f59953e49ee840756f1656",
+      "peer-ps.webp": "596b960ab4155b7fe2e81ecb03dc3e4c7b0cc69b4d66c9c1a32b0e4e10f86bd9",
+      "peer.webp": "5de8cd0361506a9b9c7b5cfdd18f6cb9994f975a241a6f76e38468493e0ca3f4"
+    }
+  },
+  {
+    "id": "main-material-048",
+    "focus": [
+      1291.0,
+      44.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1272,
+      29,
+      127,
+      55
+    ],
+    "window": 6,
+    "initial": {
+      "status": "pass",
+      "note": "青色梯形边线清楚，左侧切角、上下边缘和色块填充与原图相称。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青蓝色梯形左侧斜边平直，顶边与底边保持平行，填充颜色均匀。"
+    },
+    "file": "afb6aa71cc5331d52c6734476a817f554c6ac7ac90d7fa9f3d031962076cf0cc",
+    "prior": [
+      0.47747,
+      0.78722,
+      0.00975
+    ],
+    "images": {
+      "peer-first.webp": "11bd3b09130f42aa8fcaeed1aa9df53cf513cf293da89a4bdf29fb2e7b6a53bc",
+      "peer-ps.webp": "d3acb263d48c7f505aad7fe6b9db874f9f7a04f049ac43fe30c60751c657a5dc",
+      "peer.webp": "11bd3b09130f42aa8fcaeed1aa9df53cf513cf293da89a4bdf29fb2e7b6a53bc"
+    }
+  },
+  {
+    "id": "main-material-052",
+    "focus": [
+      580.25,
+      27.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      564,
+      25,
+      94,
+      72
+    ],
+    "window": 8,
+    "initial": {
+      "status": "pass",
+      "note": "三个向左箭头的尖角处在同一水平线上，蓝色明暗层次完整，斜边连续。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "左向蓝色箭头尖角对齐，亮、中、暗三档蓝色与原稿相应，内外边缘没有锯齿。"
+    },
+    "file": "ee5df1923fcc491da0891c2b62c225d18b1d30f043aa9e2995ccd4aeca16d00a",
+    "prior": [
+      0.93627,
+      1.77274,
+      0.0257
+    ],
+    "images": {
+      "peer-first.webp": "477805d9caaee3fd1c7fe225dfd41f1ed8951dc645dadd05cd3bc0d887dcccbd",
+      "peer-ps.webp": "f327423e1604652e05c1c7ffd385d0862974212ccec298163e855acab89779d9",
+      "peer.webp": "be13f84f2454386db519788c88c160a3bb837f3a87b361bb99a2a91c908759ff"
+    }
+  },
+  {
+    "id": "main-scene-004",
+    "focus": [
+      39.0,
+      154.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      111,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "蓝色细弧与下方粗弧同心，曲线平顺，粗弧的平切末端与原图对齐。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "下方粗弧与上方细弧的间距和端点对齐，弧度连续，斜向像素台阶已消除。"
+    },
+    "file": "ccf762abe506dda53ddb561ca151c227e6b62811220035e5fdafa4bad2a30d06",
+    "prior": [
+      0.6729,
+      1.29133,
+      0.01624
+    ],
+    "images": {
+      "peer-first.webp": "2a24394ac81e7b5acec736645cb1d2d24157222aa385e17235d89bb65b9bf30e",
+      "peer-ps.webp": "f09426d892af7b7cc69ba67c96d1c90d7b566803153a743e16bc45784a6b2963",
+      "peer.webp": "2a24394ac81e7b5acec736645cb1d2d24157222aa385e17235d89bb65b9bf30e"
+    }
+  },
+  {
+    "id": "main-set62-003",
+    "focus": [
+      1175.75,
+      190.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1128,
+      144,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "白色横向光芯及上下蓝色渐隐连续，没有看见硬接头。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "横向白色光芯连续，向蓝色底面渐隐的范围接近原图。"
+    },
+    "file": "bd5631c47ed65153de537ae26cc5bcb0a8187fc9077978b9a77252ab50e521a2",
+    "prior": [
+      0.36047,
+      0.67698,
+      0.00546
+    ],
+    "images": {
+      "peer-first.webp": "dabdf5b0ff5ab8ab2673dd2a144427374fc2a51b0c6138a186f02e88aff6e4f5",
+      "peer-ps.webp": "aa24f80b7c274a0589f2a619619c7506eeec6f50ea2e21092c152913c3efa670",
+      "peer.webp": "dabdf5b0ff5ab8ab2673dd2a144427374fc2a51b0c6138a186f02e88aff6e4f5"
+    }
+  },
+  {
+    "id": "main-set62-006",
+    "focus": [
+      1135.0,
+      160.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1128,
+      108,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "蓝色宽折角、金色斜纹和深色玻璃底的位置一致。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深色区域平整，深蓝横带无明显接线。"
+    },
+    "file": "0e4ede58b810ffd2808f6a2da7ceb85ba8e8bdd3f7688b3bd6ac07345c71f253",
+    "prior": [
+      0.60912,
+      0.59398,
+      0.01003
+    ],
+    "images": {
+      "peer-first.webp": "d5ed904c378717f6840a48739184bc8e82bd0cde6466aec5cd930a263bdb8ffc",
+      "peer-ps.webp": "0dea481dee972620732dfc0f1f613e3f0f4f019eaa45f03a730df24f8e2985bd",
+      "peer.webp": "d5ed904c378717f6840a48739184bc8e82bd0cde6466aec5cd930a263bdb8ffc"
+    }
+  },
+  {
+    "id": "main-set62-008",
+    "focus": [
+      1222.0,
+      41.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "绿底过渡均匀，右侧白绿斜边外沿仍见轻微像素台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "绿色区域平滑渐变，未见明显色块分界。"
+    },
+    "file": "af3ad8e5e12c82e7027ca35548c52452f2fc5f7ca38e764be26e4f81d8562e8f",
+    "prior": [
+      0.92093,
+      1.02644,
+      0.00849
+    ],
+    "images": {
+      "peer-first.webp": "b97152a6b1a3389cdc61d4c22c4b35c5821a5867b59a7666a7e8302cd39367be",
+      "peer-ps.webp": "25e874621d944c2646b95316f046dccfe7db1600c2caed0bf75da61c8f799986",
+      "peer.webp": "b97152a6b1a3389cdc61d4c22c4b35c5821a5867b59a7666a7e8302cd39367be"
+    }
+  },
+  {
+    "id": "main-set62-011",
+    "focus": [
+      838.0,
+      162.25,
+      35.875,
+      19.125
+    ],
+    "box": [
+      723,
+      126,
+      151,
+      69
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "横向白蓝光带明暗过渡自然，亮芯对齐。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "白蓝横向光带的中心亮度与渐隐宽度均接近原稿。"
+    },
+    "file": "67e3481b7d5fa7429ba3ada477bcc8ee31438f12c75700d088ab0495e6bedcc0",
+    "prior": [
+      0.80447,
+      0.49151,
+      0.00068
+    ],
+    "images": {
+      "peer-first.webp": "af28a9742062d311859e98d5ab047230c9555df7f666f97cae6a693b99aeb737",
+      "peer-ps.webp": "19b2f177ba6b6c20aa67c5133ab7864e62795821ca60ab7892bf9dbc541a455b",
+      "peer.webp": "af28a9742062d311859e98d5ab047230c9555df7f666f97cae6a693b99aeb737"
+    }
+  },
+  {
+    "id": "main-set62-014",
+    "focus": [
+      1515.125,
+      64.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1457,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "深青玻璃底由上至下亮度递增，右上窄斜边有轻微台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青蓝渐层从上到下逐渐提亮，过渡连续。"
+    },
+    "file": "56f08944757a54226c81635e4f4f2b0bf230ad33615c9dc2c0787550380c841c",
+    "prior": [
+      1.0793,
+      0.4704,
+      0.01188
+    ],
+    "images": {
+      "peer-first.webp": "068b9ca66976ce1fe51196fdee9994e17371375c121668e6b21178b2878654bd",
+      "peer-ps.webp": "6758fa1353e8e316e04046da49d99ddd45a48202f1c509209a24dde6ab062a9a",
+      "peer.webp": "068b9ca66976ce1fe51196fdee9994e17371375c121668e6b21178b2878654bd"
+    }
+  },
+  {
+    "id": "main-set62-018",
+    "focus": [
+      1420.125,
+      181.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1363,
+      144,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "绿底双横带及白色底边连续，暗部无可见断面。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深绿双横带柔化范围一致，暗部未见突变。"
+    },
+    "file": "29b4a31c7f02826d96ce3c389af5651b6d9a5a8da315a81d9d18d55b03d3ab14",
+    "prior": [
+      0.58082,
+      0.07791,
+      0.00329
+    ],
+    "images": {
+      "peer-first.webp": "c9e48a3f08de1f44fc6521bfb4ff944d8b70defab5c9e42e97bdbdc80da823ad",
+      "peer-ps.webp": "f6bebe5d300c4de7feecd24509fbca97f09f8398974581cd5144b8e070b72ef3",
+      "peer.webp": "c9e48a3f08de1f44fc6521bfb4ff944d8b70defab5c9e42e97bdbdc80da823ad"
+    }
+  },
+  {
+    "id": "main-set62-019",
+    "focus": [
+      1609.125,
+      88.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1551,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "盾形蓝灰斜边较清晰，左侧发光楔形和临近暗线位置吻合。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "斜边回到原稿的蓝灰柔光，内侧多出的深色窄边已不显眼。"
+    },
+    "file": "bfb34ca6c75a5de6d08c7bd63ad1d32cf95540e217eb9b12adf4ec7d92f958ad",
+    "prior": [
+      0.74702,
+      0.1604,
+      0.00537
+    ],
+    "images": {
+      "peer-first.webp": "bbc0966fbfe7e8c51b93619a44ab8ee017d4f762100bfdc1f9dd6564854f6a39",
+      "peer-ps.webp": "107d3aba2187a4903137083ed6324380013753612c3ccaca6dd27e5da5e4c183",
+      "peer.webp": "693f3852b54c40539ec65109b58a3f667d24936246860e177e6e5072d231193f"
+    }
+  },
+  {
+    "id": "main-set62-026",
+    "focus": [
+      1236.0,
+      101.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      51,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "绿光下沿平齐，内部绿色斜线更清晰，外圈白光的斜边仍有小台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "绿色横光芯和暗色下沿连续，亮度与原稿相近。"
+    },
+    "file": "31cc5d0162821df50c79894b2ab8862dae6c3e587bce606dcd5e621a481555d1",
+    "prior": [
+      0.4228,
+      0.60003,
+      0.00357
+    ],
+    "images": {
+      "peer-first.webp": "c3237a8ae2da42ff7aae4b6ef0cee704d59c771d5f0d857e4d0b56afd6eaa6b9",
+      "peer-ps.webp": "a87918b1cb82a9466dc192bef32f6eb7efb30a65dc5f9708cdb36f6d69a0d5fc",
+      "peer.webp": "c3237a8ae2da42ff7aae4b6ef0cee704d59c771d5f0d857e4d0b56afd6eaa6b9"
+    }
+  },
+  {
+    "id": "main-set62-027",
+    "focus": [
+      940.0,
+      135.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      940,
+      84,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "中央蓝色下沿连续，右侧弧形亮带沿斜向仍有细小台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "水平蓝边渐变连贯，暗部未见明显接缝。"
+    },
+    "file": "3e310a3a8eacd7a82f057a5634f5fbc218c537a44c6d795dcb0e149d4df8dc1d",
+    "prior": [
+      0.66417,
+      1.05698,
+      0.01237
+    ],
+    "images": {
+      "peer-first.webp": "a88701e769eca9758fe38109ada054a3e158ba8c8bf3831d0fd452372357eddb",
+      "peer-ps.webp": "00aa9619ed617c2f3be4da17ecf84f93ea5250f5309bb7a6561dbdac18f6dae1",
+      "peer.webp": "a88701e769eca9758fe38109ada054a3e158ba8c8bf3831d0fd452372357eddb"
+    }
+  },
+  {
+    "id": "main-set62-036",
+    "focus": [
+      1718.125,
+      38.125,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1692,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "蓝色玻璃带里的青色芯线平滑，上沿比原稿实，倾角接近。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "浅蓝玻璃斜边上缘的柔光和内部浅青色细线均连贯。"
+    },
+    "file": "8f7f5c39459d53fe699195390236dddb3c90d7fb7a1cced66ed53fc28557d47c",
+    "prior": [
+      1.19418,
+      1.82689,
+      0.02278
+    ],
+    "images": {
+      "peer-first.webp": "961b437f4069aafa22886e65c850cdc47261965ad16123997a5eb8bfbfbfa74c",
+      "peer-ps.webp": "289b3357967a9e46fae3788cc42d591fb53e2f360c37ce27ca3a5b5b628fbfd9",
+      "peer.webp": "82462ad8aa2a069bed7f7f6edc93dcd0ec048893d50a69131cb624d91bf92c63"
+    }
+  },
+  {
+    "id": "main-set62-037",
+    "focus": [
+      951.125,
+      103.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      56,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "绿色横线与深色渐隐贴合，蓝色粗斜边仍有微小像素台阶。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "上方绿色横线连续，下方深蓝底没有明显色阶跳变。"
+    },
+    "file": "7f968f9f9f563f6ba47f4a5c303e82a14e3c04e52fa39013e6d72a6c6ff411b6",
+    "prior": [
+      0.48468,
+      0.47664,
+      0.00276
+    ],
+    "images": {
+      "peer-first.webp": "6aa8a3e4ac68d30c1e5c26c051157438ae12146c13d6e2e0269bef45893ff968",
+      "peer-ps.webp": "4aea441b48659fedf20933b5d734f38128231dfca9c4ddd6d2801b3bc1481be9",
+      "peer.webp": "e7a1dc6d9d2c27fb7fe095fa004557a90042b3297f3a6b92c3fc0fdc2305010b"
+    }
+  },
+  {
+    "id": "main-set62-038",
+    "focus": [
+      1886.625,
+      89.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1850,
+      42,
+      101,
+      78
+    ],
+    "window": 6,
+    "second": {
+      "status": "pass",
+      "note": "蓝底方孔和竖孔均对齐，孔边柔化宽度较上一版接近原稿。"
+    },
+    "initial": {
+      "status": "notice",
+      "note": "蓝色面板三排方孔和底部竖孔均清晰，右侧小孔相对偏软。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色面板上的三排方孔与下方五根竖孔位置、间距相符，孔边的蓝色柔光连续，未见缺孔。"
+    },
+    "file": "66923112a10072020d4c180f9ebe5a9ed66e9e6ab0e437d0188ce70c53804125",
+    "prior": [
+      0.52039,
+      1.00134,
+      0.00364
+    ],
+    "images": {
+      "peer-first.webp": "8a33c97765d4c826b19f168290f8f62acbc79b30ce95e2e67982cf363fa0550b",
+      "peer-ps.webp": "8e666ac728fe77b830b8cb48d8387307aa20ea0dded60a2eb1a29d1c2d032ccc",
+      "peer.webp": "21a9c40987365d8d344c67a50bb7208d8c3017dd702a23f7f80a2e42f3db3a39"
+    }
+  },
+  {
+    "id": "main-set62-043",
+    "focus": [
+      1182.375,
+      66.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1128,
+      65,
+      94,
+      72
+    ],
+    "window": 4,
+    "initial": {
+      "status": "pass",
+      "note": "明蓝渐变高光和细斜杆均能辨认，横向光晕连贯。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色亮带内部的色阶断点不再显眼，中心由亮向暗过渡平滑。"
+    },
+    "file": "b4dfc58aef493f40368174cd69fa3874c9b86220ca0fb78a574d42f3dbe0ac4e",
+    "prior": [
+      0.42077,
+      0.80204,
+      0.00633
+    ],
+    "images": {
+      "peer-first.webp": "75aaa36dfcd9ba3443eba04c6c9521d67a75f4d3fa1e7c811ae7e686211df6db",
+      "peer-ps.webp": "8e0d41b22c646e813ec928d6ef8068794650dc4df2fc7dbd0a99fa61da3c5bbf",
+      "peer.webp": "b6b0db1a8259fdd1ff47625f8dc331057163050e9bf174615476d213b3d8472a"
+    }
+  },
+  {
+    "id": "main-set62-045",
+    "focus": [
+      1224.0,
+      118.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      72,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "蓝色横边和左下斜边位置正确，阴影自然连续。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "亮蓝横带与暗底均平直，过渡自然。"
+    },
+    "file": "74b58e611125058cfb0c768c5ed761de53f38a7b7b285b45ba7c8e8679abd6f3",
+    "prior": [
+      1.06696,
+      2.18097,
+      0.02171
+    ],
+    "images": {
+      "peer-first.webp": "67dbaa109f40ce6a3a61b5e3f90df908ed3fd91611501d755a4e4696b04e81f1",
+      "peer-ps.webp": "37d3baae95596242270bc15a96f23abd3cce9ba43e0d7acf92c57d65cba200bb",
+      "peer.webp": "67dbaa109f40ce6a3a61b5e3f90df908ed3fd91611501d755a4e4696b04e81f1"
+    }
+  },
+  {
+    "id": "main-set62-050",
+    "focus": [
+      1882.125,
+      16.625,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1833,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "notice",
+      "note": "深色背景均匀，白色楼宇标志窗格均在，细笔画边缘留有模糊感。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深蓝暗底未见额外色块或拼接。"
+    },
+    "file": "0245c3591adf3800c55ab4b3ad213d7990c3c6e410026970640948313c6de9be",
+    "prior": [
+      1.40774,
+      1.75048,
+      0.02952
+    ],
+    "images": {
+      "peer-first.webp": "6a5f124c06d676aef9e5347644e84ba3e31fff1f043b4ce3efd0241c245ffa62",
+      "peer-ps.webp": "4bb25044f541cb4fbf09f3a038475e059e432b4e4863230219d031655086ff52",
+      "peer.webp": "6a5f124c06d676aef9e5347644e84ba3e31fff1f043b4ce3efd0241c245ffa62"
+    }
+  },
+  {
+    "id": "main-set64-001",
+    "focus": [
+      910.125,
+      1.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      893,
+      0,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "水平亮蓝光带在紫蓝底上的过渡平滑，顶部暗边高度与原图接近。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "顶部蓝紫底色和中央横向亮带衔接顺滑，无明显色偏。"
+    },
+    "file": "ca1ddacba53e2c9a042127ce910729491a90abbdb4d930974bf6825acf4045b1",
+    "prior": [
+      0.68046,
+      0.77909,
+      0.0141
+    ],
+    "images": {
+      "peer-first.webp": "059cfe28fed4b50e4cc529bd080a7e9ae04972c682f7707724a0e66ea13a2783",
+      "peer-ps.webp": "08bf47c4f88d03b5cd9904d1c1a79e21e80fe04357d2304c0c0f1ee4ea535f4f",
+      "peer.webp": "059cfe28fed4b50e4cc529bd080a7e9ae04972c682f7707724a0e66ea13a2783"
+    }
+  },
+  {
+    "id": "main-set64-005",
+    "focus": [
+      1367.25,
+      36.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1316,
+      0,
+      94,
+      72
+    ],
+    "window": 6,
+    "initial": {
+      "status": "pass",
+      "note": "下部蓝色光线微向右上延伸，与上方暗纹角度一致，没有断线。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "两条浅蓝线一明一暗，底部线向右微抬，方向吻合。"
+    },
+    "file": "167eb867026e39c2cebd01e76ed0addfafd09fbbe2a585f0528c589d4518549c",
+    "prior": [
+      0.80845,
+      1.28585,
+      0.00665
+    ],
+    "images": {
+      "peer-first.webp": "31b2dd7d5f6a09fd816af089f4aaedd644730d829219dd32d5c3f8010392d47c",
+      "peer-ps.webp": "07db023ebadf77251fa0f9766dc437d9646efa7be6c679513b962e32345219a5",
+      "peer.webp": "bbdf6e07b4a6f7c12dd69cf3ba2a5f9248dc1774d76c32300430a9439df8a2a2"
+    }
+  },
+  {
+    "id": "main-set64-018",
+    "focus": [
+      1188.125,
+      41.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1175,
+      36,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "上层蓝光与下层青线的弧度、间隙接近原图，亮部没有断带。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝紫叠线左侧低点、浅蓝高光与下方青色边的间距接近原图。"
+    },
+    "file": "44fd5212f0533c3083af8489ce2f4dd191918b4c4c5fa22ac6950221d32f0ee5",
+    "prior": [
+      0.9466,
+      1.53573,
+      0.00692
+    ],
+    "images": {
+      "peer-first.webp": "2f05002fb5fbadeb6550d2406e0749e4fda15b7f45ea4c473b16566377305272",
+      "peer-ps.webp": "fd34d477be1251e9f54a458623064a1a677a2ccdf5da978605d0678f6783ad41",
+      "peer.webp": "82c27bba3723572f876c69d8e4849d3bb05b9ae549b78e0feff1f21753c0d68c"
+    }
+  },
+  {
+    "id": "main-set64-019",
+    "focus": [
+      1021.5,
+      52.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      987,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "取样范围内蓝紫下缘逐渐向右上抬升，与底部青蓝边连续平行。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝紫间层和底部斜亮边连续，右侧抬升幅度与原稿一致。"
+    },
+    "file": "44e3d7cbb12a890eee08d91d950b761d27580577cff65d5474c619aa0980e040",
+    "prior": [
+      1.13249,
+      1.80123,
+      0.0154
+    ],
+    "images": {
+      "peer-first.webp": "3396349294b813eb936b7faae058fc34c1e9aa8aa5b48242da3fa78b7a64907e",
+      "peer-ps.webp": "af38d78b92d77c2a7b1c3eb1b200fad1387900b209c23e7e8c027a858b90e33d",
+      "peer.webp": "db6a090b19974345535695bcc618ed1f07f2877411b77ec1057f56b4237f39d0"
+    }
+  },
+  {
+    "id": "main-set64-027",
+    "focus": [
+      1262.0,
+      28.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1222,
+      0,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "蓝色斜边与暗蓝面板贴合，未见外溢光边，暗面色调接近。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色斜切面的亮边自然过渡到深蓝底，斜边无额外亮线。"
+    },
+    "file": "157c6b47b2d828b7c8cbb181a6a738050981e1bb1e27cc07a2415347970a3f41",
+    "prior": [
+      0.42191,
+      0.82953,
+      0.01009
+    ],
+    "images": {
+      "peer-first.webp": "b1736da255de60696d9dd49ed76250929c863b69aaae18aaaf97bb3704b4a92e",
+      "peer-ps.webp": "d882ffb77f27eb837366d5435a31c74d17e36b3d48debb80dc1edc4906e68eaf",
+      "peer.webp": "601deae0c930cfbbb897e9709d06161e5e9c23961b2a7fa44de88cd865522531"
+    }
+  },
+  {
+    "id": "main-set64-029",
+    "focus": [
+      965.125,
+      83.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      940,
+      66,
+      94,
+      72
+    ],
+    "window": 5,
+    "initial": {
+      "status": "pass",
+      "note": "单条蓝色水平辉光的上方渐亮和下侧暗层自然衔接，未见异常色差。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "横向光带的浅色纹理恢复，左边较亮，右侧渐暗。"
+    },
+    "file": "8f7292668277f4fe2f2c5c82a09716236277d3ff6798fbb4d575303f2b0a5572",
+    "prior": [
+      0.45116,
+      0.68613,
+      0.009
+    ],
+    "images": {
+      "peer-first.webp": "e2e6616582fb4827aa36b12eaa46fed840d107371eace183827ef421a18d1d3c",
+      "peer-ps.webp": "f962c8a032c736ba408ffec5d22e01dae5b3e03ec72d5b027baccb8c00272e74",
+      "peer.webp": "15aa4fa180893616d8bdc4995cec5bca032b1719c81a6af8b12927eb9fe0ff3f"
+    }
+  },
+  {
+    "id": "main-set64-035",
+    "focus": [
+      451.125,
+      69.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      423,
+      48,
+      94,
+      72
+    ],
+    "window": 3,
+    "initial": {
+      "status": "pass",
+      "note": "蓝色面板向底端的浅蓝过渡平顺，底部微光未见额外横缝。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色面板至下方细亮带的渐变平滑，未见额外分层。"
+    },
+    "file": "82471b99aa08d7d62504c45abb0f17ea3c4cbf1bd4c454a1f8044c62985e0c64",
+    "prior": [
+      0.54007,
+      0.9697,
+      0.00447
+    ],
+    "images": {
+      "peer-first.webp": "0d8b2b39018e1d5e8309347c85430a0becd4e7c8d9599a4294bfb2481a980ac6",
+      "peer-ps.webp": "8bd13fe00152d3971bc90d475bccdc91866a8f95aeb588bcdcf01c0059feb926",
+      "peer.webp": "0d8b2b39018e1d5e8309347c85430a0becd4e7c8d9599a4294bfb2481a980ac6"
+    }
+  },
+  {
+    "id": "main-set64-036",
+    "focus": [
+      1132.875,
+      58.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1128,
+      31,
+      94,
+      72
+    ],
+    "window": 6,
+    "initial": {
+      "status": "pass",
+      "note": "上暗下亮的蓝色渐变层次接近，未见阶梯状亮度跳变。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "蓝色由上至下逐渐变亮，未发现明显偏色或条纹。"
+    },
+    "file": "041bff556f4ceb145a064d7895540739b64cb40c1a01d2b0fa350241be75940b",
+    "prior": [
+      0.48545,
+      1.26407,
+      0.00906
+    ],
+    "images": {
+      "peer-first.webp": "2414c2d9c1d2330892f5882f59a082c1486339f96f0457294fb6b9551cbc45d0",
+      "peer-ps.webp": "4e3f99256f92b5f5fbcfe84b9834b7f4fa2e4aa27151282648d0bef0df2b07dc",
+      "peer.webp": "2414c2d9c1d2330892f5882f59a082c1486339f96f0457294fb6b9551cbc45d0"
+    }
+  },
+  {
+    "id": "main-set64-041",
+    "focus": [
+      1242.375,
+      43.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      1225,
+      27,
+      137,
+      57
+    ],
+    "window": 6,
+    "initial": {
+      "status": "notice",
+      "note": "青色斜条完整，第一条上缘与左侧露出一小段颜色偏浅的蓝色底板。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "第一条斜杠旁边的额外蓝色折线已经消失，斜杠与底板间的蓝色外晕和原稿相近。"
+    },
+    "file": "749f7c3a000cbc47ffaaca42d28f70d4ef3ae7435478d28fd32f01aa53552c6b",
+    "prior": [
+      1.11251,
+      1.78451,
+      0.01439
+    ],
+    "images": {
+      "peer-first.webp": "2e0c4dd97e01f16a954289144432060b296a1d28e2a87643c8c3423cc71648c0",
+      "peer-ps.webp": "e799276b7093619d01d6a87d3db22e608ffdb381a0c2bdcd7f1cb40720c632b8",
+      "peer.webp": "43ad4b7db8a9a8cf0bf1ac835643aeb395b9de5e69155baf80ca03ed72dd6386"
+    }
+  },
+  {
+    "id": "section-015",
+    "focus": [
+      699.125,
+      11.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      658,
+      11,
+      94,
+      72
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "深蓝底板上的横向渐变方向与右侧明暗位置吻合，顶边平直无缝。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "深蓝底板的横向渐变方向正确，顶边处的深色细带稳定，无明显额外拼缝。"
+    },
+    "file": "782ed2eecaa9aad50d3d1536b04c5104dd12e30ed215f8802d33f966415f0220",
+    "prior": [
+      0.94419,
+      1.84402,
+      0.00042
+    ],
+    "images": {
+      "peer-first.webp": "5c5f876ff9d3f7a3788b165d4946c146641496390456794078ea182e6fa156bf",
+      "peer-ps.webp": "30b284667c6b9b0c423f28b380f7b419bab1c73ecc0801e951907eb72fe444ff",
+      "peer.webp": "5c5f876ff9d3f7a3788b165d4946c146641496390456794078ea182e6fa156bf"
+    }
+  },
+  {
+    "id": "section-016",
+    "focus": [
+      712.5,
+      2.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      657,
+      0,
+      94,
+      72
+    ],
+    "window": 1,
+    "initial": {
+      "status": "pass",
+      "note": "顶部蓝色粗线平直，右侧与深蓝面板对齐，颜色相近，未见接缝。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "顶部蓝色粗条的起伏与颜色保持稳定，末端和下方蓝底对齐。"
+    },
+    "file": "523bb488a3367776581e40cd2ba6767d5b7038f9d565f465657092f7c82393f4",
+    "prior": [
+      1.21207,
+      4.27801,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "57c5fb8f9c54bd8cb4bf5db3892797f11c10fbbf7332ef96c2f44d1620fe33ec",
+      "peer-ps.webp": "d16ef407c87a9a75278963e0b79fd44e9bc9884782ce892db20d17c5312eb91e",
+      "peer.webp": "57c5fb8f9c54bd8cb4bf5db3892797f11c10fbbf7332ef96c2f44d1620fe33ec"
+    }
+  },
+  {
+    "id": "section-021",
+    "focus": [
+      14.125,
+      18.5,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      58
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "青色外菱形与黄色小菱形中心重合，四个尖角和间隙整齐，斜线连续。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "青色大菱形与黄色内菱形保持同心，左右顶点齐平，四条外边线宽一致。"
+    },
+    "file": "1cbb22e5b78b3fe7cdec20b250b8815cf8067bd55d0bc7e9e0ac825c053220c7",
+    "prior": [
+      2.5841,
+      4.82481,
+      0.01081
+    ],
+    "images": {
+      "peer-first.webp": "6197466d25e7b653c845d5cc69aaf3e4cb2980f9263cdfed8cb3e9d9d0549646",
+      "peer-ps.webp": "19d9493e5b624bbf9251a14fc5f151f34b0b3674e4ee0382a2f6a6500dca36ae",
+      "peer.webp": "6197466d25e7b653c845d5cc69aaf3e4cb2980f9263cdfed8cb3e9d9d0549646"
+    }
+  },
+  {
+    "id": "section-023",
+    "focus": [
+      2.0,
+      14.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      66
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "黄色侧条右上方的圆角、黑色间隔和蓝色面板轮廓衔接正常。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "左侧黄条的斜角向圆弧连续过渡，与蓝色主板之间留有均匀的深色间隙。"
+    },
+    "file": "57a12c87738452ddd1abb364550f7b92b348ae413a69a7df768cbe5b94ac0f3e",
+    "prior": [
+      0.71266,
+      1.49973,
+      0.00103
+    ],
+    "images": {
+      "peer-first.webp": "91ca0aa1a6692feff29cafba594fbf4d3111b94bc5e9dc55be596f2ec328b731",
+      "peer-ps.webp": "c3c518fb57503a096b0aac0bcd6a52848bb20efd2dd8eda4b0fe68753cfb0aa0",
+      "peer.webp": "91ca0aa1a6692feff29cafba594fbf4d3111b94bc5e9dc55be596f2ec328b731"
+    }
+  },
+  {
+    "id": "section-024",
+    "focus": [
+      446.625,
+      31.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      423,
+      0,
+      94,
+      57
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "深蓝斜杠阵列与第一条青色斜线角度一致，各条端点齐平，未见锯齿。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "底纹中每条蓝色斜线的粗细与倾角一致，黑色间隔清楚，未见断条。"
+    },
+    "file": "b775855d83dd0aaf04bbb67962c197add5272b53b14041689e83c89da6b745d3",
+    "prior": [
+      1.77438,
+      4.7598,
+      0.02318
+    ],
+    "images": {
+      "peer-first.webp": "a81a1500fc0661b6a62e9e4d96980128bf849a8212151d961f32cdd880eb4786",
+      "peer-ps.webp": "380babe1104239569a338c6e4deeb2b4580ac25dfca6ca9587c3e8e5a0d029e7",
+      "peer.webp": "a81a1500fc0661b6a62e9e4d96980128bf849a8212151d961f32cdd880eb4786"
+    }
+  },
+  {
+    "id": "section-026",
+    "focus": [
+      0.125,
+      10.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      62
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "中心圆、三个小圆点及两圈轨道位置对应。向右下方的连线顺畅，交点无缺口。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "内外两条圆形轨道完整，三颗圆点附着在内轨上，中央圆和下方斜线平滑相接。"
+    },
+    "file": "ce1f41441559425ea933a4e83542afcee34ed19ce05654d3142dc8018f9349c2",
+    "prior": [
+      2.84746,
+      4.62361,
+      0.01501
+    ],
+    "images": {
+      "peer-first.webp": "da069e12c4c21b060043ef49b7dfe53ae77321aba2653e908955642cd3bc44ed",
+      "peer-ps.webp": "de540e0122ed2c338adac9de4e0be740fb4a20599fc7fb4f85f1a5cb7d1d94a8",
+      "peer.webp": "da069e12c4c21b060043ef49b7dfe53ae77321aba2653e908955642cd3bc44ed"
+    }
+  },
+  {
+    "id": "section-027",
+    "focus": [
+      13.625,
+      18.75,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      66
+    ],
+    "window": 1,
+    "initial": {
+      "status": "pass",
+      "note": "青色与黄色斜带的宽窄顺序正确，边线平直，蓝色底板完整。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "黄色宽条、窄条及旁边的青色斜条保持平行，颜色和左右顺序正确。"
+    },
+    "file": "46acbbb73a2d85c699d4699ca1039ea49b8b13ce42c61edda26b607bbed27b68",
+    "prior": [
+      1.92315,
+      2.7076,
+      0.01331
+    ],
+    "images": {
+      "peer-first.webp": "c86cb597e3d323859188d398a422d0969a202c1f03be9532b846ca79d4713331",
+      "peer-ps.webp": "26dd0a0b7d3ff59c3e600fa4f87271e290cababa411670a8b6666c2bf70d3ed3",
+      "peer.webp": "c86cb597e3d323859188d398a422d0969a202c1f03be9532b846ca79d4713331"
+    }
+  },
+  {
+    "id": "section-031",
+    "focus": [
+      391.5,
+      2.0,
+      35.875,
+      19.125
+    ],
+    "box": [
+      376,
+      0,
+      94,
+      67
+    ],
+    "window": 0,
+    "second": {
+      "status": "notice",
+      "note": "青色上边线连续，线芯仍比原稿更亮，外沿光晕较窄。"
+    },
+    "initial": {
+      "status": "notice",
+      "note": "上沿亮青色横线连续，中心亮度稍高，上下向深蓝色扩散的光晕较弱。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "上下青色横线的亮芯与两侧柔光均已恢复，右端渐暗与原稿一致。深色斜纹间距、方向吻合，未见硬边拼接或断线。"
+    },
+    "file": "d3cfa8fc0b2cf3c78211eb4a3a2770ef4972f4eab05a3f8a7de9b3f7dfcfa5b0",
+    "prior": [
+      0.95809,
+      1.46714,
+      0
+    ],
+    "images": {
+      "peer-first.webp": "25dce1309fcba6c37301896d8065484eb1577b2c2d25dfce73dfa347b16ebfea",
+      "peer-ps.webp": "0eacdca01ed5fae713512a178779bc09a498537a7ded1154e06c28349bce567f",
+      "peer.webp": "d5fa42956033a355b69b9ed6b496e11e73f67080c743b966b944428d07e5762a"
+    }
+  },
+  {
+    "id": "section-039",
+    "focus": [
+      17.625,
+      50.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      72
+    ],
+    "window": 1,
+    "initial": {
+      "status": "pass",
+      "note": "下方蓝色圆角两侧斜线对称，圆弧粗细均匀，面板与轮廓之间无空隙。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "两侧斜线向底部圆角平滑过渡，青色弧边等宽，内侧蓝色填充无缺口。"
+    },
+    "file": "d6eb9cb17ce249a9c31c203bc9f6e94997a78710ba82f16e7432eb15cc05ea84",
+    "prior": [
+      1.32131,
+      1.84416,
+      0.01857
+    ],
+    "images": {
+      "peer-first.webp": "e06a20bc9d20b7a983c050aa3a69e3c3c37cf6f3a0dab2ba01fe53a718eee363",
+      "peer-ps.webp": "577c5b2c7b644a497e906efb94d61a64c4d3e7af7d6b026d2d9d6ae4507f05ec",
+      "peer.webp": "e06a20bc9d20b7a983c050aa3a69e3c3c37cf6f3a0dab2ba01fe53a718eee363"
+    }
+  },
+  {
+    "id": "section-042",
+    "focus": [
+      4.75,
+      45.375,
+      35.875,
+      19.125
+    ],
+    "box": [
+      0,
+      0,
+      94,
+      67
+    ],
+    "window": 0,
+    "initial": {
+      "status": "pass",
+      "note": "斜向青色线框与暗青横线的叠放顺序正确，下方折角完整，内部斜块未变形。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "亮青斜线覆盖后面的暗青横线，两层线框交点完好，斜线与底边转折顺滑。"
+    },
+    "file": "e3fced26bdd25f0fba9de694dc066e068f9b72c9235a80ad7bb82ea17453ce11",
+    "prior": [
+      1.72436,
+      2.69298,
+      0.0124
+    ],
+    "images": {
+      "peer-first.webp": "4db60b5670ec35ee0fd9433d8d07c5b066723de20b6af1e1240a9d3ed6374eb3",
+      "peer-ps.webp": "6aac6f688340cc082c3f34c44ff780fe673fc1b965bbe82b316971708fed1b21",
+      "peer.webp": "4db60b5670ec35ee0fd9433d8d07c5b066723de20b6af1e1240a9d3ed6374eb3"
+    }
+  },
+  {
+    "id": "section-055",
+    "focus": [
+      663.625,
+      67.875,
+      35.875,
+      19.125
+    ],
+    "box": [
+      658,
+      19,
+      94,
+      72
+    ],
+    "window": 1,
+    "initial": {
+      "status": "pass",
+      "note": "浅青到白色的斜块渐变方向一致，间距均匀，两侧斜切口无错位。"
+    },
+    "latest": {
+      "status": "pass",
+      "note": "斜切白条内部的浅蓝色渐变方向一致，斜切口完整，条与条之间未见错位。"
+    },
+    "file": "f3a3107343c13607012189672d1ecc8bd360f78fbe9c3f0fdd9e4ec10021f26c",
+    "prior": [
+      0.95845,
+      3.96512,
+      0.00599
+    ],
+    "images": {
+      "peer-first.webp": "0a979d2550be977b4630f1ea66d748f448c40fbaf2f4714ec455be7656ffefa5",
+      "peer-ps.webp": "c8cc5e7f783b7860abe3cb2f67860483a0e635718b26b18310602afdd84994df",
+      "peer.webp": "0a979d2550be977b4630f1ea66d748f448c40fbaf2f4714ec455be7656ffefa5"
+    }
+  }
+]

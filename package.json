@@ -1,0 +1,47 @@
+{
+  "name": "react-vite-tailwind",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "skills:build": "node scripts/skills/build.mjs",
+    "skills:check": "node scripts/skills/check.mjs",
+    "prebuild": "npm run skills:build",
+    "predev": "npm run skills:build",
+    "dev": "vite",
+    "build": "vite build",
+    "prebuild:local": "npm run skills:build",
+    "build:local": "vite build --mode local-assets --outDir dist-local",
+    "prebuild:web": "npm run skills:build",
+    "build:web": "vite build --mode web",
+    "postbuild:web": "node scripts/check-web.mjs",
+    "preview": "vite preview",
+    "skills:browser": "node scripts/skills/browser.cjs",
+    "skills:resources": "node scripts/skills/resources-browser.cjs",
+    "skills:check-resources": "node scripts/skills/check-resources.mjs",
+    "skills:check-titles": "node scripts/skills/titles-check.mjs"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "fflate": "0.8.3",
+    "lucide-react": "^1.80.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.180.0",
+    "@vitejs/plugin-react": "5.1.1",
+    "esbuild": "0.28.2",
+    "postcss": "8.5.33",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}

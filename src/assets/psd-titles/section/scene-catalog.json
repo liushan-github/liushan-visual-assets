@@ -1,0 +1,182 @@
+[
+  {
+    "id": "section-scene-001",
+    "name": "申城驾驶舱 · 数据统计",
+    "source": "申城智慧经济和数据化驾驶舱/源文件/驾驶舱 (2).psd",
+    "sourceIndex": 1,
+    "width": 480,
+    "height": 77,
+    "image": "section-scene-001.webp",
+    "artwork": "section-scene-001-art.webp",
+    "textBox": {
+      "x": 206,
+      "y": 31,
+      "width": 88,
+      "height": 18,
+      "fontSize": 24.0,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据统计",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      299,
+      168,
+      779,
+      245
+    ],
+    "sourceGroup": "内容-左/组 4/大标题"
+  },
+  {
+    "id": "section-scene-002",
+    "name": "智慧园区 · 数据统计",
+    "source": "可视化智慧园区/源文件/控件.psd",
+    "sourceIndex": 2,
+    "width": 412,
+    "height": 41,
+    "image": "section-scene-002.webp",
+    "artwork": "section-scene-002-art.webp",
+    "textBox": {
+      "x": 35,
+      "y": 0,
+      "width": 106,
+      "height": 26,
+      "fontSize": 26.0,
+      "color": "#f6f9fe",
+      "align": "left",
+      "text": "数据统计",
+      "fontFamily": "JiangChengXieHei-900W",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1031,
+      86,
+      1443,
+      127
+    ],
+    "sourceGroup": "标题1"
+  },
+  {
+    "id": "section-scene-003",
+    "name": "智慧园区 · 二级数据项",
+    "source": "可视化智慧园区/源文件/控件.psd",
+    "sourceIndex": 3,
+    "width": 405,
+    "height": 25,
+    "image": "section-scene-003.webp",
+    "artwork": "section-scene-003-art.webp",
+    "textBox": {
+      "x": 17,
+      "y": 0,
+      "width": 90,
+      "height": 17,
+      "fontSize": 18.0,
+      "color": "#d1d6df",
+      "align": "left",
+      "text": "二级数据项",
+      "fontFamily": "AlibabaPuHuiTi-Medium",
+      "fontWeight": 500,
+      "italic": true
+    },
+    "sourceBounds": [
+      1032,
+      177,
+      1437,
+      202
+    ],
+    "sourceGroup": "标题 2"
+  },
+  {
+    "id": "section-scene-004",
+    "name": "园区综合管理 · 园区概况",
+    "source": "园区综合管理平台/源文件/1园区管理平台.psd",
+    "sourceIndex": 4,
+    "width": 778,
+    "height": 57,
+    "image": "section-scene-004.webp",
+    "artwork": "section-scene-004-art.webp",
+    "textBox": {
+      "x": 106,
+      "y": 10,
+      "width": 147,
+      "height": 35,
+      "fontSize": 36.0,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "园区概况",
+      "fontFamily": "MicrosoftYaHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      53,
+      242,
+      831,
+      299
+    ],
+    "sourceGroup": "左/园区概况/标题"
+  },
+  {
+    "id": "section-scene-005",
+    "name": "能源工厂 · 储能系统标注",
+    "source": "能源工厂数据/源文件/3-设备监测.psd",
+    "sourceIndex": 5,
+    "width": 515,
+    "height": 87,
+    "image": "section-scene-005.webp",
+    "artwork": "section-scene-005-art.webp",
+    "textBox": {
+      "x": 95,
+      "y": 0,
+      "width": 134,
+      "height": 32,
+      "fontSize": 32.0,
+      "color": "#ffae00",
+      "align": "left",
+      "text": "储能系统",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      2911,
+      475,
+      3426,
+      562
+    ],
+    "sourceGroup": "储能系统/指线"
+  },
+  {
+    "id": "section-scene-006",
+    "name": "指挥中心 · 数据调用和使用",
+    "source": "可视化指挥中心/源文件/1.psd",
+    "sourceIndex": 6,
+    "width": 429,
+    "height": 43,
+    "image": "section-scene-006.webp",
+    "artwork": "section-scene-006-art.webp",
+    "textBox": {
+      "x": 67,
+      "y": 6,
+      "width": 154,
+      "height": 21,
+      "fontSize": 22.0,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据调用和使用",
+      "fontFamily": "JiangChengXieHei-700W",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      30,
+      127,
+      459,
+      170
+    ],
+    "sourceGroup": "left/left1/标题 拷贝 3"
+  }
+]

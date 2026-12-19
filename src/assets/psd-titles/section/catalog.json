@@ -1,0 +1,1653 @@
+[
+  {
+    "id": "section-001",
+    "name": "小标题 01 · 斜切双语蓝带",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 1,
+    "sourceGroup": "标题_01",
+    "width": 834,
+    "height": 81,
+    "image": "section-001.webp",
+    "artwork": "section-001-art.webp",
+    "textBox": {
+      "x": 78,
+      "y": 26,
+      "width": 217,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#CCD9F8",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      75,
+      1787,
+      909,
+      1868
+    ]
+  },
+  {
+    "id": "section-002",
+    "name": "小标题 02 · 光环斜纹栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 2,
+    "sourceGroup": "标题_02",
+    "width": 796,
+    "height": 98,
+    "image": "section-002.webp",
+    "artwork": "section-002-art.webp",
+    "textBox": {
+      "x": 91,
+      "y": 27,
+      "width": 216,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#CCD9F8",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      75,
+      1957,
+      871,
+      2055
+    ]
+  },
+  {
+    "id": "section-003",
+    "name": "小标题 03 · 阶梯折线栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 3,
+    "sourceGroup": "标题_03",
+    "width": 792,
+    "height": 78,
+    "image": "section-003.webp",
+    "artwork": "section-003-art.webp",
+    "textBox": {
+      "x": 22,
+      "y": 9,
+      "width": 217,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#CCD9F8",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      71,
+      2137,
+      863,
+      2215
+    ]
+  },
+  {
+    "id": "section-004",
+    "name": "小标题 04 · 双侧三角导向栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 4,
+    "sourceGroup": "标题_04",
+    "width": 796,
+    "height": 89,
+    "image": "section-004.webp",
+    "artwork": "section-004-art.webp",
+    "textBox": {
+      "x": 291,
+      "y": 27,
+      "width": 213,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#CCD9F8",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      75,
+      2300,
+      871,
+      2389
+    ]
+  },
+  {
+    "id": "section-005",
+    "name": "小标题 05 · 蓝光斜角下轨",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 5,
+    "sourceGroup": "标题_05",
+    "width": 792,
+    "height": 98,
+    "image": "section-005.webp",
+    "artwork": "section-005-art.webp",
+    "textBox": {
+      "x": 48,
+      "y": 32,
+      "width": 212,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#3A72FF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      75,
+      2477,
+      867,
+      2575
+    ]
+  },
+  {
+    "id": "section-006",
+    "name": "小标题 06 · 同心圆细线栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 6,
+    "sourceGroup": "标题_06",
+    "width": 767,
+    "height": 59,
+    "image": "section-006.webp",
+    "artwork": "section-006-art.webp",
+    "textBox": {
+      "x": 77,
+      "y": 14,
+      "width": 213,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#E2FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      69,
+      2658,
+      836,
+      2717
+    ]
+  },
+  {
+    "id": "section-007",
+    "name": "小标题 07 · 切角扫描栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 7,
+    "sourceGroup": "标题_07",
+    "width": 800,
+    "height": 88,
+    "image": "section-007.webp",
+    "artwork": "section-007-art.webp",
+    "textBox": {
+      "x": 51,
+      "y": 27,
+      "width": 227,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#11F2FF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      75,
+      2802,
+      875,
+      2890
+    ]
+  },
+  {
+    "id": "section-008",
+    "name": "小标题 08 · 三角斜纹渐变栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 8,
+    "sourceGroup": "标题_08",
+    "width": 849,
+    "height": 92,
+    "image": "section-008.webp",
+    "artwork": "section-008-art.webp",
+    "textBox": {
+      "x": 72,
+      "y": 30,
+      "width": 213,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#DDF4FF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      75,
+      2979,
+      924,
+      3071
+    ]
+  },
+  {
+    "id": "section-009",
+    "name": "小标题 09 · 对称折角托架",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 9,
+    "sourceGroup": "标题_09",
+    "width": 773,
+    "height": 106,
+    "image": "section-009.webp",
+    "artwork": "section-009-art.webp",
+    "textBox": {
+      "x": 269,
+      "y": 37,
+      "width": 213,
+      "height": 34,
+      "fontSize": 45.0,
+      "color": "#CCD9F8",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      98,
+      3160,
+      871,
+      3266
+    ]
+  },
+  {
+    "id": "section-010",
+    "name": "小标题 10 · 双黄灯中置栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 10,
+    "sourceGroup": "标题_10",
+    "width": 915,
+    "height": 88,
+    "image": "section-010.webp",
+    "artwork": "section-010-art.webp",
+    "textBox": {
+      "x": 349,
+      "y": 26,
+      "width": 217,
+      "height": 34,
+      "fontSize": 46.04,
+      "color": "#DFE5F4",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      15,
+      3356,
+      930,
+      3444
+    ]
+  },
+  {
+    "id": "section-011",
+    "name": "小标题 11 · 双语分段下划线",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 11,
+    "sourceGroup": "标题_11",
+    "width": 736,
+    "height": 90,
+    "image": "section-011.webp",
+    "artwork": "section-011-art.webp",
+    "textBox": {
+      "x": 65,
+      "y": 27,
+      "width": 199,
+      "height": 32,
+      "fontSize": 42.13,
+      "color": "#C7D4FF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1057,
+      1782,
+      1793,
+      1872
+    ]
+  },
+  {
+    "id": "section-012",
+    "name": "小标题 12 · 荧蓝矩形舱",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 12,
+    "sourceGroup": "标题_12",
+    "width": 759,
+    "height": 97,
+    "image": "section-012.webp",
+    "artwork": "section-012-art.webp",
+    "textBox": {
+      "x": 280,
+      "y": 32,
+      "width": 198,
+      "height": 32,
+      "fontSize": 42.13,
+      "color": "#48F0FF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1056,
+      1956,
+      1815,
+      2053
+    ]
+  },
+  {
+    "id": "section-013",
+    "name": "小标题 13 · 折顶箭簇栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 13,
+    "sourceGroup": "标题_13",
+    "width": 826,
+    "height": 119,
+    "image": "section-013.webp",
+    "artwork": "section-013-art.webp",
+    "textBox": {
+      "x": 305,
+      "y": 55,
+      "width": 215,
+      "height": 33,
+      "fontSize": 45.65,
+      "color": "#E9EEFE",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1022,
+      2144,
+      1848,
+      2263
+    ]
+  },
+  {
+    "id": "section-014",
+    "name": "小标题 14 · 金色端点铭牌",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 14,
+    "sourceGroup": "标题_14",
+    "width": 781,
+    "height": 72,
+    "image": "section-014.webp",
+    "artwork": "section-014-art.webp",
+    "textBox": {
+      "x": 25,
+      "y": 20,
+      "width": 192,
+      "height": 30,
+      "fontSize": 40.57,
+      "color": "#D8E1F8",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1045,
+      2357,
+      1826,
+      2429
+    ]
+  },
+  {
+    "id": "section-015",
+    "name": "小标题 15 · 蓝色渐变横幅",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 15,
+    "sourceGroup": "标题_15",
+    "width": 858,
+    "height": 83,
+    "image": "section-015.webp",
+    "artwork": "section-015-art.webp",
+    "textBox": {
+      "x": 329,
+      "y": 25,
+      "width": 199,
+      "height": 32,
+      "fontSize": 42.13,
+      "color": "#E4ECFF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1007,
+      2523,
+      1865,
+      2606
+    ]
+  },
+  {
+    "id": "section-016",
+    "name": "小标题 16 · 三点纹理横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 16,
+    "sourceGroup": "标题_16",
+    "width": 751,
+    "height": 89,
+    "image": "section-016.webp",
+    "artwork": "section-016-art.webp",
+    "textBox": {
+      "x": 52,
+      "y": 29,
+      "width": 192,
+      "height": 30,
+      "fontSize": 40.57,
+      "color": "#C1D0F8",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1060,
+      2700,
+      1811,
+      2789
+    ]
+  },
+  {
+    "id": "section-017",
+    "name": "小标题 17 · 极简蓝面横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 17,
+    "sourceGroup": "标题_17",
+    "width": 857,
+    "height": 83,
+    "image": "section-017.webp",
+    "artwork": "section-017-art.webp",
+    "textBox": {
+      "x": 83,
+      "y": 26,
+      "width": 204,
+      "height": 33,
+      "fontSize": 43.11,
+      "color": "#DFE5F4",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1006,
+      2883,
+      1863,
+      2966
+    ]
+  },
+  {
+    "id": "section-018",
+    "name": "小标题 18 · 菱点发光基线",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 18,
+    "sourceGroup": "标题_18",
+    "width": 762,
+    "height": 80,
+    "image": "section-018.webp",
+    "artwork": "section-018-art.webp",
+    "textBox": {
+      "x": 51,
+      "y": 25,
+      "width": 192,
+      "height": 30,
+      "fontSize": 40.57,
+      "color": "#BCCCF7",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1048,
+      3048,
+      1810,
+      3128
+    ]
+  },
+  {
+    "id": "section-019",
+    "name": "小标题 19 · 斜台阶下轨",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 19,
+    "sourceGroup": "标题_19",
+    "width": 771,
+    "height": 82,
+    "image": "section-019.webp",
+    "artwork": "section-019-art.webp",
+    "textBox": {
+      "x": 35,
+      "y": 25,
+      "width": 207,
+      "height": 33,
+      "fontSize": 43.11,
+      "color": "#C1D0F8",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      1054,
+      3200,
+      1825,
+      3282
+    ]
+  },
+  {
+    "id": "section-020",
+    "name": "小标题 20 · 对称箭簇流光线",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 20,
+    "sourceGroup": "标题_20",
+    "width": 798,
+    "height": 114,
+    "image": "section-020.webp",
+    "artwork": "section-020-art.webp",
+    "textBox": {
+      "x": 296,
+      "y": 24,
+      "width": 207,
+      "height": 33,
+      "fontSize": 43.11,
+      "color": "#0EF7EF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      1036,
+      3347,
+      1834,
+      3461
+    ]
+  },
+  {
+    "id": "section-021",
+    "name": "小标题 21 · 菱点折线导轨",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 21,
+    "sourceGroup": "21",
+    "width": 803,
+    "height": 58,
+    "image": "section-021.webp",
+    "artwork": "section-021-art.webp",
+    "textBox": {
+      "x": 54,
+      "y": 14,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      87,
+      310,
+      890,
+      368
+    ]
+  },
+  {
+    "id": "section-022",
+    "name": "小标题 22 · 双向箭头横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 22,
+    "sourceGroup": "22",
+    "width": 806,
+    "height": 67,
+    "image": "section-022.webp",
+    "artwork": "section-022-art.webp",
+    "textBox": {
+      "x": 317,
+      "y": 21,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      87,
+      438,
+      893,
+      505
+    ]
+  },
+  {
+    "id": "section-023",
+    "name": "小标题 23 · 金色侧标渐变栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 23,
+    "sourceGroup": "23",
+    "width": 806,
+    "height": 66,
+    "image": "section-023.webp",
+    "artwork": "section-023-art.webp",
+    "textBox": {
+      "x": 24,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      87,
+      576,
+      893,
+      642
+    ]
+  },
+  {
+    "id": "section-024",
+    "name": "小标题 24 · 折线斜纹尾轨",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 24,
+    "sourceGroup": "24",
+    "width": 800,
+    "height": 57,
+    "image": "section-024.webp",
+    "artwork": "section-024-art.webp",
+    "textBox": {
+      "x": 43,
+      "y": 15,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      89,
+      714,
+      889,
+      771
+    ]
+  },
+  {
+    "id": "section-025",
+    "name": "小标题 25 · 方框双色底线",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 25,
+    "sourceGroup": "25",
+    "width": 815,
+    "height": 65,
+    "image": "section-025.webp",
+    "artwork": "section-025-art.webp",
+    "textBox": {
+      "x": 58,
+      "y": 15,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      87,
+      841,
+      902,
+      906
+    ]
+  },
+  {
+    "id": "section-026",
+    "name": "小标题 26 · 环点折线底座",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 26,
+    "sourceGroup": "26",
+    "width": 816,
+    "height": 62,
+    "image": "section-026.webp",
+    "artwork": "section-026-art.webp",
+    "textBox": {
+      "x": 49,
+      "y": 8,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      86,
+      977,
+      902,
+      1039
+    ]
+  },
+  {
+    "id": "section-027",
+    "name": "小标题 27 · 斜杠开放线框",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 27,
+    "sourceGroup": "27",
+    "width": 804,
+    "height": 66,
+    "image": "section-027.webp",
+    "artwork": "section-027-art.webp",
+    "textBox": {
+      "x": 61,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      86,
+      1110,
+      890,
+      1176
+    ]
+  },
+  {
+    "id": "section-028",
+    "name": "小标题 28 · 角标侧翼横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 28,
+    "sourceGroup": "28",
+    "width": 726,
+    "height": 66,
+    "image": "section-028.webp",
+    "artwork": "section-028-art.webp",
+    "textBox": {
+      "x": 45,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      87,
+      1248,
+      813,
+      1314
+    ]
+  },
+  {
+    "id": "section-029",
+    "name": "小标题 29 · 点阵渐变横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 29,
+    "sourceGroup": "29",
+    "width": 806,
+    "height": 66,
+    "image": "section-029.webp",
+    "artwork": "section-029-art.webp",
+    "textBox": {
+      "x": 44,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      87,
+      1385,
+      893,
+      1451
+    ]
+  },
+  {
+    "id": "section-030",
+    "name": "小标题 30 · 菱箭电路横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 30,
+    "sourceGroup": "30",
+    "width": 806,
+    "height": 66,
+    "image": "section-030.webp",
+    "artwork": "section-030-art.webp",
+    "textBox": {
+      "x": 63,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      87,
+      1522,
+      893,
+      1588
+    ]
+  },
+  {
+    "id": "section-031",
+    "name": "小标题 31 · 斜纹居中横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 31,
+    "sourceGroup": "31",
+    "width": 810,
+    "height": 67,
+    "image": "section-031.webp",
+    "artwork": "section-031-art.webp",
+    "textBox": {
+      "x": 318,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      87,
+      1658,
+      897,
+      1725
+    ]
+  },
+  {
+    "id": "section-032",
+    "name": "小标题 32 · 双侧六角节点",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 32,
+    "sourceGroup": "32",
+    "width": 806,
+    "height": 66,
+    "image": "section-032.webp",
+    "artwork": "section-032-art.webp",
+    "textBox": {
+      "x": 317,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1028,
+      302,
+      1834,
+      368
+    ]
+  },
+  {
+    "id": "section-033",
+    "name": "小标题 33 · 环点电路线框",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 33,
+    "sourceGroup": "33",
+    "width": 805,
+    "height": 66,
+    "image": "section-033.webp",
+    "artwork": "section-033-art.webp",
+    "textBox": {
+      "x": 61,
+      "y": 19,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1028,
+      438,
+      1833,
+      504
+    ]
+  },
+  {
+    "id": "section-034",
+    "name": "小标题 34 · 渐变下沿标题",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 34,
+    "sourceGroup": "34",
+    "width": 806,
+    "height": 62,
+    "image": "section-034.webp",
+    "artwork": "section-034-art.webp",
+    "textBox": {
+      "x": 317,
+      "y": 11,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1028,
+      582,
+      1834,
+      644
+    ]
+  },
+  {
+    "id": "section-035",
+    "name": "小标题 35 · 弧翼对称标题",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 35,
+    "sourceGroup": "35",
+    "width": 804,
+    "height": 66,
+    "image": "section-035.webp",
+    "artwork": "section-035-art.webp",
+    "textBox": {
+      "x": 316,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1029,
+      715,
+      1833,
+      781
+    ]
+  },
+  {
+    "id": "section-036",
+    "name": "小标题 36 · 双翼下沉导轨",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 36,
+    "sourceGroup": "36",
+    "width": 782,
+    "height": 51,
+    "image": "section-036.webp",
+    "artwork": "section-036-art.webp",
+    "textBox": {
+      "x": 307,
+      "y": 3,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1040,
+      850,
+      1822,
+      901
+    ]
+  },
+  {
+    "id": "section-037",
+    "name": "小标题 37 · 微型箭头电路栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 37,
+    "sourceGroup": "37",
+    "width": 777,
+    "height": 66,
+    "image": "section-037.webp",
+    "artwork": "section-037-art.webp",
+    "textBox": {
+      "x": 71,
+      "y": 16,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1028,
+      971,
+      1805,
+      1037
+    ]
+  },
+  {
+    "id": "section-038",
+    "name": "小标题 38 · 锁定框渐变栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 38,
+    "sourceGroup": "38",
+    "width": 742,
+    "height": 66,
+    "image": "section-038.webp",
+    "artwork": "section-038-art.webp",
+    "textBox": {
+      "x": 65,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1028,
+      1107,
+      1770,
+      1173
+    ]
+  },
+  {
+    "id": "section-039",
+    "name": "小标题 39 · 菱形黄芯横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 39,
+    "sourceGroup": "39",
+    "width": 802,
+    "height": 72,
+    "image": "section-039.webp",
+    "artwork": "section-039-art.webp",
+    "textBox": {
+      "x": 89,
+      "y": 23,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1032,
+      1243,
+      1834,
+      1315
+    ]
+  },
+  {
+    "id": "section-040",
+    "name": "小标题 40 · 双点箭头横栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 40,
+    "sourceGroup": "40",
+    "width": 806,
+    "height": 66,
+    "image": "section-040.webp",
+    "artwork": "section-040-art.webp",
+    "textBox": {
+      "x": 52,
+      "y": 20,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1028,
+      1385,
+      1834,
+      1451
+    ]
+  },
+  {
+    "id": "section-041",
+    "name": "小标题 41 · 端角框线标题",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 41,
+    "sourceGroup": "41",
+    "width": 806,
+    "height": 68,
+    "image": "section-041.webp",
+    "artwork": "section-041-art.webp",
+    "textBox": {
+      "x": 317,
+      "y": 21,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "center",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1028,
+      1520,
+      1834,
+      1588
+    ]
+  },
+  {
+    "id": "section-042",
+    "name": "小标题 42 · 斜角双色下轨",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 42,
+    "sourceGroup": "42",
+    "width": 804,
+    "height": 67,
+    "image": "section-042.webp",
+    "artwork": "section-042-art.webp",
+    "textBox": {
+      "x": 51,
+      "y": 17,
+      "width": 173,
+      "height": 26,
+      "fontSize": 34.0,
+      "color": "#00FCFF",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1026,
+      1659,
+      1830,
+      1726
+    ]
+  },
+  {
+    "id": "section-043",
+    "name": "小标题 43 · 图集封面题签",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 43,
+    "sourceGroup": "43",
+    "width": 1474,
+    "height": 132,
+    "image": "section-043.webp",
+    "artwork": "section-043-art.webp",
+    "textBox": {
+      "x": 540,
+      "y": 44,
+      "width": 397,
+      "height": 44,
+      "fontSize": 60.0,
+      "color": "#00FCFF",
+      "align": "center",
+      "text": "大屏小标题样式",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      223,
+      72,
+      1697,
+      204
+    ],
+    "role": "cover"
+  },
+  {
+    "id": "section-044",
+    "name": "小标题 44 · 方形图标数据栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 44,
+    "sourceGroup": "44",
+    "width": 837,
+    "height": 75,
+    "image": "section-044.webp",
+    "artwork": "section-044-art.webp",
+    "textBox": {
+      "x": 66,
+      "y": 15,
+      "width": 209,
+      "height": 30,
+      "fontSize": 29.87,
+      "color": "#FFFFFF",
+      "align": "left",
+      "text": "数据可视化展示",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      72,
+      4602,
+      909,
+      4677
+    ]
+  },
+  {
+    "id": "section-045",
+    "name": "小标题 45 · 双语发光下划线",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 45,
+    "sourceGroup": "45",
+    "width": 798,
+    "height": 95,
+    "image": "section-045.webp",
+    "artwork": "section-045-art.webp",
+    "textBox": {
+      "x": 27,
+      "y": 27,
+      "width": 219,
+      "height": 32,
+      "fontSize": 31.25,
+      "color": "#FFFFFF",
+      "align": "left",
+      "text": "数据可视化展示",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      1022,
+      4582,
+      1820,
+      4677
+    ]
+  },
+  {
+    "id": "section-046",
+    "name": "小标题 46 · 橙环轨道标题",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 46,
+    "sourceGroup": "46",
+    "width": 804,
+    "height": 206,
+    "image": "section-046.webp",
+    "artwork": "section-046-art.webp",
+    "textBox": {
+      "x": 255,
+      "y": 65,
+      "width": 427,
+      "height": 35,
+      "fontSize": 49.22,
+      "color": "#B4EBFF",
+      "align": "left",
+      "text": "TITLE  NAME HERE",
+      "fontFamily": "Alibaba-PuHuiTi-B",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      75,
+      3541,
+      879,
+      3747
+    ]
+  },
+  {
+    "id": "section-047",
+    "name": "小标题 47 · 扫描栅格标题",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 47,
+    "sourceGroup": "47",
+    "width": 761,
+    "height": 61,
+    "image": "section-047.webp",
+    "artwork": "section-047-art.webp",
+    "textBox": {
+      "x": 78,
+      "y": 14,
+      "width": 150,
+      "height": 23,
+      "fontSize": 27.55,
+      "color": "#CDDCEE",
+      "align": "left",
+      "text": "Drone crew",
+      "fontFamily": "BBStrataProTX-Regular",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1055,
+      3590,
+      1816,
+      3651
+    ]
+  },
+  {
+    "id": "section-048",
+    "name": "小标题 48 · 橙蓝折角双语栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 48,
+    "sourceGroup": "48",
+    "width": 731,
+    "height": 91,
+    "image": "section-048.webp",
+    "artwork": "section-048-art.webp",
+    "textBox": {
+      "x": 83,
+      "y": 25,
+      "width": 136,
+      "height": 33,
+      "fontSize": 32.52,
+      "color": "#FFFFFF",
+      "align": "left",
+      "text": "监测来源",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      78,
+      3856,
+      809,
+      3947
+    ]
+  },
+  {
+    "id": "section-049",
+    "name": "小标题 49 · 折翼光点双语栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 49,
+    "sourceGroup": "49",
+    "width": 878,
+    "height": 69,
+    "image": "section-049.webp",
+    "artwork": "section-049-art.webp",
+    "textBox": {
+      "x": 133,
+      "y": 14,
+      "width": 135,
+      "height": 25,
+      "fontSize": 33.49,
+      "color": "#FFFFFF",
+      "align": "left",
+      "text": "数字机房",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1042,
+      3785,
+      1920,
+      3854
+    ]
+  },
+  {
+    "id": "section-050",
+    "name": "小标题 50 · 线框三角标题",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 50,
+    "sourceGroup": "50",
+    "width": 831,
+    "height": 62,
+    "image": "section-050.webp",
+    "artwork": "section-050-art.webp",
+    "textBox": {
+      "x": 99,
+      "y": 17,
+      "width": 151,
+      "height": 24,
+      "fontSize": 31.29,
+      "color": "#F9FAFA",
+      "align": "left",
+      "text": "数据可视化",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      78,
+      4070,
+      909,
+      4132
+    ]
+  },
+  {
+    "id": "section-051",
+    "name": "小标题 51 · 大字分色数据栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 51,
+    "sourceGroup": "51",
+    "width": 764,
+    "height": 157,
+    "image": "section-051.webp",
+    "artwork": "section-051-art.webp",
+    "textBox": {
+      "x": 4,
+      "y": 50,
+      "width": 757,
+      "height": 59,
+      "fontSize": 82.34,
+      "color": "#8AC1E6",
+      "align": "center",
+      "text": "DADA INFORMATION",
+      "fontFamily": "DIN-Medium",
+      "fontWeight": 500,
+      "italic": false
+    },
+    "sourceBounds": [
+      1056,
+      3969,
+      1820,
+      4126
+    ]
+  },
+  {
+    "id": "section-052",
+    "name": "小标题 52 · 图标斜体文字栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 52,
+    "sourceGroup": "52",
+    "width": 826,
+    "height": 104,
+    "image": "section-052.webp",
+    "artwork": "section-052-art.webp",
+    "textBox": {
+      "x": 144,
+      "y": 35,
+      "width": 587,
+      "height": 26,
+      "fontSize": 36.0,
+      "color": "#EEF3FF",
+      "align": "left",
+      "text": "THIS IS THE TEXT OF THE SUBTITLE",
+      "fontFamily": "DIN-Bold",
+      "fontWeight": 700,
+      "italic": true
+    },
+    "sourceBounds": [
+      82,
+      4240,
+      908,
+      4344
+    ]
+  },
+  {
+    "id": "section-053",
+    "name": "小标题 53 · 方格青光标题",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 53,
+    "sourceGroup": "53",
+    "width": 831,
+    "height": 68,
+    "image": "section-053.webp",
+    "artwork": "section-053-art.webp",
+    "textBox": {
+      "x": 84,
+      "y": 14,
+      "width": 181,
+      "height": 43,
+      "fontSize": 44.81,
+      "color": "#C2E7EF",
+      "align": "left",
+      "text": "网格分布",
+      "fontFamily": "DFPZongYiW7",
+      "fontWeight": 700,
+      "italic": true
+    },
+    "sourceBounds": [
+      78,
+      4435,
+      909,
+      4503
+    ]
+  },
+  {
+    "id": "section-054",
+    "name": "小标题 54 · 水位监测双语栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 54,
+    "sourceGroup": "54",
+    "width": 822,
+    "height": 108,
+    "image": "section-054.webp",
+    "artwork": "section-054-art.webp",
+    "textBox": {
+      "x": 90,
+      "y": 21,
+      "width": 310,
+      "height": 35,
+      "fontSize": 37.84,
+      "color": "#ADD1F8",
+      "align": "left",
+      "text": "道路水位异常列表",
+      "fontFamily": "DFZongYi-Bd-80-Win-GB",
+      "fontWeight": 700,
+      "italic": true
+    },
+    "sourceBounds": [
+      1054,
+      4202,
+      1876,
+      4310
+    ]
+  },
+  {
+    "id": "section-055",
+    "name": "小标题 55 · 双轨斜纹数据栏",
+    "source": "小标题合集-55个.psd",
+    "sourceIndex": 55,
+    "sourceGroup": "55",
+    "width": 772,
+    "height": 91,
+    "image": "section-055.webp",
+    "artwork": "section-055-art.webp",
+    "textBox": {
+      "x": 47,
+      "y": 30,
+      "width": 118,
+      "height": 29,
+      "fontSize": 30.08,
+      "color": "#B5E3FE",
+      "align": "left",
+      "text": "数据展示",
+      "fontFamily": "SourceHanSansCN-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      1044,
+      4418,
+      1816,
+      4509
+    ]
+  }
+]

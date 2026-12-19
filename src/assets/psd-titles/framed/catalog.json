@@ -1,0 +1,1054 @@
+[
+  {
+    "id": "framed-001",
+    "name": "小标题边框 01",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 1,
+    "width": 862,
+    "height": 598,
+    "image": "framed-001.webp",
+    "artwork": "framed-001-art.webp",
+    "textBox": {
+      "x": 27,
+      "y": 22,
+      "width": 299,
+      "height": 33,
+      "fontSize": 33.97,
+      "color": "#ebfeff",
+      "align": "left",
+      "text": "数据可视化小标题",
+      "fontFamily": "SourceHanSansSC-Bold",
+      "fontWeight": 700,
+      "italic": true
+    },
+    "sourceBounds": [
+      107,
+      441,
+      969,
+      1039
+    ],
+    "sourceGroup": "小标题边框_01"
+  },
+  {
+    "id": "framed-002",
+    "name": "小标题边框 02",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 2,
+    "width": 843,
+    "height": 578,
+    "image": "framed-002.webp",
+    "artwork": "framed-002-art.webp",
+    "textBox": {
+      "x": 56,
+      "y": 23,
+      "width": 361,
+      "height": 28,
+      "fontSize": 37.64,
+      "color": "#c9d5f7",
+      "align": "left",
+      "text": "数据可视化小标题",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1090,
+      461,
+      1933,
+      1039
+    ],
+    "sourceGroup": "小标题边框_02"
+  },
+  {
+    "id": "framed-003",
+    "name": "小标题边框 03",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 3,
+    "width": 862,
+    "height": 637,
+    "image": "framed-003.webp",
+    "artwork": "framed-003-art.webp",
+    "textBox": {
+      "x": 84,
+      "y": 35,
+      "width": 319,
+      "height": 28,
+      "fontSize": 38.5,
+      "color": "#0ef7ef",
+      "align": "left",
+      "text": "数据可视化小标题",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      109,
+      1123,
+      971,
+      1760
+    ],
+    "sourceGroup": "小标题边框_03"
+  },
+  {
+    "id": "framed-004",
+    "name": "小标题边框 04",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 4,
+    "width": 883,
+    "height": 695,
+    "image": "framed-004.webp",
+    "artwork": "framed-004-art.webp",
+    "textBox": {
+      "x": 74,
+      "y": 107,
+      "width": 294,
+      "height": 28,
+      "fontSize": 37.64,
+      "color": "#1f76ec",
+      "align": "left",
+      "text": "数据可视化小标题",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1078,
+      1059,
+      1961,
+      1754
+    ],
+    "sourceGroup": "小标题边框_04"
+  },
+  {
+    "id": "framed-005",
+    "name": "小标题边框 05",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 5,
+    "width": 858,
+    "height": 522,
+    "image": "framed-005.webp",
+    "artwork": "framed-005-art.webp",
+    "textBox": {
+      "x": 122,
+      "y": 18,
+      "width": 182,
+      "height": 29,
+      "fontSize": 37.62,
+      "color": "#b2f1b9",
+      "align": "left",
+      "text": "小标题名称",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      110,
+      1874,
+      968,
+      2396
+    ],
+    "sourceGroup": "小标题边框_05"
+  },
+  {
+    "id": "framed-006",
+    "name": "小标题边框 06",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 6,
+    "width": 871,
+    "height": 528,
+    "image": "framed-006.webp",
+    "artwork": "framed-006-art.webp",
+    "textBox": {
+      "x": 75,
+      "y": 20,
+      "width": 280,
+      "height": 27,
+      "fontSize": 36.78,
+      "color": "#a8c6e2",
+      "align": "left",
+      "text": "数据可视化小标题",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": true
+    },
+    "sourceBounds": [
+      1090,
+      1868,
+      1961,
+      2396
+    ],
+    "sourceGroup": "小标题边框_06"
+  },
+  {
+    "id": "framed-007",
+    "name": "小标题边框 07",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 7,
+    "width": 862,
+    "height": 516,
+    "image": "framed-007.webp",
+    "artwork": "framed-007-art.webp",
+    "textBox": {
+      "x": 52,
+      "y": 21,
+      "width": 262,
+      "height": 26,
+      "fontSize": 25.61,
+      "color": "#dfeeff",
+      "align": "left",
+      "text": "可视化数据小标题",
+      "fontFamily": "DOUYUFont",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      108,
+      2527,
+      970,
+      3043
+    ],
+    "sourceGroup": "小标题边框_07"
+  },
+  {
+    "id": "framed-008",
+    "name": "小标题边框 08",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 8,
+    "width": 867,
+    "height": 517,
+    "image": "framed-008.webp",
+    "artwork": "framed-008-art.webp",
+    "textBox": {
+      "x": 250,
+      "y": 37,
+      "width": 369,
+      "height": 34,
+      "fontSize": 35.42,
+      "color": "#f9e4cf",
+      "align": "left",
+      "text": "可视化数据小标题",
+      "fontFamily": "DOUYUFont",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1090,
+      2510,
+      1957,
+      3027
+    ],
+    "sourceGroup": "小标题边框_08"
+  },
+  {
+    "id": "framed-009",
+    "name": "小标题带边框样式 · 图集题签",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 9,
+    "width": 1468,
+    "height": 126,
+    "image": "framed-009.webp",
+    "artwork": "framed-009-art.webp",
+    "textBox": {
+      "x": 508,
+      "y": 41,
+      "width": 455,
+      "height": 44,
+      "fontSize": 60.0,
+      "color": "#00fcff",
+      "align": "center",
+      "text": "小标题带边框样式",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      302,
+      170,
+      1770,
+      296
+    ],
+    "role": "cover",
+    "sourceGroup": "小标题边框_09"
+  },
+  {
+    "id": "framed-010",
+    "name": "小标题边框 10",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 10,
+    "width": 878,
+    "height": 496,
+    "image": "framed-010.webp",
+    "artwork": "framed-010-art.webp",
+    "textBox": {
+      "x": 19,
+      "y": 19,
+      "width": 122,
+      "height": 27,
+      "fontSize": 28.13,
+      "color": "#fefefe",
+      "align": "left",
+      "text": "数据展示",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      107,
+      3918,
+      985,
+      4414
+    ],
+    "sourceGroup": "小标题边框_10"
+  },
+  {
+    "id": "framed-011",
+    "name": "小标题边框 11",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 11,
+    "width": 891,
+    "height": 518,
+    "image": "framed-011.webp",
+    "artwork": "framed-011-art.webp",
+    "textBox": {
+      "x": 81,
+      "y": 16,
+      "width": 331,
+      "height": 45,
+      "fontSize": 47.1,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化展示",
+      "fontFamily": "SourceHanSansSC-Bold",
+      "fontWeight": 700,
+      "italic": true
+    },
+    "sourceBounds": [
+      93,
+      5264,
+      984,
+      5782
+    ],
+    "sourceGroup": "小标题边框_11"
+  },
+  {
+    "id": "framed-012",
+    "name": "小标题边框 12",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 12,
+    "width": 922,
+    "height": 671,
+    "image": "framed-012.webp",
+    "artwork": "framed-012-art.webp",
+    "textBox": {
+      "x": 68,
+      "y": 26,
+      "width": 227,
+      "height": 33,
+      "fontSize": 32.55,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化展示",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      1039,
+      3850,
+      1961,
+      4521
+    ],
+    "sourceGroup": "小标题边框_12"
+  },
+  {
+    "id": "framed-013",
+    "name": "小标题边框 13",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 13,
+    "width": 890,
+    "height": 592,
+    "image": "framed-013.webp",
+    "artwork": "framed-013-art.webp",
+    "textBox": {
+      "x": 38,
+      "y": 34,
+      "width": 225,
+      "height": 32,
+      "fontSize": 31.57,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化展示",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      99,
+      4546,
+      989,
+      5138
+    ],
+    "sourceGroup": "小标题边框_13"
+  },
+  {
+    "id": "framed-014",
+    "name": "小标题边框 14",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 14,
+    "width": 879,
+    "height": 647,
+    "image": "framed-014.webp",
+    "artwork": "framed-014-art.webp",
+    "textBox": {
+      "x": 118,
+      "y": 37,
+      "width": 276,
+      "height": 39,
+      "fontSize": 39.51,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化展示",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      1082,
+      4606,
+      1961,
+      5253
+    ],
+    "sourceGroup": "小标题边框_14"
+  },
+  {
+    "id": "framed-015",
+    "name": "小标题边框 15",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 15,
+    "width": 866,
+    "height": 590,
+    "image": "framed-015.webp",
+    "artwork": "framed-015-art.webp",
+    "textBox": {
+      "x": 62,
+      "y": 25,
+      "width": 352,
+      "height": 22,
+      "fontSize": 15.72,
+      "color": "#ced8e0",
+      "align": "center",
+      "text": "这是标题的名称信息\\this is title here",
+      "fontFamily": "Acens",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      112,
+      3159,
+      978,
+      3749
+    ],
+    "sourceGroup": "小标题边框_15"
+  },
+  {
+    "id": "framed-016",
+    "name": "小标题边框 16",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 16,
+    "width": 872,
+    "height": 566,
+    "image": "framed-016.webp",
+    "artwork": "framed-016-art.webp",
+    "textBox": {
+      "x": 279,
+      "y": 11,
+      "width": 309,
+      "height": 39,
+      "fontSize": 40.98,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化展示",
+      "fontFamily": "SourceHanSansSC-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      1084,
+      3163,
+      1956,
+      3729
+    ],
+    "sourceGroup": "小标题边框_16"
+  },
+  {
+    "id": "framed-017",
+    "name": "小标题边框 17",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 17,
+    "width": 891,
+    "height": 605,
+    "image": "framed-017.webp",
+    "artwork": "framed-017-art.webp",
+    "textBox": {
+      "x": 143,
+      "y": 87,
+      "width": 272,
+      "height": 31,
+      "fontSize": 42.24,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据可视化展示",
+      "fontFamily": "YouSheBiaoTiHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1068,
+      5253,
+      1959,
+      5858
+    ],
+    "sourceGroup": "小标题边框_17"
+  },
+  {
+    "id": "framed-018",
+    "name": "小标题边框 18",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 18,
+    "width": 893,
+    "height": 492,
+    "image": "framed-018.webp",
+    "artwork": "framed-018-art.webp",
+    "textBox": {
+      "x": 67,
+      "y": 19,
+      "width": 165,
+      "height": 39,
+      "fontSize": 40.32,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据展示",
+      "fontFamily": "DengXian-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      93,
+      5920,
+      986,
+      6412
+    ],
+    "sourceGroup": "小标题边框_18"
+  },
+  {
+    "id": "framed-019",
+    "name": "小标题边框 19",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 19,
+    "width": 894,
+    "height": 681,
+    "image": "framed-019.webp",
+    "artwork": "framed-019-art.webp",
+    "textBox": {
+      "x": 58,
+      "y": 45,
+      "width": 237,
+      "height": 26,
+      "fontSize": 35.4,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据可视化展示",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1069,
+      5965,
+      1963,
+      6646
+    ],
+    "sourceGroup": "小标题边框_19"
+  },
+  {
+    "id": "framed-020",
+    "name": "小标题边框 20",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 20,
+    "width": 964,
+    "height": 720,
+    "image": "framed-020.webp",
+    "artwork": "framed-020-art.webp",
+    "textBox": {
+      "x": 368,
+      "y": 111,
+      "width": 231,
+      "height": 25,
+      "fontSize": 35.26,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化展示",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      55,
+      6511,
+      1019,
+      7231
+    ],
+    "sourceGroup": "小标题边框_20"
+  },
+  {
+    "id": "framed-021",
+    "name": "小标题边框 21",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 21,
+    "width": 872,
+    "height": 699,
+    "image": "framed-021.webp",
+    "artwork": "framed-021-art.webp",
+    "textBox": {
+      "x": 36,
+      "y": 36,
+      "width": 216,
+      "height": 24,
+      "fontSize": 32.88,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据可视化展示",
+      "fontFamily": "PangMenZhengDao",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1083,
+      6738,
+      1955,
+      7437
+    ],
+    "sourceGroup": "小标题边框_21"
+  },
+  {
+    "id": "framed-022",
+    "name": "小标题边框 22",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 22,
+    "width": 885,
+    "height": 614,
+    "image": "framed-022.webp",
+    "artwork": "framed-022-art.webp",
+    "textBox": {
+      "x": 285,
+      "y": 20,
+      "width": 241,
+      "height": 35,
+      "fontSize": 34.89,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据可视化展示",
+      "fontFamily": "SourceHanSansCN-Regular",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      97,
+      7351,
+      982,
+      7965
+    ],
+    "sourceGroup": "小标题边框_22"
+  },
+  {
+    "id": "framed-023",
+    "name": "小标题边框 23",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 23,
+    "width": 916,
+    "height": 655,
+    "image": "framed-023.webp",
+    "artwork": "framed-023-art.webp",
+    "textBox": {
+      "x": 76,
+      "y": 38,
+      "width": 187,
+      "height": 27,
+      "fontSize": 26.26,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化展示",
+      "fontFamily": "SourceHanSansCN-Regular",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      1037,
+      7543,
+      1953,
+      8198
+    ],
+    "sourceGroup": "小标题边框_23"
+  },
+  {
+    "id": "framed-024",
+    "name": "小标题边框 24",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 24,
+    "width": 1046,
+    "height": 420,
+    "image": "framed-024.webp",
+    "artwork": "framed-024-art.webp",
+    "textBox": {
+      "x": 142,
+      "y": 109,
+      "width": 28,
+      "height": 196,
+      "fontSize": 27.55,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据可视化展示",
+      "vertical": true,
+      "fontFamily": "SourceHanSansCN-Bold",
+      "fontWeight": 900,
+      "italic": false
+    },
+    "sourceBounds": [
+      1,
+      8043,
+      1047,
+      8463
+    ],
+    "sourceGroup": "小标题边框_24"
+  },
+  {
+    "id": "framed-025",
+    "name": "小标题边框 25",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 25,
+    "width": 919,
+    "height": 671,
+    "image": "framed-025.webp",
+    "artwork": "framed-025-art.webp",
+    "textBox": {
+      "x": 138,
+      "y": 79,
+      "width": 184,
+      "height": 26,
+      "fontSize": 26.17,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化情况",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      1040,
+      8196,
+      1959,
+      8867
+    ],
+    "sourceGroup": "小标题边框_25"
+  },
+  {
+    "id": "framed-026",
+    "name": "小标题边框 26",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 26,
+    "width": 881,
+    "height": 618,
+    "image": "framed-026.webp",
+    "artwork": "framed-026-art.webp",
+    "textBox": {
+      "x": 325,
+      "y": 38,
+      "width": 237,
+      "height": 29,
+      "fontSize": 34.22,
+      "color": "#ffffff",
+      "align": "center",
+      "text": "数据可视化展示",
+      "fontFamily": "zihun143-zhengkuchaojihei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      100,
+      8549,
+      981,
+      9167
+    ],
+    "sourceGroup": "小标题边框_26"
+  },
+  {
+    "id": "framed-027",
+    "name": "小标题边框 27",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 27,
+    "width": 865,
+    "height": 524,
+    "image": "framed-027.webp",
+    "artwork": "framed-027-art.webp",
+    "textBox": {
+      "x": 319,
+      "y": 17,
+      "width": 219,
+      "height": 31,
+      "fontSize": 31.52,
+      "color": "#02d9fd",
+      "align": "left",
+      "text": "数据可视化展示",
+      "fontFamily": "AdobeHeitiStd-Regular",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1089,
+      8933,
+      1954,
+      9457
+    ],
+    "sourceGroup": "小标题边框_27"
+  },
+  {
+    "id": "framed-028",
+    "name": "小标题边框 28",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 28,
+    "width": 897,
+    "height": 639,
+    "image": "framed-028.webp",
+    "artwork": "framed-028-art.webp",
+    "textBox": {
+      "x": 58,
+      "y": 40,
+      "width": 201,
+      "height": 29,
+      "fontSize": 28.62,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据可视化统计",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      88,
+      9271,
+      985,
+      9910
+    ],
+    "sourceGroup": "小标题边框_28"
+  },
+  {
+    "id": "framed-029",
+    "name": "小标题边框 29",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 29,
+    "width": 860,
+    "height": 610,
+    "image": "framed-029.webp",
+    "artwork": "framed-029-art.webp",
+    "textBox": {
+      "x": 87,
+      "y": 88,
+      "width": 143,
+      "height": 32,
+      "fontSize": 32.26,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据展示3",
+      "fontFamily": "SourceHanSansCN-Light",
+      "fontWeight": 300,
+      "italic": false
+    },
+    "sourceBounds": [
+      1097,
+      9563,
+      1957,
+      10173
+    ],
+    "sourceGroup": "小标题边框_29"
+  },
+  {
+    "id": "framed-030",
+    "name": "小标题边框 30",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 30,
+    "width": 872,
+    "height": 447,
+    "image": "framed-030.webp",
+    "artwork": "framed-030-art.webp",
+    "textBox": {
+      "x": 297,
+      "y": 29,
+      "width": 279,
+      "height": 37,
+      "fontSize": 38.37,
+      "color": "#00baff",
+      "align": "left",
+      "text": "数据可视化统计",
+      "fontFamily": "SourceHanSansSC-Bold",
+      "fontWeight": 900,
+      "italic": false
+    },
+    "sourceBounds": [
+      99,
+      10021,
+      971,
+      10468
+    ],
+    "sourceGroup": "小标题边框_30"
+  },
+  {
+    "id": "framed-031",
+    "name": "小标题边框 31",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 31,
+    "width": 866,
+    "height": 635,
+    "image": "framed-031.webp",
+    "artwork": "framed-031-art.webp",
+    "textBox": {
+      "x": 327,
+      "y": 94,
+      "width": 231,
+      "height": 33,
+      "fontSize": 33.39,
+      "color": "#05fbfe",
+      "align": "left",
+      "text": "数据可视化统计",
+      "fontFamily": "SourceHanSansSC-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      1068,
+      10216,
+      1934,
+      10851
+    ],
+    "sourceGroup": "小标题边框_31"
+  },
+  {
+    "id": "framed-032",
+    "name": "小标题边框 32",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 32,
+    "width": 863,
+    "height": 524,
+    "image": "framed-032.webp",
+    "artwork": "framed-032-art.webp",
+    "textBox": {
+      "x": 54,
+      "y": 21,
+      "width": 259,
+      "height": 26,
+      "fontSize": 28.08,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "07数据可视化展示",
+      "fontFamily": "zihun152hao-jijiachaojihei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      104,
+      10569,
+      967,
+      11093
+    ],
+    "sourceGroup": "小标题边框_32"
+  },
+  {
+    "id": "framed-033",
+    "name": "小标题边框 33",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 33,
+    "width": 802,
+    "height": 548,
+    "image": "framed-033.webp",
+    "artwork": "framed-033-art.webp",
+    "textBox": {
+      "x": 56,
+      "y": 31,
+      "width": 118,
+      "height": 29,
+      "fontSize": 30.21,
+      "color": "#0087f9",
+      "align": "left",
+      "text": "数据展示",
+      "fontFamily": "SourceHanSansCN-Regular",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1119,
+      10925,
+      1921,
+      11473
+    ],
+    "sourceGroup": "小标题边框_33"
+  },
+  {
+    "id": "framed-034",
+    "name": "小标题边框 34",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 34,
+    "width": 858,
+    "height": 699,
+    "image": "framed-034.webp",
+    "artwork": "framed-034-art.webp",
+    "textBox": {
+      "x": 327,
+      "y": 5,
+      "width": 235,
+      "height": 34,
+      "fontSize": 33.64,
+      "color": "#0096ff",
+      "align": "center",
+      "text": "数据可视化统计",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      103,
+      11211,
+      961,
+      11910
+    ],
+    "sourceGroup": "小标题边框_34"
+  },
+  {
+    "id": "framed-035",
+    "name": "小标题边框 35",
+    "source": "小标题加框合集-35个.psd",
+    "sourceIndex": 35,
+    "width": 798,
+    "height": 535,
+    "image": "framed-035.webp",
+    "artwork": "framed-035-art.webp",
+    "textBox": {
+      "x": 30,
+      "y": 0,
+      "width": 210,
+      "height": 32,
+      "fontSize": 33.38,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "数据可视化统计",
+      "fontFamily": "AdobeHeitiStd-Regular",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1121,
+      11555,
+      1919,
+      12090
+    ],
+    "sourceGroup": "小标题边框_35"
+  }
+]

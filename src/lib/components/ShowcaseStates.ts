@@ -1,0 +1,57 @@
+import { SHOWCASE_COLLECTIONS } from '../showcaseCollections';
+import type { MotionSpec } from './reference-loaders/types';
+
+const details = {
+  'power-off': {
+    title: '电源断开', actionText: '检查电源', code: 'POWER OFF',
+    description: '设备未通电，恢复供电后即可查看数据。', tags: ['停电', '电源', '断电', '插头'],
+    loader: '闪电蓄能环', progress: 62, motion: '两道电弧扫过高压线圈，中心的闪电随之脉动。',
+  },
+  'access-denied': {
+    title: '暂无权限', actionText: '申请权限', code: 'ACCESS DENIED',
+    description: '当前账号没有查看此内容的权限。', tags: ['受限', '访问', '锁', '权限不足'],
+    loader: '云纹双龙璧', progress: 76, motion: '两条赤金游龙追逐宝珠，云纹沿着玉璧边缘流动。',
+  },
+  'no-files': {
+    title: '暂无文件', actionText: '上传文件', code: 'NO FILES',
+    description: '此文件夹为空，上传文件后即可查看。', tags: ['文件夹', '空目录', '档案'],
+    loader: '冰棱六芒轮', progress: 38, motion: '六组立体冰棱围绕晶核旋转，外缘的冰屑依次闪亮。',
+  },
+  'no-media': {
+    title: '暂无媒体', actionText: '添加媒体', code: 'NO MEDIA',
+    description: '当前列表中还没有可播放的音频或视频。', tags: ['影音', '暂无音频', '暂无视频', '播放列表'],
+    loader: '落日节拍器', progress: 54, motion: '粉紫声柱随节奏起伏，条纹落日映在向前流动的网格上。',
+  },
+  'maintenance': {
+    title: '系统维护', actionText: '重试', code: 'MAINTENANCE',
+    description: '服务正在维护，稍后再试。', tags: ['检修', '维修', '齿轮', '扳手'],
+    loader: '蜂巢接力环', progress: 43, motion: '十二枚金属蜂巢单元依次通电，两层机械锁环反向转动。',
+  },
+  'no-favorites': {
+    title: '暂无收藏', actionText: '浏览资源', code: 'NO FAVORITES',
+    description: '收藏的内容会显示在这里。', tags: ['星标', '书签', '未收藏'],
+    loader: '双轨翡翠星', progress: 86, motion: '双星沿两条倾斜轨道绕行，星环从行星前方和背后穿过。',
+  },
+} as const;
+
+export const SHOWCASE_STATES = SHOWCASE_COLLECTIONS.map(({ name, primaryColor, secondaryColor, empty, loading }) => ({
+  series: name, primaryColor, secondaryColor, variant: empty, loading, ...details[empty],
+}));
+
+export const SHOWCASE_LOADERS = SHOWCASE_STATES.map((state, column) => ({
+  id: state.loading, name: state.loader, progress: state.progress,
+  row: 5, column: column + 1,
+  primaryColor: state.primaryColor, secondaryColor: state.secondaryColor,
+  description: state.series + '系列。' + state.motion,
+} satisfies MotionSpec));
+
+export type ShowcaseEmptyVariant = typeof SHOWCASE_STATES[number]['variant'];
+export type ShowcaseLoaderVariant = typeof SHOWCASE_LOADERS[number]['id'];
+
+export function isShowcaseLoader(id: string): id is ShowcaseLoaderVariant {
+  return SHOWCASE_LOADERS.some(loader => loader.id === id);
+}
+
+export function stateValues<T>(getValue: (state: typeof SHOWCASE_STATES[number]) => T) {
+  return Object.fromEntries(SHOWCASE_STATES.map(state => [state.variant, getValue(state)])) as Record<ShowcaseEmptyVariant, T>;
+}

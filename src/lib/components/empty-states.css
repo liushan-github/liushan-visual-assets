@@ -1,0 +1,283 @@
+.dv-equipment-empty {
+  container: dv-equipment / inline-size;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  color: #e6f0fa;
+  font-family: var(--font-sans, 'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif);
+  --dv-empty-light: var(--dv-empty-primary);
+}
+.dv-equipment-empty[data-variant='signal-lost'] {
+  --dv-empty-light: #ffbc78;
+}
+.dv-empty-shell {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 625px;
+  min-width: 0;
+  gap: clamp(14px, 4cqi, 30px);
+  padding: clamp(12px, 4cqi, 26px);
+  background:
+    radial-gradient(
+      ellipse at 23% 56%,
+      color-mix(in srgb, var(--dv-empty-secondary) 15%, transparent),
+      transparent 57%
+    ),
+    linear-gradient(112deg, #0a1724eb, #0b1622eb 62%, #0a131de0);
+}
+.dv-empty-shell::before,
+.dv-empty-shell::after {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  content: '';
+}
+.dv-empty-shell::before {
+  inset: 0;
+  border-block: 1px solid color-mix(in srgb, var(--dv-empty-secondary) 23%, transparent);
+  background:
+    linear-gradient(90deg, var(--dv-empty-primary) 0 20px, transparent 20px) top left / 45% 2px no-repeat,
+    linear-gradient(270deg, var(--dv-empty-primary) 0 8px, transparent 8px) bottom right / 50% 1px
+      no-repeat;
+}
+.dv-empty-shell::after {
+  inset: 0 auto 0 0;
+  width: 50%;
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--dv-empty-primary) 28%, transparent) 0.65px,
+    transparent 0.9px
+  );
+  background-size: 12px 12px;
+  mask-image: radial-gradient(ellipse at 50% 50%, #0008, transparent 76%);
+}
+.dv-empty-visual {
+  position: relative;
+  isolation: isolate;
+  flex: 0 0 auto;
+  width: var(--dv-empty-size);
+  max-width: 46%;
+  aspect-ratio: 1;
+  min-width: 0;
+}
+.dv-empty-illustration {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.dv-empty-message {
+  flex: 0 1 auto;
+  max-width: 264px;
+  min-width: 0;
+  text-align: left;
+}
+.dv-empty-code {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--dv-empty-primary);
+  font: 600 10px/1.4 var(--font-mono, 'IBM Plex Mono', ui-monospace, monospace);
+  letter-spacing: 0.115em;
+  overflow-wrap: anywhere;
+}
+.dv-empty-code i {
+  width: 5px;
+  height: 5px;
+  background: var(--dv-empty-light);
+  box-shadow: 0 0 calc(7px * var(--dv-empty-glow))
+    color-mix(in srgb, var(--dv-empty-light) 80%, transparent);
+  flex: 0 0 auto;
+}
+.dv-empty-message .dv-empty-title {
+  margin: 8px 0 0;
+  color: #edf5fc;
+  font-size: clamp(16px, 4.6cqi, 23px);
+  font-weight: 620;
+  line-height: 1.35;
+  letter-spacing: 0.025em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.dv-empty-message .dv-empty-description {
+  margin: 7px 0 0;
+  color: #a5b7c9;
+  font-size: 12px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.dv-empty-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 14px 0 0;
+  max-width: 100%;
+  min-height: 29px;
+  padding: 5px 11px;
+  border: 1px solid color-mix(in srgb, var(--dv-empty-primary) 42%, transparent);
+  border-radius: 3px 3px 8px 3px;
+  background: color-mix(in srgb, var(--dv-empty-secondary) 15%, #09131f);
+  color: color-mix(in srgb, var(--dv-empty-primary) 70%, white);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.dv-empty-action svg {
+  flex: none;
+}
+.dv-empty-action:hover {
+  background: color-mix(in srgb, var(--dv-empty-secondary) 28%, #09131f);
+  border-color: var(--dv-empty-primary);
+}
+.dv-empty-action:focus-visible {
+  outline: 2px solid var(--dv-empty-primary);
+  outline-offset: 3px;
+}
+.dv-equipment-empty.is-compact .dv-empty-shell,
+.dv-empty-frame-slot .dv-empty-shell {
+  background: transparent;
+  padding: 4px 6px;
+  gap: clamp(8px, 4cqi, 18px);
+}
+.dv-equipment-empty.is-compact .dv-empty-shell::before,
+.dv-empty-frame-slot .dv-empty-shell::before {
+  content: none;
+}
+.dv-equipment-empty.is-compact .dv-empty-message {
+  max-width: 53%;
+}
+.dv-equipment-empty.is-compact .dv-empty-title {
+  font-size: clamp(13px, 4.5cqi, 17px);
+  margin-top: 5px;
+}
+.dv-equipment-empty.is-compact .dv-empty-code {
+  font-size: 9px;
+  gap: 5px;
+}
+.dv-equipment-empty.is-compact .dv-empty-action {
+  margin-top: 7px;
+}
+.dv-empty-frame-slot {
+  container: dv-empty-frame / size;
+}
+@container dv-equipment (max-width: 315px) {
+  .dv-empty-shell {
+    gap: 9px;
+    padding: 10px 6px;
+  }
+  .dv-empty-code {
+    font-size: 9px;
+  }
+  .dv-empty-action {
+    padding: 4px 8px;
+  }
+  .dv-empty-visual {
+    max-width: 39%;
+  }
+}
+@container dv-equipment (max-width: 175px) {
+  .dv-empty-shell {
+    flex-direction: column;
+    gap: 3px;
+  }
+  .dv-empty-visual {
+    flex: none;
+    width: min(70px, var(--dv-empty-size));
+    max-width: 85%;
+  }
+  .dv-empty-message,
+  .dv-equipment-empty.is-compact .dv-empty-message {
+    text-align: center;
+    max-width: 100%;
+  }
+  .dv-empty-code {
+    justify-content: center;
+  }
+}
+@container dv-empty-frame (max-height: 155px) {
+  .dv-empty-shell {
+    flex-direction: row;
+  }
+  .dv-empty-shell .dv-empty-message {
+    text-align: left;
+  }
+  .dv-empty-shell .dv-empty-code {
+    justify-content: flex-start;
+  }
+  .dv-empty-shell .dv-empty-description {
+    display: none;
+  }
+  .dv-empty-visual {
+    max-height: 87cqb;
+    width: min(var(--dv-empty-size), 87cqb);
+    flex-basis: min(var(--dv-empty-size), 87cqb);
+  }
+  .dv-empty-shell .dv-empty-title {
+    font-size: clamp(13px, 4.5cqi, 17px);
+  }
+}
+@container dv-empty-frame (max-height: 75px) {
+  .dv-empty-shell {
+    flex-direction: row;
+    gap: 7px;
+  }
+  .dv-empty-code {
+    display: none;
+  }
+  .dv-empty-shell .dv-empty-title {
+    margin: 0;
+  }
+}
+/* Icon-only is the default. Keep the SVG centered even when its optional
+   operation button is present. Embedded chart frames supply their own surface. */
+.dv-equipment-empty[data-text='off'] {
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+}
+.dv-equipment-empty[data-text='off'] .dv-empty-shell {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  min-height: 0;
+  max-height: 100%;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  padding: 4px;
+  background: none;
+}
+.dv-equipment-empty[data-text='off'] .dv-empty-shell::before,
+.dv-equipment-empty[data-text='off'] .dv-empty-shell::after {
+  content: none;
+}
+.dv-equipment-empty[data-text='off'] .dv-empty-visual {
+  width: min(var(--dv-empty-size), 98cqi);
+  max-width: 100%;
+  max-height: 100%;
+}
+.dv-equipment-empty[data-text='off'] .dv-empty-action {
+  padding: 6px;
+  margin: 0;
+  width: 30px;
+  height: 30px;
+  min-height: 0;
+}
+@container dv-empty-frame (max-height: 155px) {
+  .dv-equipment-empty[data-text='off'] .dv-empty-visual {
+    width: min(var(--dv-empty-size), 92cqi, 87cqb);
+  }
+}
+
+.dv-equipment-empty[data-action='on'][data-text='off'] .dv-empty-shell {
+  grid-template-rows: minmax(0, 1fr) auto;
+}

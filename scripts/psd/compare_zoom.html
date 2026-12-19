@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>标题细节对照 · 800%</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#070f1b;color:#eaf3ff;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:28px 4vw}
+header,.bar,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a{color:#7fddff;text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:clamp(22px,3vw,32px);font-weight:620;margin:12px 0}
+h1 span{font:500 .68em ui-monospace,monospace;color:#47d5e7}
+nav{justify-content:flex-start;margin:14px 0}
+button,select{font:inherit;background:#102135;color:inherit;border:1px solid #304761;min-height:40px;border-radius:7px;padding:6px 12px;cursor:pointer;max-width:100%}
+#design{flex:1 1 288px;min-width:0}
+button:hover,button[aria-pressed=true]{color:#8cf4ff;border-color:#5bdbe8;background:#093041}
+#label{font-size:14px;flex:1}
+#box{position:relative;margin:10px auto 18px;border-radius:6px;isolation:isolate;overflow:hidden;max-width:100%;outline:1px solid #273c53}
+#box img{display:block;width:100%;pointer-events:none;user-select:none}
+#before,#ps,#split,#rule{position:absolute;inset:0}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#rule{left:var(--split);width:2px;background:#9deef4;box-shadow:0 0 5px #071527}
+#rule:after{content:'‹  ›';background:#baf8ff;color:#082034;border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;line-height:34px;text-align:center;font-weight:700}
+#box #ps{display:none}
+#box.show #ps{display:block}
+#split{width:100%;height:100%;margin:0;cursor:ew-resize;opacity:0}
+#box:has(:focus-visible){outline:2px solid #8feaff}
+#control{margin:auto;max-width:100%}
+#bar{flex-wrap:nowrap;font-size:14px;color:#b0c6df}
+#bar span:last-child{color:#85edf3}
+footer,p{color:#95acc6;font-size:13px}
+output{color:#d2e1f5;font-variant-numeric:tabular-nums}
+code{color:#76deea}
+</style>
+<main>
+<header><h1>标题细节对照 <span>800%</span></h1><a href="./index.html">全部核验结果 ↗</a></header>
+<nav>
+<select id="category" aria-label="标题类型"><option value="main">大标题</option><option value="section">小标题</option><option value="framed">小标题加框</option></select>
+<select id="design" aria-label="款式"></select><select id="region" aria-label="对照位置"></select>
+</nav>
+<div class="bar"><span id="label"></span><a id="more">本款全部局部 ↗</a></div>
+<div id="control">
+<div class="bar" id="bar"><span>旧版 SVG</span><button id="ref" aria-pressed="false">显示 Photoshop 原图</button><span>新版 SVG</span></div>
+<div id="box" style="--split:45%">
+<img id="after" alt="新版 SVG 局部"><img id="before" alt="旧版 SVG 局部">
+<div id="rule"></div>
+<input id="split" aria-label="新旧版分界线位置" type="range" min="0" max="100" value="45">
+<img id="ps" alt="Photoshop 无字切图局部">
+</div>
+</div>
+<footer><span>拖动分界线或使用方向键。两侧使用同一坐标，窄屏等比缩小。</span><output id="metric"></output></footer>
+<p>图像取自浏览器导出 SVG 的 8 倍渲染及对应的无字切图。暗底平均色差越低，局部色彩越接近原图。锐利的矢量边缘也会产生色差。</p>
+</main>
+<script>
+const items=/*CATALOG*/[];
+const get=id=>document.getElementById(id);
+const category=get('category'),design=get('design'),region=get('region'),ref=get('ref'),box=get('box'),split=get('split');
+const selected=()=>items.find(x=>x.id===design.value);
+function source(show){
+  ref.setAttribute('aria-pressed',String(show));
+  ref.textContent=show?'返回新旧版对照':'显示 Photoshop 原图';
+  box.classList.toggle('show',show);
+  split.disabled=show;
+}
+function paint(){
+  const v=selected();
+  const [n,kind,x,y,w,h,a,b]=v.windows[Number(region.value)];
+  const base='./'+v.id+'/'+n;
+  get('after').src=base+'-svg.webp';
+  get('before').src=base+'-before.webp';
+  get('ps').src=base+'-ps.webp';
+  get('more').href='./'+v.id+'/index.html';
+  get('label').textContent=v.name+'  ·  原稿坐标 ('+x+', '+y+')  ·  '+w+' × '+h;
+  get('metric').textContent='暗底平均色差  '+a.toFixed(2)+' → '+b.toFixed(2);
+  get('control').style.width=w*8+'px';
+  box.style.aspectRatio=w+'/'+h;
+  source(false);
+  history.replaceState(null,'','#'+v.id+'/'+region.value);
+}
+function choose(index=0){
+  region.replaceChildren(...selected().windows.map((a,i)=>new Option((i+1)+' · '+a[1],String(i))));
+  region.value=String(index);
+  if(!region.value)region.value='0';
+  paint();
+}
+function list(id,position){
+  design.replaceChildren(...items.filter(x=>x.category===category.value).map(x=>new Option(x.name+' · '+x.id,x.id)));
+  if(id)design.value=id;
+  choose(position);
+}
+function load(){
+  const [id,pos]=location.hash.slice(1).split('/');
+  const v=items.find(i=>i.id===id)??items.find(i=>i.id==='main-set62-013')??items[0];
+  category.value=v.category;
+  list(v.id,pos);
+}
+category.onchange=()=>list();
+design.onchange=()=>choose();
+region.onchange=paint;
+split.oninput=()=>box.style.setProperty('--split',split.value+'%');
+ref.onclick=()=>source(!box.classList.contains('show'));
+window.onhashchange=load;
+load();
+</script>
+</html>

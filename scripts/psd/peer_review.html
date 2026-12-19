@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>标题细节复检 · 800%</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--hi:#64e4d9;--sub:#a1b5ca;--line:#263c54}
+body{margin:0;font:15px/1.6 system-ui,"PingFang SC",sans-serif;background:#091321;color:#e5eefc}
+main{max-width:1430px;margin:auto;padding:clamp(14px,3vw,36px)}
+h1,h2,p,figure{margin:0}h1{font-size:25px}h2{font-size:21px}a{color:var(--hi);text-underline-offset:4px}p,small,figcaption,summary{color:var(--sub)}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.spread{justify-content:space-between}nav{margin:22px 0}
+select,input,button{border:1px solid #36506b;border-radius:6px;background:#102338;color:inherit;padding:8px 12px;font:inherit;max-width:100%}
+button,summary{cursor:pointer}button:hover,button[aria-pressed=true]{border-color:var(--hi);background:#193d4b}
+#design{max-width:min(360px,100%)}#meta{font:14px ui-monospace,monospace;color:var(--sub)}
+article{border:1px solid var(--line);border-radius:12px;padding:clamp(12px,2vw,24px);background:#0e1c2d}
+#round[hidden]{display:none}#round{margin-top:14px}#round label{color:var(--sub)}#flip{touch-action:none;user-select:none}
+#images{display:flex;gap:15px;overflow:auto;margin:16px 0 19px}
+figure{flex:1;min-width:287px}figcaption{font-size:13px;margin-bottom:8px}
+.crop{display:grid;place-items:center;background:#080f19;min-height:201px;border-radius:6px;overflow:hidden}
+.box{overflow:hidden;position:relative}.box img{position:absolute}
+#images.wide{display:block}#images.wide figure{margin-top:14px}
+#notes,.metrics{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#notes>div{border-top:1px solid var(--line);padding:12px 0}#notes p{color:inherit;margin-top:6px}
+.pass{color:var(--hi)}.notice{color:#f2c477}.fix{color:#ff9685}
+.metrics{margin:8px 0 20px;grid-template-columns:repeat(3,1fr);font-variant-numeric:tabular-nums}
+.metrics span{display:block;color:var(--sub);font-size:13px}
+details{margin-top:18px}details p{margin-top:12px}
+@media(max-width:760px){#notes,.metrics{grid-template-columns:1fr;gap:6px}#images{flex-direction:column}article{padding:12px}main{padding:12px}body{font-size:14px}.crop{min-height:155px}}
+</style>
+<main>
+<header class="row spread"><h1>标题细节复检　800%</h1><div class="row"><a id="switch"></a><a href="index.html">全部核验结果</a></div></header>
+<p id="totals"></p>
+<nav class="row">
+<select id="cat" aria-label="分类"><option value="">所有分类</option><option value="main">大标题</option><option value="section">小标题</option><option value="framed">小标题加框</option></select>
+<select id="state" aria-label="筛选"><option value="">全部复检记录</option><option value="initial">曾需修复</option><option value="notice">仍有细微差异</option><option value="pass">局部通过</option><option value="fix">仍需修复</option><option value="color">暗底色差增加</option><option value="alpha">透明度误差增加</option><option value="edge">边缘跳变增加</option></select>
+<select id="design" aria-label="选择款式"></select>
+<button id="prev">上一款</button><button id="next">下一款</button><span id="count"></span>
+</nav>
+<p id="empty" hidden>该筛选条件下没有款式。</p>
+<article>
+<div class="row spread"><div><h2 id="title"></h2><div id="meta"></div></div><button id="wide" aria-pressed="false">展开整个取样窗</button></div>
+<div id="round" class="row" hidden><label for="phase">中间对照版本</label><select id="phase"></select><button id="flip" type="button">按住以原稿覆盖右图</button></div>
+<div id="images"></div>
+<div id="notes" aria-live="polite"></div>
+<div class="metrics"></div>
+<div class="row"><a id="full">在全幅中查看此处</a><a id="local">全部局部窗口</a><a id="before">新旧版局部对照</a><a id="export" download>下载 SVG</a></div>
+<div class="row" id="extra"></div>
+</article>
+<details><summary>如何理解这几轮检查</summary>
+<p>三张图按原稿固定坐标展示，依次为 Photoshop 导出的无字切图、所选轮次 SVG 和复检版本。按住覆盖按钮或空格键，可在右图原位对照。图片按 8 倍尺寸渲染。本次 96 款的左、右图使用无损 PNG，中间保留各轮的 WebP 截图。误差在图片编码前计算。可展开窗口查看接缝周边。</p>
+<p>每款由另一名子 Agent 复核重点局部。局部通过表示所检查的范围内没有发现明显问题。仍有细微差异的款式保留具体观察记录。全幅扫描以整个标题为单位，指标比较的是本次优化前与当前版本。暗底误差和透明度误差的量程为 0 至 255，边缘跳变还会受点阵及刻度影响。这些数值无法保证视觉完全一致。</p>
+</details></main>
+<script>
+const records=/*DATA*/[];
+const $=id=>document.getElementById(id), menu=$('design'),state=$('state'),cat=$('cat');
+const labels={fix:'需修复',notice:'细微差异',pass:'局部通过'};
+let items,wide=false;
+const retry=location.pathname.endsWith('/review96.html');
+const phase=$('phase'),flip=$('flip');
+let selection='';
+$('switch').textContent=retry?'全部复检记录':'本次复验记录';
+$('switch').href=retry?'checks.html':'review96.html';
+function preview(original){
+ const r=items[menu.selectedIndex],img=document.querySelector('#images figure:last-child img');
+ if(r&&img)img.src=r.id+'/'+(original?'peer-ps':'peer')+(r.lossless?'.png':'.webp');
+}
+flip.onpointerdown=e=>{flip.setPointerCapture(e.pointerId);preview(true)};
+flip.onlostpointercapture=()=>preview(false);
+window.addEventListener('keydown',e=>{
+ if(e.code==='Space'&&!e.repeat&&!e.target.closest('select,input,summary,a,button:not(#flip)')){
+   e.preventDefault();preview(true);
+ }
+});
+window.addEventListener('keyup',e=>{if(e.code==='Space')preview(false)});
+window.addEventListener('blur',()=>preview(false));
+phase.onchange=()=>{selection=phase.value;show()};
+$('totals').textContent=records.length+' 款独立复检　·　'+Object.keys(labels).map(k=>labels[k]+' '+records.filter(r=>r.latest.status===k).length).join('　·　');
+function show(){
+ const r=items[menu.selectedIndex];if(!r)return;
+ const k=r.id;
+ const rounds=[{label:'优化前',image:'peer-first.webp',...r.initial},...(r.trials||[])];
+ $('round').hidden=rounds.length<2;
+ phase.replaceChildren(...rounds.map(x=>new Option(x.label,x.image)));
+ if(rounds.some(x=>x.image===selection))phase.value=selection;
+ const candidate=rounds[phase.selectedIndex];
+ if(location.hash.slice(1)!==k)location.hash=k;
+ $('count').textContent=(menu.selectedIndex+1)+' / '+items.length;
+ $('title').textContent=r.name+'　'+k;
+ const [x,y,w,h]=r.box,[l,t,b,c]=wide?r.box:r.focus;
+ $('meta').textContent='x '+l+'　y '+t+'　·　'+b+' × '+c+' px';
+ $('images').classList.toggle('wide',wide);
+ $('images').replaceChildren(...['Photoshop 无字切图',candidate.label+' SVG','当前 SVG'].map((label,i)=>{
+   const f=document.createElement('figure');
+   f.innerHTML='<figcaption></figcaption><div class="crop"><div class="box"><img></div></div>';
+   f.firstChild.textContent=label;
+   const img=f.querySelector('img');img.alt=label;
+   const ext=r.lossless?'.png':'.webp';
+   img.src=k+'/'+['peer-ps'+ext,candidate.image,'peer'+ext][i];
+   img.style.cssText='left:'+8*(x-l)+'px;top:'+8*(y-t)+'px;width:'+8*w+'px;height:'+8*h+'px';
+   img.parentElement.style.cssText='width:'+8*b+'px;height:'+8*c+'px';
+   f.style.minWidth=8*b+'px';
+   return f;
+ }));
+ $('notes').replaceChildren(...[candidate,r.latest].map((v,i)=>{
+   const d=document.createElement('div');d.innerHTML='<b></b><p></p>';d.firstChild.className=v.status;
+   const end=r.trials?'第 '+(r.round||r.trials.length+1)+' 轮复检':'复检';
+   d.firstChild.textContent=(i?end:candidate.label)+' · '+labels[v.status];
+   d.lastChild.textContent=v.note;
+   if(v.crossCheck){
+     const p=document.createElement('p');
+     p.textContent='交叉复验 · '+labels[v.crossCheck.status]+'　'+v.crossCheck.note;
+     d.append(p);
+   }
+   return d;
+ }));
+ document.querySelector('.metrics').innerHTML=['全幅暗底平均误差','全幅透明度平均误差','全幅边缘跳变'].map((name,i)=>'<div><span>'+name+'</span>'+r.prior[i].toFixed(5)+' → '+r.current[i].toFixed(5)+(r.current[i]>r.prior[i]?' <small class="notice">↑</small>':'')+'</div>').join('');
+ const [px,py,pw,ph]=r.focus;
+ $('extra').replaceChildren(...(r.extra||[]).map(([name,x,y])=>{
+   const a=document.createElement('a');a.href='full.html#'+k+'/'+x+'/'+y;
+   a.textContent='补查位置 · '+name;return a;
+ }));
+ $('full').href='full.html#'+k+'/'+(px+pw/2)+'/'+(py+ph/2);$('local').href=k+'/index.html';$('before').href='compare.html#'+k;$('export').href=k+'/'+k+'.svg';
+}
+function list(id){
+ const index=['color','alpha','edge'].indexOf(state.value);
+ items=records.filter(r=>{
+   if(cat.value&&r.category!==cat.value)return false;
+   if(index>=0)return r.current[index]>r.prior[index];
+   if(state.value==='initial')return r.initial.status==='fix'||r.trials?.some(x=>x.status==='fix');
+   return !state.value||r.latest.status===state.value;
+ });
+ menu.replaceChildren(...items.map(r=>new Option(r.name+' · '+r.id,r.id)));
+ if(items.some(r=>r.id===id))menu.value=id;
+ $('empty').hidden=!!items.length;document.querySelector('article').hidden=!items.length;
+ $('prev').disabled=$('next').disabled=items.length<2;
+ $('count').textContent='';show();
+}
+cat.onchange=state.onchange=()=>list(menu.value);menu.onchange=show;
+$('prev').onclick=()=>{menu.selectedIndex=(menu.selectedIndex+items.length-1)%items.length;show()};
+$('next').onclick=()=>{menu.selectedIndex=(menu.selectedIndex+1)%items.length;show()};
+$('wide').onclick=()=>{wide=!wide;$('wide').setAttribute('aria-pressed',String(wide));$('wide').textContent=wide?'只看复检位置':'展开整个取样窗';show()};
+window.onhashchange=()=>{const id=location.hash.slice(1);if(id===menu.value)return;if(!items.some(r=>r.id===id))state.value=cat.value='';list(id)};
+list(location.hash.slice(1));
+</script></html>

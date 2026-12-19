@@ -1,0 +1,92 @@
+[
+  {
+    "id": "framed-scene-001",
+    "name": "智慧园区 · 楼宇信息窗",
+    "source": "可视化智慧园区/源文件/控件.psd",
+    "sourceIndex": 1,
+    "width": 399,
+    "height": 417,
+    "image": "framed-scene-001.webp",
+    "artwork": "framed-scene-001-art.webp",
+    "textBox": {
+      "x": 35,
+      "y": 19,
+      "width": 160,
+      "height": 19,
+      "fontSize": 20.0,
+      "color": "#ecf4ff",
+      "align": "left",
+      "text": "清华园小区6号楼",
+      "fontFamily": "JiangChengXieHei-700W",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      1010,
+      291,
+      1409,
+      708
+    ],
+    "sourceGroup": "弹框/bg/组 1541、弹框/bg/1 拷贝 5/清华园小区6号楼"
+  },
+  {
+    "id": "framed-scene-002",
+    "name": "园区综合管理 · 园区概况面板",
+    "source": "园区综合管理平台/源文件/1园区管理平台.psd",
+    "sourceIndex": 2,
+    "width": 778,
+    "height": 512,
+    "image": "framed-scene-002.webp",
+    "artwork": "framed-scene-002-art.webp",
+    "textBox": {
+      "x": 106,
+      "y": 12,
+      "width": 147,
+      "height": 35,
+      "fontSize": 36.0,
+      "color": "#ffffff",
+      "align": "left",
+      "text": "园区概况",
+      "fontFamily": "MicrosoftYaHei",
+      "fontWeight": 400,
+      "italic": false
+    },
+    "sourceBounds": [
+      53,
+      240,
+      831,
+      752
+    ],
+    "sourceGroup": "左/园区概况/框、左/园区概况/标题"
+  },
+  {
+    "id": "framed-scene-003",
+    "name": "能源工厂 · 储能设备信息窗",
+    "source": "能源工厂数据/源文件/3-设备监测.psd",
+    "sourceIndex": 3,
+    "width": 543,
+    "height": 377,
+    "image": "framed-scene-003.webp",
+    "artwork": "framed-scene-003-art.webp",
+    "textBox": {
+      "x": 95,
+      "y": 0,
+      "width": 134,
+      "height": 32,
+      "fontSize": 32.0,
+      "color": "#ffae00",
+      "align": "left",
+      "text": "储能系统",
+      "fontFamily": "MicrosoftYaHei-Bold",
+      "fontWeight": 700,
+      "italic": false
+    },
+    "sourceBounds": [
+      2911,
+      475,
+      3454,
+      852
+    ],
+    "sourceGroup": "储能系统/框、储能系统/指线"
+  }
+]

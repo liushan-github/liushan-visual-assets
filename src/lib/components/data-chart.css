@@ -1,0 +1,23 @@
+.dv-data-chart { width:100%; min-width:0; height:100%; min-height:0; container: dv-chart / size; position:relative; color:#f1f6ff; }
+
+.dv-analytical {
+  width:100%;height:100%;min-width:0;min-height:0;
+  font-family:Inter, "PingFang SC", "Microsoft YaHei", system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;
+  text-align:left;
+}
+.dv-analytical svg {display:block;outline-offset:2px}
+.dv-analytical svg:focus-visible {outline:1px solid #75eafa}
+.dv-analytical [data-index] {cursor:crosshair}
+.dv-input-hint {height:100%;display:grid;place-items:center;color:#b2c4de;font-size:13px}
+@keyframes dv-analysis-glint {50% {opacity:.68}}
+@keyframes dv-analysis-spin {to {transform:rotate(360deg)}}
+@keyframes dv-analysis-trace {to {stroke-dashoffset:-200}}
+@keyframes dv-analysis-wave {to {transform:translateX(140px)}}
+@media (prefers-reduced-motion:no-preference) {
+  .dv-analytical[data-moving=true] .dv-a-glint {animation:dv-analysis-glint calc(var(--dv-plot-duration) * .55) ease-in-out infinite}
+  .dv-analytical[data-moving=true] .dv-a-spin {animation:dv-analysis-spin calc(var(--dv-plot-duration) * 8) linear infinite}
+  .dv-analytical[data-moving=true] .dv-a-trace {animation:dv-analysis-trace var(--dv-plot-duration) linear infinite}
+  .dv-analytical[data-moving=true] .dv-a-wave {animation:dv-analysis-wave var(--dv-plot-duration) linear infinite}
+  .dv-analytical[data-moving=true] .dv-a-back {animation-direction:reverse;animation-duration:calc(var(--dv-plot-duration) * .83)}
+}
